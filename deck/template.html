@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>قطعه‌یاب · پیچ‌دک REASON</title>
+<style>
+@font-face { font-family: "Vazirmatn"; src: url(data:font/woff2;base64,{{font}}) format("woff2"); font-weight: 100 900; }
+@page { size: 1280px 720px; margin: 0; }
+:root { --ink: #1d2320; --muted: #5d6762; --line: #e1e5e2; --soft: #f1f4f2; --accent: #0f6b55; --accent-soft: #e2f1ec;
+        --model: #4b4fb8; --model-soft: #ebebfa; --bad: #b3261e; --bad-soft: #fbe5e3; --warn: #9a5b00; --warn-soft: #fbf0dc; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #d9ddda; }
+body { font: 19px/1.7 "Vazirmatn", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 1280px; height: 720px; background: #fff; position: relative; overflow: hidden; padding: 52px 72px 64px; margin: 0 auto 24px; page-break-after: always; display: flex; flex-direction: column; }
+@media print { html, body { background: #fff; } .slide { margin: 0; } }
+.kicker { color: var(--accent); font-weight: 700; font-size: 16px; margin-bottom: 6px; }
+h1 { font-size: 33px; line-height: 1.45; margin: 0 0 24px; letter-spacing: -.4px; font-weight: 800; max-width: 1100px; }
+h1 em { font-style: normal; color: var(--accent); }
+.cols { display: grid; gap: 26px; flex: 1; min-height: 0; }
+.c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c4 { grid-template-columns: repeat(4, 1fr); }
+.c-60 { grid-template-columns: 1.35fr 1fr; }
+.box { background: var(--soft); border-radius: 14px; padding: 20px 22px; }
+.box h3 { margin: 0 0 8px; font-size: 19px; }
+.box p, .box li { font-size: 17.5px; color: #333b37; margin: 0; }
+ul { margin: 0; padding: 0 20px 0 0; } li { margin-bottom: 7px; }
+.big { font-size: 44px; font-weight: 800; line-height: 1.15; color: var(--accent); }
+.big.model { color: var(--model); } .big.bad { color: var(--bad); }
+.cap { font-size: 15.5px; color: var(--muted); }
+.src { position: absolute; bottom: 22px; right: 72px; left: 110px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; }
+.pg { position: absolute; bottom: 22px; left: 72px; font-size: 13px; color: var(--muted); }
+.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 22px; }
+.flow div { border-radius: 12px; padding: 14px 16px; background: var(--accent-soft); font-size: 15.5px; color: #2f3a35; }
+.flow div.m { background: var(--model-soft); } .flow div.h { background: var(--soft); }
+.flow b { display: block; font-size: 17px; color: var(--accent); } .flow .m b { color: var(--model); } .flow .h b { color: var(--ink); }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+td, th { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 14.5px; }
+td.n, th.n { text-align: left; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.hl td { background: var(--accent-soft); font-weight: 700; }
+.bad { color: var(--bad); }
+.tag { display: inline-block; font-size: 13.5px; padding: 2px 10px; border-radius: 99px; background: var(--warn-soft); color: var(--warn); }
+.pn { font-family: ui-monospace, Menlo, monospace; direction: ltr; unicode-bidi: isolate; font-size: .92em; }
+.cover { background: #0f2a23; color: #eaf4f0; justify-content: center; }
+.cover h1 { font-size: 64px; margin: 0 0 10px; color: #fff; }
+.cover .tl { font-size: 27px; color: #bfe3d6; max-width: 960px; line-height: 1.6; }
+.cover .meta { margin-top: 44px; font-size: 18px; color: #9cc5b7; line-height: 2; }
+.cover .meta b { color: #fff; }
+.timeline { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-bottom: 18px; }
+.timeline div { border-top: 4px solid var(--accent); padding-top: 8px; font-size: 14.5px; color: #333b37; }
+.timeline b { display: block; font-size: 15px; color: var(--accent); }
+.bar { height: 22px; border-radius: 6px; background: var(--accent); }
+.big small { font-size: 20px; font-weight: 700; }
+.legend { display: flex; gap: 18px; font-size: 14px; color: var(--muted); margin-top: 2px; }
+.legend i { display: inline-block; width: 18px; height: 4px; border-radius: 2px; vertical-align: middle; margin-left: 6px; }
+.example { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-top: 8px; font-size: 16px; }
+</style>
+</head>
+<body>
+
+<section class="slide cover">
+  <div class="kicker" style="color:#7fd1b5">فراخوان REASON · زنجیره تأمین و انبارداری · پیش‌بینی و تامین هوشمند قطعات تجهیزات</div>
+  <h1>قطعه‌یاب</h1>
+  <div class="tl">پیش از هر خرید قطعه، انبار همهٔ کارخانه‌های گروه گشته می‌شود، و نیاز هر قطعه در کل گروه پیش‌بینی می‌شود.<br>مدل محلی متن را می‌خواند، کد شاهد را در خود متن پیدا می‌کند و هر عدد را حساب می‌کند.</div>
+  <div class="meta"><b>رشین فراهانی</b> · بنیان‌گذار · {{email}}<br>دمو: {{demo_url}}<br>نمونهٔ اولیهٔ کارکرده و قابل بازتولید · دموی تعاملی همراه درخواست<br>آبان ۱۴۰۵</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۱ · مسئله</div>
+  <h1>هر کارخانه قطعات یدکی‌اش را جدا کدگذاری می‌کند؛ <em>گروه نمی‌بیند قطعه‌ای که یک کارخانه می‌خرد، در انبار کارخانهٔ دیگر مانده است</em></h1>
+  <div class="cols c3">
+    <div class="box"><h3>چه کسی</h3><ul>
+      <li>گروهی با ۱۴۹ شرکت: شوینده، سلولزی، آرایشی، غذایی، پلاستیک و دارو. هر کارخانه انبار قطعات و تیم نگهداری خودش را دارد.</li>
+      <li>مدیر نگهداری که برای قطعهٔ وارداتی ماه‌ها منتظر می‌ماند، و مدیر مالی که پول قطعه‌ای را می‌دهد که گروه از قبل دارد.</li>
+    </ul></div>
+    <div class="box"><h3>امروز چطور است</h3><ul>
+      <li>هر انباردار شرح را به زبان خودش می‌نویسد:</li>
+      <div class="example"><span class="pn">BRG SKF 62052RS</span><br>بلبرینگ ۶۲۰۵ دوطرف لاستیک اس کا اف</div>
+      <li style="margin-top:8px">جست‌وجوی متن این دو را یکی نمی‌بیند. شباهت متن، <span class="pn">6205-2RS</span> را با <span class="pn">6205-2RSR</span> و <span class="pn">6206-2RS</span> یکی می‌کند.</li>
+    </ul></div>
+    <div class="box"><h3>هزینه‌اش</h3><ul>
+      <li>قطعهٔ یدکی گران‌تر و دیریاب‌تر شده است. فعالان صنفی از رشد ۷۰ تا ۸۰ درصدی قیمت برخی قطعات و توقف کالا در گمرک گفته‌اند.</li>
+      <li>مشاوران دادهٔ قطعات می‌گویند معمولاً ۵ تا ۱۵٪ اقلام یک سایت تکراری‌اند و بین چند سایت تا ۲۵٪ مشترک.</li>
+      <li>قطعهٔ اشتباه یعنی توقف خط. پس یکی کردن باید بی‌خطا باشد.</li>
+    </ul></div>
+  </div>
+  <div class="src">منابع: golrang.com، فهرست شرکت‌ها (۱۴۹ مورد)؛ اکوایران، گزارش بازار قطعات یدکی (تاریخ گزارش در منبع روشن نیست)؛ Reliable Plant، دادهٔ کاتالوگ MRO (برآورد یک مشاور، نه پژوهش مستقل).</div>
+  <div class="pg">۱</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۲ · راهکار و نقش هوش مصنوعی</div>
+  <h1>هر درخواست خرید پیش از تأیید، در انبار همهٔ کارخانه‌ها جست‌وجو می‌شود؛ <em>و هیچ قطعه‌ای بدون شمارهٔ کامل در متن، پیشنهاد نمی‌شود</em></h1>
+  <div class="flow">
+    <div class="m"><b>۱. خواندن با مدل محلی</b>متن درخواست خرید و شرح انباردار: سازنده و شمارهٔ قطعه با پسوندهایش</div>
+    <div><b>۲. بررسی کد</b>شمارهٔ کامل باید در شرح باشد؛ اگر پسوندی جا افتاده باشد، خوانش رد می‌شود</div>
+    <div><b>۳. جست‌وجو و پیش‌بینی</b>کد مازاد هر کارخانه را حساب می‌کند و نیاز هر قطعه را در کل گروه پیش‌بینی می‌کند</div>
+    <div class="h"><b>۴. مهندس</b>هم‌ارزهای بین برندها و شرح‌های ناقص را تأیید یا کامل می‌کند</div>
+  </div>
+  <div class="cols c4">
+    <div><div class="big">{{r_right}} از {{r_total}}</div><div class="cap">درخواست خرید درست پاسخ گرفت. شباهت متن: {{f_r_wrong}} پیشنهاد قطعهٔ نادرست به ارزش {{f_r_wrong_value}}</div></div>
+    <div><div class="big">{{r_value_big}}</div><div class="cap">از درخواست‌های خرید این هفته در انبار خود گروه مازاد بود</div></div>
+    <div><div class="big">{{g_found}} از {{g_total}}</div><div class="cap">جفت قطعهٔ مشترک در فهرست پنج کارخانه، {{g_wrong_phrase}}؛ {{g_buy}} از درخواست‌های باز قابل پوشش</div></div>
+    <div><div class="big model">{{liar_wrong}}</div><div class="cap">ادغام اشتباه وقتی مدل را با برنامه‌ای عوض کردیم که عمداً خطرناک‌ترین خوانش را می‌دهد، در {{liar_seeds}} اجرا با بذر متفاوت</div></div>
+  </div>
+  <div class="src">مرحله: نمونهٔ اولیهٔ کارکرده. پنج کارخانهٔ ساختگی با {{items}} قلم و {{r_total}} درخواست خرید، با قطعهٔ واقعی هر کدام معلوم. مدل باز {{model}} روی یک لپ‌تاپ و بدون اینترنت، {{calls}} خوانش در حدود {{minutes}} دقیقه. نتیجه با یک فرمان بازتولید می‌شود.</div>
+  <div class="pg">۲</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۳ · پیش‌بینی و تأمین</div>
+  <h1>با موجودی مشترک، گروه نیاز بیشتری را با سرمایهٔ کمتر تأمین می‌کند؛ <em>به شرطی که قطعه‌ها درست یکی شده باشند</em></h1>
+  <div class="cols c-60">
+    <div>{{stock_chart}}</div>
+    <div style="display:grid;gap:16px;align-content:start">
+      <div><div class="big">{{p_fill}}</div><div class="cap">نیاز تأمین شد با موجودی مشترک قطعه‌یاب، با میانگین {{p_cap}} سرمایه در قطعات. قاعدهٔ رایج {{r_fill}}، و حتی با ۱۲ ماه ذخیره {{r12_fill}} با {{r12_cap}}</div></div>
+      <div><div class="big">{{freed_big}}</div><div class="cap">سرمایهٔ کمتر از پیش‌بینی جداگانهٔ هر کارخانه، با سطح خدمت {{p_fill}} به‌جای {{s_fill}}</div></div>
+      <div><div class="big bad">{{fz_wrong}}</div><div class="cap">بار ارسال قطعهٔ نادرست وقتی همین موجودی مشترک روی گروه‌های شباهت متن ساخته شد. قطعه‌یاب: {{p_wrong}}</div></div>
+    </div>
+  </div>
+  <div class="src">روش: نوع مصرف هر قلم با معیار Syntetos-Boylan، پیش‌بینی با روش SBA، سطح سفارش برای پوشش {{service}} دوره‌های تأمین. هر نقطهٔ نمودار یک تنظیم است و بالاتر و چپ‌تر بهتر است. سطح‌ها از ۳۶ ماه تاریخچه تعیین و روی ۲۴ ماه بعدی سنجیده شد که هیچ سیاستی ندیده بود. {{classes}}. هیچ عددی را مدل زبانی نمی‌دهد.</div>
+  <div class="pg">۳</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۴ · اجرای آزمایشی</div>
+  <h1>پایلوت شش‌ماهه در سه کارخانهٔ گروه: <em>اول اندازه می‌گیریم، بعد به‌جای خرید، انتقال می‌دهیم</em></h1>
+  <div class="timeline">
+    <div><b>ماه ۱</b>نصب روی سرور داخلی؛ خروجی فهرست قطعات، موجودی، مصرف و درخواست‌های خرید</div>
+    <div><b>ماه ۲</b>اجرای سایه؛ مهندس نگهداری نمونه‌ای تصادفی از ادغام‌ها را بازبینی می‌کند</div>
+    <div><b>ماه ۳</b>هر درخواست خرید پیش از تأیید از قطعه‌یاب می‌گذرد؛ نخستین انتقال‌ها به‌جای خرید</div>
+    <div><b>ماه ۴</b>افزودن کارخانه‌های بیشتر و کامل کردن شرح‌های ناقص</div>
+    <div><b>ماه ۵</b>سیاست موجودی مشترک برای قطعات حیاتی</div>
+    <div><b>ماه ۶</b>گزارش پول صرفه‌جویی‌شده و تصمیم دربارهٔ همهٔ سایت‌ها</div>
+  </div>
+  <div class="cols c-60">
+    <table>
+      <tr><th>شاخص</th><th>هدف</th></tr>
+      <tr><td>پیشنهاد قطعهٔ نادرست یا ادغام اشتباه در نمونهٔ بازبینی‌شده</td><td>صفر</td></tr>
+      <tr><td>درخواست خریدی که از انبار گروه پوشش داده شد</td><td>اندازه‌گیری به تومان، ماه به ماه</td></tr>
+      <tr><td>قطعهٔ مشترک و کد تکراری شناسایی‌شده</td><td>تعداد و ارزش موجودی</td></tr>
+      <tr><td>قلم‌هایی که شرحشان برای شناسایی کافی نیست</td><td>کاهش ماهانه با تکمیل شرح</td></tr>
+      <tr><td>نیاز تأمین‌شده و سرمایهٔ خوابیده در قطعات مشترک</td><td>مقایسه با سال پیش از پایلوت</td></tr>
+    </table>
+    <div class="box"><h3>آنچه لازم داریم</h3><ul>
+      <li>خروجی فقط‌خواندنی فهرست قطعات، موجودی و مصرف ماهانهٔ دست‌کم ۲۴ ماه سه کارخانه، و دسترسی خواندنی به درخواست‌های خرید قطعه</li>
+      <li>هفته‌ای یک ساعت از یک کارشناس نگهداری در هر کارخانه</li>
+      <li>یک سرور در شبکهٔ داخلی؛ داده بیرون نمی‌رود</li>
+    </ul></div>
+  </div>
+  <div class="src">پیشنهاد ما سه کارخانه از سه صنعت متفاوت است، مثلاً شوینده، سلولزی و پلاستیک، چون قطعات عمومی مثل بلبرینگ، کنتاکتور، سنسور و تسمه در هر سه مشترک است. انتخاب کارخانه‌ها با REASON است.</div>
+  <div class="pg">۴</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۵ · بازار و مدل درآمدی</div>
+  <h1>هرچه کارخانه بیشتر، ارزش بیشتر؛ <em>از گلرنگ شروع می‌کنیم و از راه ERP به گروه‌های صنعتی دیگر می‌رسیم</em></h1>
+  <div class="cols c2">
+    <table>
+      <tr><th>لایه</th><th>مبنای محاسبه</th><th class="n">درآمد سالانه</th></tr>
+      <tr><td>درون گروه گلرنگ</td><td>شمار سایت‌های تولیدی را پایلوت می‌شمارد</td><td class="n">به‌ازای هر سایت ۸۰ میلیون تومان</td></tr>
+      <tr><td>بازار کشور، حد پایین</td><td>۶٬۱۱۰ کارگاه صنعتی ۵۰ نفر و بیشتر × ۸۰ میلیون تومان</td><td class="n">۴۸۹ میلیارد تومان</td></tr>
+      <tr><td>هدف سال سوم</td><td>{{sites3}} سایت، اشتراک و راه‌اندازی، تومان جاری</td><td class="n">{{rev3}}</td></tr>
+    </table>
+    <div class="box"><h3>مدل درآمدی</h3><ul>
+      <li>اشتراک سالانه به‌ازای هر سایت تولیدی، نصب روی سرور خود مشتری. قیمت ۸۰ میلیون تومان فرض ماست و پایلوت آن را با صرفه‌جویی واقعی می‌سنجد.</li>
+      <li>در دمو، خرید قابل پوشش پنج کارخانهٔ ساختگی در یک نوبت {{g_buy}} بود، یعنی {{ratio}} برابر اشتراک سالانهٔ همان پنج سایت. موجودی مشترک {{freed}} سرمایه آزاد کرد. عدد واقعی را پایلوت می‌دهد.</li>
+      <li>مسیر گسترش: گلرنگ سیستم ERP را به گروه و به مشتریان بیرونی می‌دهد. قطعه‌یاب ماژولی کنار همان ERP می‌شود.</li>
+    </ul></div>
+  </div>
+  <div class="src">منابع: golrang.com؛ مرکز آمار ایران، طرح آمارگیری کارگاه‌های صنعتی (نتایج ۱۳۹۷ به نقل دنیای اقتصاد)؛ golrangsystem.com. کارگاه‌های کوچک‌تر و معادن و نیروگاه‌ها در این عدد نیستند، پس حد پایین است.</div>
+  <div class="pg">۵</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۶ · رقبا و مزیت ما</div>
+  <h1>کار تکراری‌یابی قطعه در دنیا ثابت شده است؛ <em>مزیت ما بی‌خطا بودن قابل‌اندازه‌گیری، فارسی، و اجرا روی سرور خود گروه است</em></h1>
+  <table>
+    <tr><th>جایگزین</th><th>چطور کار می‌کند</th><th>کمبود</th></tr>
+    <tr><td>جست‌وجو در نرم‌افزار انبار</td><td>متن یکسان</td><td>در دموی ما هیچ جفت مشترکی پیدا نکرد</td></tr>
+    <tr><td>پاک‌سازی با شباهت متن در اکسل</td><td>شرح‌های شبیه را یکی می‌کند</td><td>{{f_wrong}} ادغام اشتباه و {{f_danger}} پیشنهاد انتقال قطعهٔ نادرست در دموی ما</td></tr>
+    <tr><td>نقطهٔ سفارش در ERP یا اکسل</td><td>میانگین مصرف × زمان تأمین</td><td>مصرف گاه‌به‌گاه را نمی‌بیند و هر کارخانه را جدا حساب می‌کند: {{r_fill}} نیاز تأمین شد</td></tr>
+    <tr><td>پروژهٔ یک‌بارهٔ پاک‌سازی کاتالوگ با مشاور</td><td>کار دستی کارشناس</td><td>گران است و با اولین قلم جدید دوباره کثیف می‌شود</td></tr>
+    <tr><td>ابزارهای خارجی مثل Verusen و Sparetech</td><td>یادگیری ماشین روی دادهٔ قطعات</td><td>ابری‌اند؛ در ایران در دسترس نیستند و فارسی نمی‌خوانند</td></tr>
+    <tr class="hl"><td>قطعه‌یاب</td><td>خوانش مدل محلی، شاهد در متن، پیش‌بینی گروهی با کد</td><td>{{g_found}} از {{g_total}} جفت، {{g_wrong}} ادغام اشتباه، {{p_fill}} نیاز تأمین شد، روی سرور گروه</td></tr>
+  </table>
+  <div class="src">وجود ابزارهای خارجی نشان می‌دهد شرکت‌ها برای این مسئله پول می‌دهند. مقایسهٔ عددی فقط با روش‌هایی است که خودمان پیاده و روی همان داده اجرا کردیم.</div>
+  <div class="pg">۶</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۷ · تیم</div>
+  <h1>یک بنیان‌گذار که همین الگو را دو بار ساخته و سنجیده است، <em>و برنامهٔ روشن برای تکمیل تیم</em></h1>
+  <div class="cols c-60">
+    <div class="box"><h3>رشین فراهانی · بنیان‌گذار</h3>
+      <p style="margin-bottom:10px">دانشجوی دکتری مهندسی کامپیوتر</p><ul>
+      <li><b>سندسنج</b>: مغایرت‌گیری بانکی با همین الگو. با مدل محلی {{s_pct}}٪ ردیف‌ها درست بسته شد و {{s_bad}} تطبیق بی‌پشتوانه.</li>
+      <li><b>LedgerGuard</b>: دستیار مالی که مدل محلی فقط پیشنهاد می‌دهد و کد هر رقم را بازمحاسبه می‌کند، با آزمون حمله و شواهد قابل بازتولید. github.com/Rashiin/ledgerguard</li>
+      <li>پژوهش دربارهٔ اینکه خروجی ساختاریافته در Ollama و llama.cpp چطور بی‌صدا پاسخ مدل را تغییر می‌دهد؛ همان لایه‌ای که خوانش قطعه‌یاب رویش ساخته شده است.</li>
+      <li>تحویل سامانه‌های عملیاتی برای کارفرما، از جمله سامانهٔ حضور و کارکرد برای یک گروه صنعتی چندکارگاهی.</li>
+    </ul></div>
+    <div class="box"><h3>جای خالی و برنامهٔ جذب</h3><ul>
+      <li><b>از ماه ۱:</b> یک کارشناس ارشد نگهداری و تعمیرات، پاره‌وقت، برای قواعد هم‌ارزی و بازبینی ادغام‌ها</li>
+      <li><b>ماه ۱:</b> یک مهندس نرم‌افزار برای اتصال به نرم‌افزار انبار و ERP</li>
+      <li>در جذب و تکمیل تیم از شبکهٔ REASON کمک می‌گیریم.</li>
+    </ul></div>
+  </div>
+  <div class="pg">۷</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۸ · برنامهٔ مالی و استفاده از سرمایه</div>
+  <h1>یک میلیارد تومان برای شش ماه؛ <em>بیشترش صرف تیم و اجرای پایلوت</em></h1>
+  <div class="cols c-60">
+    <table>
+      <tr><th>مصرف</th><th class="n">سهم</th><th class="n">میلیون تومان</th><th style="width:30%"></th></tr>
+      {{funds}}
+    </table>
+    <div class="box"><h3>سه سال، میلیون تومان جاری</h3>
+      <table style="font-size:15px"><tr><th></th><th class="n">سال ۱</th><th class="n">سال ۲</th><th class="n">سال ۳</th></tr>{{finance}}</table>
+      <p class="cap" style="margin-top:8px">همهٔ ارقام فرض ماست و در فایل پیش‌بینی مالی با فرمول از یک برگهٔ فرض‌ها حساب می‌شود. سخت‌افزار استنتاج در شبکهٔ داخلی گروه است تا داده بیرون نرود.</p></div>
+  </div>
+  <div class="pg">۸</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۹ · نقشهٔ راه</div>
+  <h1>از موجودی مشترک چند کارخانه <em>به برنامه‌ریزی قطعات کل گروه و گروه‌های صنعتی دیگر</em></h1>
+  <div class="cols c3">
+    <div class="box"><h3>ماه ۷ تا ۱۲</h3><ul>
+      <li>قرارداد تجاری و گسترش به همهٔ سایت‌های تولیدی گروه</li>
+      <li>خواندن پلاک قطعه از روی عکس برای کامل کردن شرح‌های ناقص</li>
+      <li>پیشنهاد هم‌ارز بین برندها با تأیید مهندس</li>
+    </ul></div>
+    <div class="box"><h3>سال دوم</h3><ul>
+      <li>سطح موجودی قطعات حیاتی بی‌سابقهٔ مصرف بر پایهٔ هزینهٔ توقف خط، با نظر مهندس</li>
+      <li>پیش‌بینی با برنامهٔ تعمیرات پیشگیرانه در کنار تاریخچهٔ مصرف</li>
+      <li>ماژول کنار ERP گلرنگ سیستم</li>
+    </ul></div>
+    <div class="box"><h3>سال دوم و سوم</h3><ul>
+      <li>عرضه به گروه‌های صنعتی دیگر</li>
+      <li>دور بعدی سرمایه‌گذاری با عدد واقعی صرفه‌جویی</li>
+      <li>رسیدن به ۴۰ سایت مشتری</li>
+    </ul></div>
+  </div>
+  <div class="pg">۹</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">۱۰ · شواهد و محدودیت‌ها</div>
+  <h1>آنچه اندازه گرفتیم، و <em>آنچه هنوز نمی‌دانیم</em></h1>
+  <div class="cols c2">
+    <div>
+      <table>
+        <tr><th>روی همان داده</th><th class="n">درخواست درست</th><th class="n">قطعهٔ نادرست</th><th class="n">جفت درست</th><th class="n">ادغام اشتباه</th></tr>
+        {{results}}
+      </table>
+      <p class="cap" style="margin-top:10px">{{model_errors}}</p>
+    </div>
+    <div class="box"><h3>ریسک‌ها</h3><ul>
+      <li><b>دادهٔ ساختگی:</b> عدد واقعی را ماه ۲ پایلوت می‌دهد. الگوی مصرف ساختگی از دسته‌های شناخته‌شدهٔ مصرف قطعات پیروی می‌کند، ولی مصرف واقعی شاید کپه‌ای‌تر باشد.</li>
+      <li><b>شرح ناقص:</b> قلمی که شماره ندارد شناسایی نمی‌شود و به صف مهندس می‌رود. سهم این قلم‌ها در دادهٔ واقعی سقف کار را تعیین می‌کند.</li>
+      <li><b>کدگذاری موجود:</b> ارزش اصلی در لحظهٔ درخواست خرید است و به یکپارچه بودن کدها بستگی ندارد، چون درخواست را مهندس با متن آزاد می‌نویسد. اگر کد یکپارچه باشد، کار دقیق‌تر می‌شود.</li>
+      <li><b>هم‌ارزی:</b> جایگزینی بین برندها هرگز خودکار نیست.</li>
+      <li><b>حریم خصوصی:</b> مدل و داده روی سرور داخلی‌اند.</li>
+    </ul></div>
+  </div>
+  <div class="pg">۱۰</div>
+</section>
+
+</body>
+</html>

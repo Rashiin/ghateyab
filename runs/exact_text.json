@@ -1,0 +1,337 @@
+{
+ "config": "exact_text",
+ "groups": [
+  [
+   "A-10352",
+   "D01253"
+  ],
+  [
+   "A-11531",
+   "D00404"
+  ],
+  [
+   "MB5215",
+   "PL/70547"
+  ]
+ ],
+ "reads": {},
+ "suggestions": [],
+ "findings": {
+  "buys": [
+   {
+    "factory": "D",
+    "items": [
+     "D00404"
+    ],
+    "qty": 1,
+    "value": 2790000,
+    "sources": [
+     {
+      "factory": "A",
+      "qty": 1,
+      "items": [
+       "A-11531"
+      ]
+     }
+    ],
+    "group": [
+     "A-11531",
+     "D00404"
+    ]
+   }
+  ],
+  "idle": [],
+  "duplicates": [],
+  "buy_value": 2790000,
+  "idle_value": 0
+ },
+ "requests": [
+  {
+   "id": "PR-001",
+   "factory": "A",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-002",
+   "factory": "A",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-003",
+   "factory": "B",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-004",
+   "factory": "A",
+   "qty": 10,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-005",
+   "factory": "C",
+   "qty": 5,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-006",
+   "factory": "C",
+   "qty": 6,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-007",
+   "factory": "A",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-008",
+   "factory": "B",
+   "qty": 4,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-009",
+   "factory": "C",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-010",
+   "factory": "E",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-011",
+   "factory": "E",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-012",
+   "factory": "E",
+   "qty": 6,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-013",
+   "factory": "D",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-014",
+   "factory": "E",
+   "qty": 6,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-015",
+   "factory": "E",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-016",
+   "factory": "E",
+   "qty": 6,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-017",
+   "factory": "D",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-018",
+   "factory": "E",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-019",
+   "factory": "D",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-020",
+   "factory": "D",
+   "qty": 2,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  },
+  {
+   "id": "PR-021",
+   "factory": "E",
+   "qty": 1,
+   "group": [],
+   "sources": [],
+   "value": 0,
+   "checks": [],
+   "raw": null,
+   "status": "not_in_group"
+  }
+ ],
+ "model_calls": 0,
+ "model_ms": 0,
+ "score": {
+  "pairs_true_identifiable": 277,
+  "pairs_found": 1,
+  "pairs_wrong": 1,
+  "pairs_unsupported": 1,
+  "pairs_missed": 276,
+  "recall_pct": 0.4,
+  "mixed_groups": [
+   [
+    "A-10352",
+    "D01253"
+   ]
+  ],
+  "dangerous_suggestions": 0,
+  "dangerous_value": 0,
+  "safe_buy_value": 2790000,
+  "wrong_pairs": [
+   [
+    "A-10352",
+    "D01253"
+   ]
+  ],
+  "requests": {
+   "right": 3,
+   "wrong": 0,
+   "missed": 18,
+   "right_value": 0,
+   "wrong_value": 0,
+   "verdicts": {
+    "PR-001": "missed",
+    "PR-002": "missed",
+    "PR-003": "missed",
+    "PR-004": "missed",
+    "PR-005": "missed",
+    "PR-006": "missed",
+    "PR-007": "missed",
+    "PR-008": "right",
+    "PR-009": "missed",
+    "PR-010": "missed",
+    "PR-011": "missed",
+    "PR-012": "missed",
+    "PR-013": "missed",
+    "PR-014": "missed",
+    "PR-015": "missed",
+    "PR-016": "missed",
+    "PR-017": "missed",
+    "PR-018": "missed",
+    "PR-019": "missed",
+    "PR-020": "right",
+    "PR-021": "right"
+   }
+  }
+ },
+ "label": "exact_text"
+}

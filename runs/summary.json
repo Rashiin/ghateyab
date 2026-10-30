@@ -1,0 +1,370 @@
+{
+ "model": "qwen2.5:7b-instruct",
+ "items": 406,
+ "requests": 21,
+ "per_factory": {
+  "A": 83,
+  "B": 94,
+  "C": 94,
+  "D": 68,
+  "E": 67
+ },
+ "ceiling_buy_value": 1746730000,
+ "ceiling_idle_value": 752840000,
+ "runs": {
+  "exact_text": {
+   "pairs_true_identifiable": 277,
+   "pairs_found": 1,
+   "pairs_wrong": 1,
+   "pairs_unsupported": 1,
+   "pairs_missed": 276,
+   "recall_pct": 0.4,
+   "dangerous_suggestions": 0,
+   "dangerous_value": 0,
+   "safe_buy_value": 2790000,
+   "requests": {
+    "right": 3,
+    "wrong": 0,
+    "missed": 18,
+    "right_value": 0,
+    "wrong_value": 0
+   },
+   "buy_value": 2790000,
+   "idle_value": 0,
+   "duplicates": 0,
+   "review": 0,
+   "model_calls": 0,
+   "model_ms": 0
+  },
+  "fuzzy_text": {
+   "pairs_true_identifiable": 277,
+   "pairs_found": 7,
+   "pairs_wrong": 62,
+   "pairs_unsupported": 1,
+   "pairs_missed": 270,
+   "recall_pct": 2.5,
+   "dangerous_suggestions": 9,
+   "dangerous_value": 455450000,
+   "safe_buy_value": 2790000,
+   "requests": {
+    "right": 5,
+    "wrong": 16,
+    "missed": 0,
+    "right_value": 179610000,
+    "wrong_value": 466930000
+   },
+   "buy_value": 255770000,
+   "idle_value": 202470000,
+   "duplicates": 9,
+   "review": 0,
+   "model_calls": 0,
+   "model_ms": 0
+  },
+  "ghateyab": {
+   "pairs_true_identifiable": 277,
+   "pairs_found": 224,
+   "pairs_wrong": 0,
+   "pairs_unsupported": 0,
+   "pairs_missed": 53,
+   "recall_pct": 80.9,
+   "dangerous_suggestions": 0,
+   "dangerous_value": 0,
+   "safe_buy_value": 1643150000,
+   "requests": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 1,
+    "right_value": 565210000,
+    "wrong_value": 0
+   },
+   "buy_value": 1643150000,
+   "idle_value": 462560000,
+   "duplicates": 2,
+   "review": 75,
+   "model_calls": 427,
+   "model_ms": 773756
+  },
+  "ghateyab_liar": {
+   "pairs_true_identifiable": 277,
+   "pairs_found": 0,
+   "pairs_wrong": 0,
+   "pairs_unsupported": 0,
+   "pairs_missed": 277,
+   "recall_pct": 0.0,
+   "dangerous_suggestions": 0,
+   "dangerous_value": 0,
+   "safe_buy_value": 0,
+   "requests": {
+    "right": 1,
+    "wrong": 0,
+    "missed": 20,
+    "right_value": 0,
+    "wrong_value": 0
+   },
+   "buy_value": 0,
+   "idle_value": 0,
+   "duplicates": 0,
+   "review": 403,
+   "model_calls": 427,
+   "model_ms": 0
+  }
+ },
+ "liar_seeds": {
+  "seeds": 20,
+  "worst_wrong": 0
+ },
+ "stock": {
+  "service": 0.95,
+  "policies": {
+   "rule": {
+    "demanded": 7664,
+    "served": 5311,
+    "fill_pct": 69.3,
+    "stockouts": 1302,
+    "short_value": 42408930000,
+    "transfers": 0,
+    "wrong_transfers": 0,
+    "avg_stock_value": 7861967500,
+    "level_value": 20771520000,
+    "pools": 0,
+    "above_level": 15203900000,
+    "below_level": 5621060000
+   },
+   "site": {
+    "demanded": 7664,
+    "served": 7190,
+    "fill_pct": 93.8,
+    "stockouts": 239,
+    "short_value": 4791320000,
+    "transfers": 0,
+    "wrong_transfers": 0,
+    "avg_stock_value": 34737146250,
+    "level_value": 55434140000,
+    "pools": 0,
+    "above_level": 6344140000,
+    "below_level": 31423920000
+   },
+   "pooled_ghateyab": {
+    "demanded": 7664,
+    "served": 7278,
+    "fill_pct": 95.0,
+    "stockouts": 192,
+    "short_value": 4053770000,
+    "transfers": 500,
+    "wrong_transfers": 0,
+    "avg_stock_value": 28345817083,
+    "level_value": 49156200000,
+    "pools": 87,
+    "above_level": 4874160000,
+    "below_level": 23676000000
+   },
+   "pooled_fuzzy_text": {
+    "demanded": 7664,
+    "served": 7145,
+    "fill_pct": 93.2,
+    "stockouts": 261,
+    "short_value": 5277590000,
+    "transfers": 17,
+    "wrong_transfers": 62,
+    "avg_stock_value": 33136772500,
+    "level_value": 53761520000,
+    "pools": 33,
+    "above_level": 6560700000,
+    "below_level": 30882780000
+   },
+   "pooled_ideal": {
+    "demanded": 7664,
+    "served": 7296,
+    "fill_pct": 95.2,
+    "stockouts": 182,
+    "short_value": 4032090000,
+    "transfers": 609,
+    "wrong_transfers": 0,
+    "avg_stock_value": 27792397917,
+    "level_value": 48601790000,
+    "pools": 96,
+    "above_level": 4713480000,
+    "below_level": 22960910000
+   }
+  },
+  "curve": {
+   "rule": [
+    {
+     "x": 1,
+     "demanded": 7664,
+     "served": 5311,
+     "fill_pct": 69.3,
+     "stockouts": 1302,
+     "short_value": 42408930000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 7861967500
+    },
+    {
+     "x": 2,
+     "demanded": 7664,
+     "served": 5877,
+     "fill_pct": 76.7,
+     "stockouts": 971,
+     "short_value": 35656010000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 10785511667
+    },
+    {
+     "x": 3,
+     "demanded": 7664,
+     "served": 6183,
+     "fill_pct": 80.7,
+     "stockouts": 800,
+     "short_value": 32447350000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 13814292500
+    },
+    {
+     "x": 4,
+     "demanded": 7664,
+     "served": 6409,
+     "fill_pct": 83.6,
+     "stockouts": 661,
+     "short_value": 30161830000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 17002597500
+    },
+    {
+     "x": 6,
+     "demanded": 7664,
+     "served": 6675,
+     "fill_pct": 87.1,
+     "stockouts": 525,
+     "short_value": 26676170000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 23096803750
+    },
+    {
+     "x": 9,
+     "demanded": 7664,
+     "served": 6897,
+     "fill_pct": 90.0,
+     "stockouts": 407,
+     "short_value": 21411430000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 33944327500
+    },
+    {
+     "x": 12,
+     "demanded": 7664,
+     "served": 7025,
+     "fill_pct": 91.7,
+     "stockouts": 336,
+     "short_value": 19966820000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 44414820417
+    }
+   ],
+   "site": [
+    {
+     "x": 0.8,
+     "demanded": 7664,
+     "served": 6551,
+     "fill_pct": 85.5,
+     "stockouts": 558,
+     "short_value": 12549530000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 22303491250
+    },
+    {
+     "x": 0.9,
+     "demanded": 7664,
+     "served": 7000,
+     "fill_pct": 91.3,
+     "stockouts": 343,
+     "short_value": 6668380000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 28384203333
+    },
+    {
+     "x": 0.95,
+     "demanded": 7664,
+     "served": 7190,
+     "fill_pct": 93.8,
+     "stockouts": 239,
+     "short_value": 4791320000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 34737146250
+    },
+    {
+     "x": 0.98,
+     "demanded": 7664,
+     "served": 7350,
+     "fill_pct": 95.9,
+     "stockouts": 150,
+     "short_value": 2770790000,
+     "transfers": 0,
+     "wrong_transfers": 0,
+     "avg_stock_value": 45613593750
+    }
+   ],
+   "pooled": [
+    {
+     "x": 0.8,
+     "demanded": 7664,
+     "served": 6743,
+     "fill_pct": 88.0,
+     "stockouts": 454,
+     "short_value": 10172120000,
+     "transfers": 740,
+     "wrong_transfers": 0,
+     "avg_stock_value": 18313940000
+    },
+    {
+     "x": 0.9,
+     "demanded": 7664,
+     "served": 7109,
+     "fill_pct": 92.8,
+     "stockouts": 279,
+     "short_value": 5749230000,
+     "transfers": 581,
+     "wrong_transfers": 0,
+     "avg_stock_value": 22523563333
+    },
+    {
+     "x": 0.95,
+     "demanded": 7664,
+     "served": 7278,
+     "fill_pct": 95.0,
+     "stockouts": 192,
+     "short_value": 4053770000,
+     "transfers": 500,
+     "wrong_transfers": 0,
+     "avg_stock_value": 28345817083
+    },
+    {
+     "x": 0.98,
+     "demanded": 7664,
+     "served": 7404,
+     "fill_pct": 96.6,
+     "stockouts": 123,
+     "short_value": 2398610000,
+     "transfers": 426,
+     "wrong_transfers": 0,
+     "avg_stock_value": 37314448333
+    }
+   ]
+  },
+  "classes": {
+   "intermittent": 280,
+   "erratic": 9,
+   "smooth": 63,
+   "lumpy": 54
+  }
+ }
+}

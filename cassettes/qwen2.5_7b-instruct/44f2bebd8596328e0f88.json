@@ -1,0 +1,70 @@
+{
+ "request": {
+  "model": "qwen2.5:7b-instruct",
+  "stream": false,
+  "format": {
+   "type": "object",
+   "properties": {
+    "category": {
+     "type": "string",
+     "enum": [
+      "bearing",
+      "contactor",
+      "plc",
+      "inverter",
+      "pneumatic_cylinder",
+      "sensor",
+      "mechanical_seal",
+      "filter",
+      "belt",
+      "chain",
+      "other"
+     ]
+    },
+    "manufacturer": {
+     "type": "string",
+     "enum": [
+      "SKF",
+      "FAG",
+      "NSK",
+      "Siemens",
+      "Schneider",
+      "Festo",
+      "Omron",
+      "Sick",
+      "Burgmann",
+      "Hydac",
+      "Optibelt",
+      "Renold",
+      "Danfoss",
+      "unknown"
+     ]
+    },
+    "part_number": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "category",
+    "manufacturer",
+    "part_number"
+   ]
+  },
+  "options": {
+   "temperature": 0,
+   "seed": 7
+  },
+  "messages": [
+   {
+    "role": "system",
+    "content": "You read one line from a factory's spare-parts list. Lines mix Persian and English and are written by storekeepers. Return JSON only.\ncategory: one of bearing, contactor, plc, inverter, pneumatic_cylinder, sensor, mechanical_seal, filter, belt, chain, other.\nmanufacturer: the brand named in the line, written as one of the listed names, or unknown if no brand is named. Persian spellings count, for example «اس کا اف» is SKF and «زیمنس» is Siemens.\npart_number: the manufacturer's complete part number or designation, in Latin letters and ASCII digits, with every suffix the line gives. For bearings, Persian words for seals become the suffix: rubber seals on both sides «دوطرف لاستیک» is 2RS, metal shields on both sides «دوطرف فلزی» is 2Z, and «لقی C3» is C3. If the line gives no part number, return an empty string. Never complete or guess a number that is not written in the line."
+   },
+   {
+    "role": "user",
+    "content": "Brands: SKF, FAG, NSK, Siemens, Schneider, Festo, Omron, Sick, Burgmann, Hydac, Optibelt, Renold, Danfoss\nLine: بلبرینگ NSK 6206DDU موتور پمپ"
+   }
+  ]
+ },
+ "content": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6206DDU\"\n}",
+ "elapsed_ms": 1646
+}

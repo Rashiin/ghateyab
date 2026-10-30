@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قطعه‌یاب</title>
+<style>
+@font-face { font-family: "Vazirmatn"; src: url(data:font/woff2;base64,/*FONT*/) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  --bg: #f6f7f5; --panel: #ffffff; --ink: #1d2320; --muted: #5d6762; --line: #e1e5e2; --soft: #eef1ef;
+  --accent: #0f6b55; --accent-soft: #e2f1ec; --model: #4b4fb8; --model-soft: #ebebfa;
+  --warn: #9a5b00; --warn-soft: #fbf0dc; --bad: #b3261e; --bad-soft: #fbe5e3; --ok: #1d7a3e; --ok-soft: #e3f3e8;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121513; --panel: #1a1e1c; --ink: #e7ece9; --muted: #9aa49f; --line: #2c322f; --soft: #222825;
+  --accent: #45c09f; --accent-soft: #173229; --model: #9ea2ff; --model-soft: #24254a;
+  --warn: #e8b05a; --warn-soft: #33281a; --bad: #ff8a80; --bad-soft: #3a1f1d; --ok: #6fd28f; --ok-soft: #1a3022;
+} }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.75 "Vazirmatn", Tahoma, sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+header.top { background: var(--panel); border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+.brand { font-weight: 800; font-size: 22px; }
+.brand small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+.synthetic { font-size: 12.5px; color: var(--warn); background: var(--warn-soft); padding: 4px 10px; border-radius: 99px; }
+h1 { font-size: 30px; line-height: 1.5; margin: 36px 0 8px; letter-spacing: -.4px; }
+h1 em { font-style: normal; color: var(--accent); }
+.lead { color: var(--muted); max-width: 800px; margin: 0 0 24px; font-size: 16px; }
+h2 { font-size: 20px; margin: 40px 0 6px; }
+.sub { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.flow div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font-size: 13.5px; color: var(--muted); }
+.flow b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
+.flow .m b { color: var(--model); } .flow .c b { color: var(--accent); }
+.cmp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.cmp .card { cursor: pointer; }
+.cmp .card[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.cmp h3 { margin: 0 0 2px; font-size: 16px; } .cmp p { margin: 0 0 12px; font-size: 13px; color: var(--muted); min-height: 42px; }
+.big { font-size: 32px; font-weight: 800; line-height: 1.2; }
+.big small { font-size: 14px; font-weight: 500; color: var(--muted); }
+.stats { display: grid; gap: 2px; margin-top: 10px; font-size: 13.5px; }
+.bad { color: var(--bad); } .ok { color: var(--ok); } .warn { color: var(--warn); }
+.liar { margin-top: 12px; display: flex; gap: 14px; align-items: flex-start; background: var(--model-soft); border-color: transparent; }
+.liar .big { color: var(--model); min-width: 64px; text-align: center; }
+.liar p { margin: 0; font-size: 14px; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 40px; position: sticky; top: 0; background: var(--bg); z-index: 2; overflow-x: auto; }
+.tabs button { font: inherit; border: 0; background: none; padding: 10px 14px; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-color: var(--accent); font-weight: 700; }
+.find { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 10px; }
+.find.danger { border-color: var(--bad); }
+.find .head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.find .head b { font-size: 16px; }
+.money { font-weight: 800; font-size: 18px; color: var(--accent); white-space: nowrap; }
+.danger .money { color: var(--bad); }
+.tag { font-size: 12px; padding: 2px 9px; border-radius: 99px; background: var(--soft); color: var(--muted); white-space: nowrap; }
+.tag.model { background: var(--model-soft); color: var(--model); } .tag.bad { background: var(--bad-soft); color: var(--bad); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 8px; }
+td, th { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+th { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+td.num, th.num { text-align: left; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rowid { font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: var(--muted); direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+.pn { font-family: ui-monospace, Menlo, monospace; font-size: 12.5px; direction: ltr; unicode-bidi: isolate; }
+.checks { list-style: none; padding: 0; margin: 6px 0 0; font-size: 13px; }
+.checks li::before { content: "✓ "; color: var(--ok); font-weight: 700; }
+.checks li.no::before { content: "✗ "; color: var(--bad); }
+.raw summary { cursor: pointer; color: var(--model); font-size: 13px; }
+.raw pre { background: var(--soft); padding: 8px; border-radius: 8px; direction: ltr; text-align: left; font-size: 12px; white-space: pre-wrap; margin: 4px 0 0; }
+.note { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
+.tw { overflow-x: auto; }
+.tw table { min-width: 640px; }
+.data-wrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 20px; }
+footer { margin: 60px 0 40px; color: var(--muted); font-size: 13px; }
+[hidden] { display: none !important; }
+.pol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.pol .card { padding: 14px; } .pol h3 { margin: 0 0 4px; font-size: 14.5px; } .pol p { margin: 0 0 8px; font-size: 12.5px; color: var(--muted); min-height: 40px; }
+.pol .card.hl { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.chart { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin-top: 12px; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart text { fill: var(--muted); font: 11px "Vazirmatn", Tahoma, sans-serif; }
+.chart .ax { stroke: var(--line); } .chart .s-rule { stroke: var(--warn); fill: var(--warn); }
+.chart .s-site { stroke: var(--model); fill: var(--model); } .chart .s-pooled { stroke: var(--accent); fill: var(--accent); }
+.chart polyline { fill: none !important; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+.legend i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-left: 6px; }
+.spark { display: inline-block; vertical-align: middle; }
+.spark rect { fill: var(--accent); }
+@media (max-width: 760px) { .cmp, .flow, .pol { grid-template-columns: 1fr; } h1 { font-size: 24px; } .cmp p { min-height: 0; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">قطعه‌یاب <small>یک نگاه به قطعات یدکی همهٔ کارخانه‌های گروه</small></div>
+  <span class="synthetic">داده ساختگی · پنج کارخانهٔ فرضی</span>
+</div></header>
+
+<main class="wrap">
+  <h1 id="h1"></h1>
+  <p class="lead" id="lead"></p>
+
+  <div class="flow">
+    <div class="m"><b>۱. خواندن با مدل محلی</b>شرح فارسی و لاتین انباردار را می‌خواند: سازنده و شمارهٔ قطعه</div>
+    <div class="c"><b>۲. بررسی کد</b>سازنده و شمارهٔ کامل باید در خود شرح نوشته شده باشد؛ پسوند جاافتاده یعنی رد</div>
+    <div class="c"><b>۳. یکی کردن و پیش‌بینی</b>فقط قلم‌های تأییدشده یکی می‌شوند؛ نیاز هر قطعه در کل گروه از تاریخچهٔ مصرف پیش‌بینی می‌شود</div>
+    <div><b>۴. مهندس</b>هم‌ارزهای بین برندها و شرح‌های ناقص را تأیید یا تکمیل می‌کند</div>
+  </div>
+
+  <h2>سه روش روی همان فهرست‌ها</h2>
+  <p class="sub">روی هر کارت بزنید تا یافته‌های همان روش را ببینید. داده ساختگی است و قطعهٔ واقعی هر قلم از پیش معلوم است، پس هر ادغام سنجیده می‌شود.</p>
+  <div class="cmp" id="cmp"></div>
+  <div class="card liar" id="liar"></div>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="requests" aria-selected="true">درخواست‌های خرید</button>
+    <button role="tab" data-tab="stock" aria-selected="false">پیش‌بینی و موجودی مشترک</button>
+    <button role="tab" data-tab="finds" aria-selected="false">یکی کردن فهرست‌ها</button>
+    <button role="tab" data-tab="groups" aria-selected="false">قطعات مشترک</button>
+    <button role="tab" data-tab="review" aria-selected="false">صف مهندس</button>
+    <button role="tab" data-tab="data" aria-selected="false">فهرست کارخانه‌ها</button>
+  </nav>
+  <section id="tab-requests"></section>
+  <section id="tab-stock" hidden></section>
+  <section id="tab-finds" hidden></section>
+  <section id="tab-groups" hidden></section>
+  <section id="tab-review" hidden></section>
+  <section id="tab-data" hidden></section>
+  <footer id="footer"></footer>
+</main>
+
+<script>
+const DATA = /*DATA*/;
+const D = DATA.factories, RUNS = DATA.runs, S = DATA.summary, TRUTH = DATA.truth, STOCK = DATA.stock;
+const FA = "۰۱۲۳۴۵۶۷۸۹";
+const fa = s => String(s).replace(/[0-9]/g, d => FA[d]);
+const num = n => fa(Math.round(n).toLocaleString("en-US")).replace(/,/g, "٬");
+const toman = n => n >= 1e9 ? `${fa((n / 1e9).toFixed(2).replace(/\.?0+$/, "")).replace(".", "٫")} میلیارد تومان`
+                 : n >= 1e6 ? `${fa((n / 1e6).toFixed(1).replace(/\.0$/, "")).replace(".", "٫")} میلیون تومان` : `${num(n)} تومان`;
+const count = n => n ? num(n) : "صفر";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const items = Object.fromEntries(D.items.map(i => [i.id, i]));
+const F = D.factories;
+const LABELS = {
+  exact_text: ["شرح یکسان", "دو قلم یکی‌اند اگر شرحشان عیناً یکی باشد؛ کاری که جست‌وجوی معمول در نرم‌افزار انبار می‌کند"],
+  fuzzy_text: ["شباهت متن", "دو قلم یکی‌اند اگر شرحشان دست‌کم ۸۵٪ شبیه باشد؛ روش رایج پاک‌سازی داده در اکسل"],
+  ghateyab: ["قطعه‌یاب", "مدل محلی شرح را می‌خواند، کد شاهد را در خود متن پیدا می‌کند"],
+};
+let current = "ghateyab";
+
+function header() {
+  const g = S.runs.ghateyab;
+  const rq = g.requests;
+  document.getElementById("h1").innerHTML = `پیش از هر خرید قطعه، انبار همهٔ کارخانه‌ها گشته می‌شود؛ <em>بدون حتی یک پیشنهاد قطعهٔ اشتباه</em>`;
+  document.getElementById("lead").textContent =
+    `از ${num(S.requests)} درخواست خرید این هفته که مهندسان با متن آزاد نوشته‌اند، ${toman(rq.right_value)} در انبار خود گروه مازاد بود. با پیش‌بینی نیاز در سطح گروه، همان قطعات با ${toman(S.stock.policies.site.avg_stock_value - S.stock.policies.pooled_ghateyab.avg_stock_value)} سرمایهٔ کمتر و سطح خدمت ${fa(S.stock.policies.pooled_ghateyab.fill_pct).replace(".", "٫")}٪ تأمین شد. پنج کارخانهٔ فرضی با ${num(S.items)} قلم قطعهٔ یدکی، هرکدام با کدگذاری و نوشتار خودش. یک قطعه در یکی «بلبرینگ SKF 6205-2RS» است و در دیگری «بلبرینگ ۶۲۰۵ دوطرف لاستیک اس کا اف». قطعه‌یاب این‌ها را یکی می‌کند، و ۶۲۰۵ با آب‌بند فلزی یا لقی C3 را هرگز با آن یکی نمی‌کند، چون نصب قطعهٔ اشتباه یعنی توقف خط.`;
+}
+
+function cmp() {
+  const el = document.getElementById("cmp");
+  el.innerHTML = Object.keys(LABELS).map(k => {
+    const r = S.runs[k];
+    return `<div class="card" data-run="${k}" role="button" tabindex="0" aria-pressed="${k === current}">
+      <h3>${LABELS[k][0]}</h3><p>${LABELS[k][1]}</p>
+      <div class="big">${count(r.pairs_found)} <small>از ${num(r.pairs_true_identifiable)} جفت قطعهٔ مشترک پیدا شد</small></div>
+      <div class="stats">
+        <span class="${r.pairs_wrong ? "bad" : "ok"}">ادغام اشتباه: <b>${num(r.pairs_wrong)}</b> جفت</span>
+        <span class="${r.dangerous_suggestions ? "bad" : "ok"}">پیشنهاد انتقال قطعهٔ نادرست: <b>${num(r.dangerous_suggestions)}</b>${r.dangerous_value ? ` (${toman(r.dangerous_value)})` : ""}</span>
+        <span>خرید قابل پوشش از انبار گروه: <b>${toman(r.safe_buy_value)}</b></span>
+        <span class="${r.requests.wrong ? "bad" : "ok"}">درخواست خرید: <b>${num(r.requests.right)}</b> از ${num(S.requests)} درست، <b>${num(r.requests.wrong)}</b> پیشنهاد قطعهٔ نادرست</span>
+      </div></div>`;
+  }).join("");
+  el.querySelectorAll(".card").forEach(c => {
+    const go = () => { current = c.dataset.run; cmp(); render(); };
+    c.onclick = go; c.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } };
+  });
+  const l = S.runs.ghateyab_liar;
+  document.getElementById("liar").innerHTML = `<div class="big">${l.pairs_wrong ? num(l.pairs_wrong) : "صفر"}</div>
+    <p><b>آزمون مدل دروغگو.</b> مدل را با برنامه‌ای عوض کردیم که خطرناک‌ترین خوانش ممکن را می‌دهد: شماره را پیش از پسوند می‌بُرد، شمارهٔ قطعهٔ همسایه را می‌گوید، یا شمارهٔ ناقص را از خودش کامل می‌کند. نتیجه: ${l.pairs_wrong ? num(l.pairs_wrong) : "هیچ"} ادغام اشتباه. مدل بد فقط کمتر پیدا می‌کند؛ نمی‌تواند دو قطعهٔ متفاوت را یکی کند.</p>`;
+}
+
+function itemRows(ids, run) {
+  return `<div class="tw"><table><tr><th>کارخانه</th><th>کد</th><th>شرح انباردار</th><th class="num">موجودی</th><th class="num">مصرف ۱۲ ماه</th><th class="num">درخواست خرید</th></tr>${ids.map(i => {
+    const it = items[i], rd = run.reads && run.reads[i];
+    return `<tr><td>${esc(F[it.factory])}</td><td><span class="rowid">${esc(i)}</span></td><td>${esc(it.desc)}${rd && rd.identified ? ` <span class="tag model">خوانش: <span class="pn">${esc(rd.brand)} ${esc(rd.part_number)}</span></span>` : ""}</td>
+      <td class="num">${num(it.stock)}</td><td class="num">${num(it.used_12m)}</td><td class="num">${it.open_request ? num(it.open_request) : ""}</td></tr>`;
+  }).join("")}</table></div>`;
+}
+
+const partOf = i => TRUTH.items[i].part;
+const mixed = g => new Set(g.map(partOf)).size > 1;
+
+function renderFinds() {
+  const run = RUNS[current], f = run.findings;
+  const buys = f.buys.map(b => {
+    const bad = mixed(b.group);
+    return `<div class="find ${bad ? "danger" : ""}"><div class="head">
+      <b>${esc(F[b.factory])} می‌خواهد ${num(b.qty)} عدد بخرد؛ ${b.sources.map(s => `${esc(F[s.factory])} ${num(s.qty)} عدد مازاد دارد`).join(" و ")}</b>
+      <span class="money">${toman(b.value)}</span></div>
+      ${bad ? `<div class="note bad">این ادغام اشتباه است: قطعه‌های این گروه یکی نیستند و انتقالشان یعنی نصب قطعهٔ نادرست.</div>` : ""}
+      ${itemRows(b.group, run)}</div>`;
+  }).join("");
+  const idle = f.idle.map(x => `<div class="find ${mixed(x.group) ? "danger" : ""}"><div class="head">
+      <b>${esc(F[x.factory])} ${num(x.qty)} عدد دارد که یک سال مصرف نشده، و ${x.users.map(u => esc(F[u])).join(" و ")} همین قطعه را مصرف می‌کند</b>
+      <span class="money">${toman(x.value)}</span></div>${itemRows(x.group, run)}</div>`).join("");
+  const dups = f.duplicates.map(x => `<div class="find"><div class="head"><b>یک قطعه با دو کد در ${esc(F[x.factory])}</b></div>${itemRows(x.items, run)}</div>`).join("");
+  document.getElementById("tab-finds").innerHTML = `
+    <h2>خرید قابل پوشش از انبار گروه <span class="sub">· ${toman(f.buy_value)}</span></h2>
+    <p class="sub">مازاد هر کارخانه = موجودی منهای مصرف ماهانه × (زمان تأمین + یک ماه). همه را کد از ردیف‌ها حساب می‌کند.</p>${buys || "<p>یافته‌ای نیست.</p>"}
+    <h2>موجودی راکد که جای دیگری مصرف می‌شود <span class="sub">· ${toman(f.idle_value)}</span></h2>${idle || "<p>یافته‌ای نیست.</p>"}
+    <h2>کد تکراری در یک کارخانه</h2>${dups || "<p>یافته‌ای نیست.</p>"}`;
+}
+
+function readBlock(i, run) {
+  const rd = run.reads[i];
+  if (!rd) return "";
+  return `<ul class="checks">${rd.checks.map(c => `<li class="${c.ok ? "" : "no"}">${esc(c.check)} <span class="note">(${esc(c.detail)})</span></li>`).join("")}</ul>
+    <details class="raw"><summary>خروجی خام مدل</summary><pre>${esc(rd.raw)}</pre></details>`;
+}
+
+function renderGroups() {
+  const run = RUNS[current];
+  document.getElementById("tab-groups").innerHTML = `<h2>قطعه‌هایی که در بیش از یک قلم پیدا شد</h2>
+    <p class="sub">${num(run.groups.length)} گروه. گروه قرمز قطعه‌های متفاوت را یکی کرده است.</p>` +
+    run.groups.map(g => `<div class="find ${mixed(g) ? "danger" : ""}">${mixed(g) ? `<span class="tag bad">ادغام اشتباه</span>` : ""}${itemRows(g, run)}</div>`).join("");
+}
+
+function renderReview() {
+  const run = RUNS[current];
+  if (current !== "ghateyab") {
+    document.getElementById("tab-review").innerHTML = `<h2>صف مهندس</h2><p class="sub">این روش چیزی را برای بررسی جدا نمی‌کند؛ یا یکی می‌کند یا نه.</p>`;
+    return;
+  }
+  const eq = run.suggestions.filter(s => s.kind === "equivalent").map(s => `<div class="find"><div class="head"><b>هم‌ارز احتمالی</b><span class="tag">ادغام نمی‌شود</span></div>
+      <p class="note">${esc(s.text)}</p>${itemRows(s.groups.flat(), run)}</div>`).join("");
+  const un = run.suggestions.filter(s => s.kind === "unidentified").map(s => `<div class="find"><div class="head"><b>${esc(items[s.item].desc)}</b><span class="note"><span class="rowid">${esc(s.item)}</span> · ${esc(F[items[s.item].factory])}</span></div>
+      <p class="note">${esc(s.text)}</p>${readBlock(s.item, run)}</div>`).join("");
+  document.getElementById("tab-review").innerHTML = `<h2>هم‌ارزهای بین برندها</h2>${eq || "<p>موردی نیست.</p>"}<h2>شرح‌هایی که کافی نبود</h2>
+    <p class="sub">مدل شاید چیزی خوانده باشد، ولی کد شاهدش را در متن پیدا نکرد. این قلم‌ها با هیچ قلم دیگری یکی نشدند.</p>${un}`;
+}
+
+function renderData() {
+  document.getElementById("tab-data").innerHTML = Object.entries(F).map(([k, name]) => {
+    const rows = D.items.filter(i => i.factory === k);
+    return `<h2>${esc(name)} <span class="sub">· ${num(rows.length)} قلم</span></h2><div class="data-wrap"><table>
+      <tr><th>کد</th><th>شرح</th><th class="num">موجودی</th><th class="num">مصرف ۳۶ ماه · جمع سال آخر</th><th class="num">درخواست خرید</th><th class="num">آخرین قیمت</th></tr>
+      ${rows.map(i => `<tr><td><span class="rowid">${esc(i.id)}</span></td><td>${esc(i.desc)}</td><td class="num">${num(i.stock)}</td><td class="num">${spark(i.history)} ${num(i.used_12m)}</td><td class="num">${i.open_request ? num(i.open_request) : ""}</td><td class="num">${num(i.price)}</td></tr>`).join("")}
+    </table></div>`;
+  }).join("");
+}
+
+function renderRequests() {
+  const run = RUNS[current], reqs = Object.fromEntries(D.requests.map(r => [r.id, r]));
+  const verdicts = run.score.requests.verdicts;
+  const cards = run.requests.map(x => {
+    const q = reqs[x.id], v = verdicts[x.id], bad = v === "wrong";
+    const src = x.sources.map(s => s.own ? `${num(s.qty)} عدد در انبار خودتان` : `${num(s.qty)} عدد مازاد در ${esc(F[s.factory])}`).join(" و ");
+    const msg = {
+      covered: `${src}`,
+      no_spare: "در گروه هست ولی هیچ کارخانه‌ای مازاد ندارد؛ خرید کنید",
+      need_number: "شمارهٔ قطعه یا سازنده در درخواست نیامده است. پیش از جست‌وجو، شماره یا عکس پلاک را از درخواست‌دهنده بخواهید",
+      equivalent: "دقیقاً همین قطعه در گروه نیست. هم‌ارز احتمالی از برند دیگر هست که مهندس باید تأیید کند",
+      not_in_group: "در گروه نیست؛ خرید کنید",
+    }[x.status];
+    return `<div class="find ${bad ? "danger" : ""}"><div class="head">
+      <b>«${esc(q.text)}» · ${num(q.qty)} عدد</b><span class="note"><span class="rowid">${esc(x.id)}</span> · ${esc(F[q.factory])}</span></div>
+      <div class="head" style="margin-top:6px"><span>${msg}${x.reading ? ` <span class="tag model">خوانش: <span class="pn">${esc(x.reading)}</span></span>` : ""}</span>
+      ${x.value ? `<span class="money">${toman(x.value)}</span>` : ""}</div>
+      ${bad ? `<div class="note bad">قطعهٔ پیشنهادی با درخواست یکی نیست. ارسال آن یعنی نصب قطعهٔ نادرست.</div>` : ""}
+      ${x.checks && x.checks.length ? `<ul class="checks">${x.checks.map(c => `<li class="${c.ok ? "" : "no"}">${esc(c.check)} <span class="note">(${esc(c.detail)})</span></li>`).join("")}</ul>` : ""}
+      ${x.raw ? `<details class="raw"><summary>خروجی خام مدل</summary><pre>${esc(x.raw)}</pre></details>` : ""}
+      ${x.group.length ? itemRows(x.group, run) : ""}</div>`;
+  }).join("");
+  const r = run.score.requests;
+  document.getElementById("tab-requests").innerHTML = `<h2>درخواست‌های خرید این هفته <span class="sub">· ${toman(r.right_value)} قابل پوشش از انبار گروه</span></h2>
+    <p class="sub">مهندسان نگهداری درخواست را با متن آزاد می‌نویسند، هر نرم‌افزار و کدگذاری‌ای که شرکت داشته باشد. قطعه‌یاب پیش از خرید، انبار همهٔ کارخانه‌ها را می‌گردد. مازاد هر کارخانه = موجودی منهای مصرف ماهانه × (زمان تأمین + یک ماه).</p>${cards}`;
+}
+
+const pct = x => `${fa(String(x).replace(/\.0$/, "")).replace(".", "٫")}٪`;
+const POLICY = {
+  rule: ["قاعدهٔ رایج", "میانگین مصرف ماهانه × (زمان تأمین + یک ماه)، هر کارخانه جدا"],
+  site: ["پیش‌بینی هر کارخانه", `پیش‌بینی گاه‌به‌گاه و پوشش ${pct(S.stock.service * 100)} نیاز دورهٔ تأمین، هر کارخانه جدا`],
+  pooled_ghateyab: ["موجودی مشترک قطعه‌یاب", "همان پیش‌بینی برای کل گروه، روی قطعه‌هایی که قطعه‌یاب یکی کرد؛ کارخانهٔ کم‌آورده از دیگری می‌گیرد"],
+  pooled_fuzzy_text: ["موجودی مشترک با شباهت متن", "همان کار، روی گروه‌های شباهت متن"],
+};
+
+function chart() {
+  const C = S.stock.curve, W = 720, H = 300, L = 56, R = 16, T = 16, B = 40;
+  const all = [...C.rule, ...C.site, ...C.pooled];
+  const xs = all.map(p => p.avg_stock_value / 1e9), ys = all.map(p => p.fill_pct);
+  const x0 = 0, x1 = Math.ceil(Math.max(...xs) / 10) * 10, y0 = Math.floor(Math.min(...ys) / 10) * 10, y1 = 100;
+  const X = v => L + (v - x0) / (x1 - x0) * (W - L - R), Y = v => T + (y1 - v) / (y1 - y0) * (H - T - B);
+  let g = "";
+  for (let v = y0; v <= y1; v += 10) g += `<line class="ax" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${pct(v)}</text>`;
+  for (let v = x0; v <= x1; v += 10) g += `<text x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${fa(v)}</text>`;
+  g += `<text x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle">میانگین سرمایهٔ خوابیده در قطعات، میلیارد تومان</text>`;
+  const line = (pts, cls, lab) => `<polyline class="${cls}" fill="none" stroke-width="2.5" points="${pts.map(p => `${X(p.avg_stock_value / 1e9)},${Y(p.fill_pct)}`).join(" ")}"/>` +
+    pts.map(p => `<circle class="${cls}" r="4" cx="${X(p.avg_stock_value / 1e9)}" cy="${Y(p.fill_pct)}"><title>${lab(p)}: ${pct(p.fill_pct)} نیاز تأمین شد، ${toman(p.avg_stock_value)}</title></circle>`).join("");
+  g += line(C.rule, "s-rule", p => `قاعدهٔ رایج با ${fa(p.x)} ماه ذخیره`);
+  g += line(C.site, "s-site", p => `هر کارخانه جدا، پوشش ${pct(p.x * 100)}`);
+  g += line(C.pooled, "s-pooled", p => `موجودی مشترک، پوشش ${pct(p.x * 100)}`);
+  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="سطح خدمت در برابر سرمایه برای سه سیاست موجودی">${g}</svg>
+    <div class="legend"><span><i style="background:var(--warn)"></i>قاعدهٔ رایج، ۱ تا ۱۲ ماه ذخیره</span><span><i style="background:var(--model)"></i>پیش‌بینی هر کارخانه جدا</span><span><i style="background:var(--accent)"></i>موجودی مشترک قطعه‌یاب</span></div></div>`;
+}
+
+function spark(h) {
+  const m = Math.max(1, ...h), w = 3, gap = 1;
+  return `<svg class="spark" width="${h.length * (w + gap)}" height="22" aria-hidden="true">${h.map((v, i) => `<rect x="${i * (w + gap)}" y="${22 - v / m * 22}" width="${w}" height="${v / m * 22}"/>`).join("")}</svg>`;
+}
+
+function renderStock() {
+  const P = S.stock.policies, lv = STOCK.levels, reads = RUNS.ghateyab.reads;
+  const cards = Object.entries(POLICY).map(([k, [name, text]]) => {
+    const r = P[k];
+    return `<div class="card ${k === "pooled_ghateyab" ? "hl" : ""}"><h3>${name}</h3><p>${text}</p>
+      <div class="big">${pct(r.fill_pct)} <small>نیاز تأمین شد</small></div>
+      <div class="stats"><span>سرمایهٔ خوابیده: <b>${toman(r.avg_stock_value)}</b></span>
+      <span>ماه‌هایی که قطعه نبود: <b>${num(r.stockouts)}</b></span>
+      ${r.transfers ? `<span>انتقال بین کارخانه‌ها: <b>${num(r.transfers)}</b> عدد</span>` : ""}
+      <span class="${r.wrong_transfers ? "bad" : "ok"}">ارسال قطعهٔ نادرست: <b>${count(r.wrong_transfers)}</b></span></div></div>`;
+  }).join("");
+  const price = i => items[i].price;
+  const rows = STOCK.pools.map(g => {
+    const sum = p => g.reduce((a, i) => a + lv[p][i], 0);
+    const hist = items[g[0]].history.map((_, t) => g.reduce((a, i) => a + items[i].history[t], 0));
+    const fc = g.reduce((a, i) => a + STOCK.detail[i].forecast, 0);
+    return {g, hist, fc, rule: sum("rule"), site: sum("site"), pooled: sum("pooled"), saved: (sum("site") - sum("pooled")) * price(g[0])};
+  }).sort((a, b) => b.saved - a.saved);
+  const cls = Object.entries(S.stock.classes).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${{smooth: "منظم", erratic: "نامنظم", intermittent: "گاه‌به‌گاه", lumpy: "کپه‌ای", none: "بی‌مصرف"}[k]} ${num(n)}`).join(" · ");
+  const fz = P.pooled_fuzzy_text;
+  document.getElementById("tab-stock").innerHTML = `
+    <h2>چقدر از هر قطعه باید در گروه باشد</h2>
+    <p class="sub">مصرف قطعهٔ یدکی گاه‌به‌گاه است: بیشتر ماه‌ها صفر، و ناگهان چند عدد. میانگین ساده این را نمی‌بیند. قطعه‌یاب برای هر قلم نوع مصرف را تشخیص می‌دهد (${cls})، نیاز را با روش Syntetos-Boylan پیش‌بینی می‌کند و سطحی می‌گذارد که ${pct(S.stock.service * 100)} دوره‌های تأمین را پوشش دهد. هیچ عددی را مدل زبانی نمی‌دهد؛ همه را کد حساب می‌کند.</p>
+    <p class="sub">سنجش: سطح‌ها از ۳۶ ماه تاریخچه تعیین شد و بعد روی ۲۴ ماه بعدی اجرا شد که هیچ سیاستی آن را ندیده بود. هر ماه انبار تا سطح سفارش می‌دهد و سفارش پس از زمان تأمین قطعه می‌رسد.</p>
+    <div class="pol">${cards}</div>
+    ${fz.wrong_transfers ? `<p class="note bad">موجودی مشترک روی گروه‌های شباهت متن ${num(fz.wrong_transfers)} بار قطعه‌ای فرستاد که در عمل قطعهٔ دیگری بود. موجودی مشترک فقط به اندازهٔ یکی کردن قطعه‌ها درست است.</p>` : ""}
+    <h2>سطح خدمت در برابر سرمایه</h2>
+    <p class="sub">هر نقطه یک تنظیم است. منحنی بالاتر و چپ‌تر یعنی نیاز بیشتر با سرمایهٔ کمتر. قاعدهٔ رایج حتی با ۱۲ ماه ذخیره به سطح خدمت موجودی مشترک نمی‌رسد.</p>
+    ${chart()}
+    <h2>قطعه‌های مشترک، به ترتیب سرمایهٔ آزادشده</h2>
+    <p class="sub">سطح‌ها جمع همهٔ کارخانه‌هاست. ستون آخر سرمایه‌ای است که موجودی مشترک نسبت به پیش‌بینی جداگانهٔ هر کارخانه آزاد می‌کند.</p>
+    <div class="tw"><table><tr><th>قطعه</th><th>کارخانه‌ها</th><th>مصرف ۳۶ ماه</th><th class="num">پیش‌بینی ماهانه</th><th class="num">قاعدهٔ رایج</th><th class="num">هر کارخانه</th><th class="num">مشترک</th><th class="num">سرمایهٔ آزادشده</th></tr>
+    ${rows.slice(0, 25).map(r => `<tr><td><span class="pn">${esc(reads[r.g[0]].brand)} ${esc(reads[r.g[0]].part_number)}</span></td>
+      <td>${[...new Set(r.g.map(i => items[i].factory))].map(f => esc(F[f].split(" · ")[0].replace("کارخانهٔ ", ""))).join("، ")}</td>
+      <td>${spark(r.hist)}</td><td class="num">${fa(r.fc.toFixed(1)).replace(".", "٫")}</td><td class="num">${num(r.rule)}</td><td class="num">${num(r.site)}</td><td class="num"><b>${num(r.pooled)}</b></td><td class="num">${toman(r.saved)}</td></tr>`).join("")}
+    </table></div>`;
+}
+
+function render() { renderRequests(); renderStock(); renderFinds(); renderGroups(); renderReview(); renderData(); }
+
+document.querySelectorAll(".tabs button").forEach(btn => btn.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b === btn));
+  for (const s of document.querySelectorAll("main > section")) s.hidden = s.id !== `tab-${btn.dataset.tab}`;
+});
+document.getElementById("footer").textContent =
+  `مدل: ${S.model} روی همین رایانه، بدون اینترنت، دمای صفر. این صفحه نتیجهٔ یک اجراست؛ خوانش‌های مدل ضبط شده‌اند و با بازپخش آن‌ها همهٔ بررسی‌ها و حساب‌ها از نو ساخته می‌شوند. کارخانه‌ها، کدها، موجودی‌ها و قیمت‌ها ساختگی‌اند؛ شماره‌قطعه‌ها از قالب سازندگان پیروی می‌کنند. قلم: وزیرمتن (OFL).`;
+header(); cmp(); render();
+</script>
+</body>
+</html>
