@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قطعه‌یاب · بررسی رایگان قطعات تکراری</title>
+<meta name="description" content="فهرست قطعات یدکی را بدهید و ببینید کدام قطعه‌ها در چند انبار یا با چند کد ثبت شده‌اند. فایل از مرورگر شما خارج نمی‌شود.">
+<style>
+@font-face { font-family: "Vazirmatn"; src: url(../web/fonts/Vazirmatn.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --bg:#f6f7f5; --card:#fff; --ink:#18211d; --mute:#5b6660; --line:#e0e5e1; --acc:#0f6b55; --acc-ink:#fff; --acc2:#e2f1eb; --warn:#9a5b00; --warnbg:#fff4df; --bad:#b3261e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121715; --card:#1b2220; --ink:#e7ece9; --mute:#9aa59f; --line:#2c3632; --acc:#4fc3a0; --acc-ink:#0d1a15; --acc2:#1d3430; --warn:#f0b35a; --warnbg:#382c17; --bad:#ff8a80; } }
+:root[data-theme="dark"] { --bg:#121715; --card:#1b2220; --ink:#e7ece9; --mute:#9aa59f; --line:#2c3632; --acc:#4fc3a0; --acc-ink:#0d1a15; --acc2:#1d3430; --warn:#f0b35a; --warnbg:#382c17; --bad:#ff8a80; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.9 Vazirmatn, Tahoma, sans-serif; }
+main { max-width: 980px; margin: 0 auto; padding: 20px 16px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 4px 0 24px; }
+.brand { font-weight: 800; font-size: 20px; }
+.brand small { display: block; font-weight: 400; font-size: 13px; color: var(--mute); }
+a { color: var(--acc); }
+h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.5; margin: 0 0 10px; }
+h1 em { font-style: normal; color: var(--acc); }
+h2 { font-size: 20px; margin: 0 0 8px; }
+.lead { color: var(--mute); font-size: 17px; margin: 0 0 20px; max-width: 760px; }
+.privacy { display: inline-flex; gap: 8px; align-items: center; background: var(--acc2); color: var(--ink); border-radius: 999px; padding: 4px 14px; font-size: 14px; margin-bottom: 20px; }
+.privacy b { color: var(--acc); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+#drop { border: 2px dashed var(--line); text-align: center; padding: 34px 16px; transition: border-color .15s, background .15s; }
+#drop.over { border-color: var(--acc); background: var(--acc2); }
+#drop p { margin: 6px 0; color: var(--mute); font-size: 14px; }
+.btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 12px 0 4px; }
+.btn { font: inherit; font-size: 15px; font-weight: 600; border: 1px solid var(--acc); background: var(--acc); color: var(--acc-ink); border-radius: 12px; padding: 9px 18px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn.ghost { background: transparent; color: var(--acc); }
+.btn:focus-visible, select:focus-visible { outline: 3px solid var(--acc2); outline-offset: 2px; }
+input[type=file] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+#error { color: var(--bad); margin: 12px 0 0; }
+#map { margin-top: 18px; }
+#file-name { color: var(--mute); font-size: 14px; margin: 0 0 12px; }
+#map-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }
+#map-fields label span { display: block; font-size: 14px; color: var(--mute); margin-bottom: 4px; }
+select { width: 100%; font: inherit; font-size: 15px; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+#report { margin-top: 26px; }
+#cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 22px; }
+.stat { padding: 14px 16px; }
+.stat .n { font-size: clamp(22px, 6vw, 30px); font-weight: 800; color: var(--acc); line-height: 1.4; overflow-wrap: anywhere; }
+.stat .t { font-weight: 700; }
+.stat .s { font-size: 13px; color: var(--mute); }
+section { margin-top: 22px; }
+.sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.sec-head p { margin: 0; color: var(--mute); font-size: 14px; }
+.grp { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; }
+.grp summary { cursor: pointer; padding: 10px 14px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.grp summary span { color: var(--mute); font-size: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: right; padding: 7px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+th { color: var(--mute); font-weight: 600; }
+.num { text-align: left; white-space: nowrap; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+.muted { color: var(--mute); }
+.near { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.chip { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; font-size: 14px; }
+.neq { color: var(--bad); font-weight: 800; }
+details.box > summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+.cta { background: var(--acc2); border-color: var(--acc); margin-top: 28px; }
+.cta h2 { color: var(--acc); }
+.cta ul { margin: 8px 0 14px; padding-right: 20px; }
+.how { margin-top: 28px; }
+.how ol { padding-right: 20px; margin: 6px 0; }
+footer { margin-top: 36px; color: var(--mute); font-size: 13px; text-align: center; }
+@media (max-width: 560px) { .grp summary { flex-direction: column; gap: 0; } th, td { padding: 6px 8px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">قطعه‌یاب<small>یک نگاه به قطعات یدکی همهٔ انبارها</small></div>
+  <a class="btn ghost" href="../web/">دموی کامل</a>
+</header>
+
+<h1>کدام قطعه‌های یدکی‌تان را <em>دو بار</em> خریده‌اید؟</h1>
+<p class="lead">فهرست قطعات انبار را بدهید. قطعه‌یاب در چند ثانیه نشان می‌دهد کدام قطعه در چند انبار یا با چند کد ثبت شده است، حتی وقتی یکی نوشته «BRG SKF 62052RS» و دیگری «بلبرینگ ۶۲۰۵ دوطرف لاستیک اس کا اف». دو قطعهٔ شبیه ولی متفاوت هرگز یکی نمی‌شوند.</p>
+<div class="privacy"><b>●</b> فایل شما از مرورگر خارج نمی‌شود. هیچ چیزی آپلود یا ذخیره نمی‌شود.</div>
+
+<div class="card" id="drop">
+  <h2>فایل فهرست قطعات</h2>
+  <p>اکسل xlsx یا csv، با یک ستون شرح کالا. ستون‌های کد، انبار، موجودی و قیمت اختیاری‌اند.</p>
+  <div class="btns">
+    <label class="btn" for="file">انتخاب فایل</label>
+    <input type="file" id="file" accept=".xlsx,.csv,.txt,.tsv">
+    <button class="btn ghost" id="sample" type="button">امتحان با دادهٔ نمونه</button>
+    <a class="btn ghost" href="sample.csv" download="ghateyab-sample.csv">دانلود فایل نمونه</a>
+  </div>
+  <p>یا فایل را اینجا بکشید و رها کنید.</p>
+  <p id="error" hidden></p>
+</div>
+
+<div class="card" id="map" hidden>
+  <h2>ستون‌ها را درست انتخاب کنید</h2>
+  <p id="file-name"></p>
+  <div id="map-fields"></div>
+  <button class="btn" id="run" type="button">بررسی کن</button>
+</div>
+
+<div id="report" hidden>
+  <div id="cards"></div>
+
+  <section>
+    <div class="sec-head"><h2>قطعه‌های مشترک و تکراری · <span id="n-groups"></span> گروه</h2><button class="btn ghost" id="export" type="button">خروجی اکسل (csv)</button></div>
+    <p class="muted" style="margin:0 0 6px;font-size:14px">هر گروه یک قطعه است: سازنده و شمارهٔ کامل در شرح همهٔ ردیف‌هایش آمده است. روی هر گروه بزنید تا ردیف‌ها را ببینید.</p>
+    <div id="groups"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>شبیه، ولی یکی نشد · <span id="n-near"></span> مورد</h2><p>همان سازنده و همان شمارهٔ پایه، با پسوند متفاوت. اینجاست که پاک‌سازی با شباهت متن قطعهٔ اشتباه می‌فرستد.</p></div>
+    <div id="near" class="card" style="padding:8px 16px"></div>
+  </section>
+
+  <section>
+    <details class="box card">
+      <summary>اقلامی که شناسایی نشد · <span id="n-review"></span> قلم</summary>
+      <p class="muted" style="font-size:14px">این‌ها در هیچ گروهی نیستند، چون نام سازنده یا شمارهٔ کامل قطعه در شرحشان نیامده است. در نسخهٔ کامل به صف مهندس نگهداری می‌روند.</p>
+      <div id="review"></div>
+    </details>
+  </section>
+</div>
+
+<div class="card cta">
+  <h2>این نسخهٔ رایگان فقط با قاعده‌ها کار می‌کند</h2>
+  <p style="margin:0">نسخهٔ کامل قطعه‌یاب روی سرور خود شما نصب می‌شود و داده بیرون نمی‌رود:</p>
+  <ul>
+    <li>یک مدل زبانی باز، شرح‌های آشفته‌تر و درخواست‌های خرید متن آزاد را می‌خواند. کد هر خوانش را با متن می‌سنجد.</li>
+    <li>هر درخواست خرید پیش از تأیید، در انبار همهٔ کارخانه‌ها جست‌وجو می‌شود.</li>
+    <li>نیاز هر قطعه در کل گروه پیش‌بینی می‌شود و به‌جای ذخیرهٔ جدای هر کارخانه، موجودی مشترک نگه داشته می‌شود.</li>
+  </ul>
+  <p style="margin:0 0 12px"><b>گزارش کامل رایگان:</b> نمونه‌ای ۲۰۰ ردیفی از فهرست قطعاتتان را بفرستید. ظرف ۴۸ ساعت گزارش قطعه‌های مشترک، کدهای تکراری و اقلام نیازمند بازبینی را می‌گیرید.</p>
+  <a class="btn" href="mailto:farahanirashin@gmail.com?subject=%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D9%82%D8%B7%D8%B9%D9%87%E2%80%8C%DB%8C%D8%A7%D8%A8">درخواست گزارش رایگان</a>
+</div>
+
+<div class="card how">
+  <h2>چطور کار می‌کند</h2>
+  <ol>
+    <li>شرح هر قلم یکسان‌سازی می‌شود: ارقام فارسی، «ی» و «ک» عربی، و عبارت‌هایی مثل «دوطرف لاستیک» که به پسوند 2RS تبدیل می‌شود.</li>
+    <li>نام سازنده با نوشتارهای فارسی و لاتین شناخته‌شده پیدا می‌شود. اگر نامی نباشد یا دو نام باشد، قلم کنار گذاشته می‌شود.</li>
+    <li>شمارهٔ قطعه با همهٔ پسوندهایش خوانده می‌شود. «6205-2RS» و «6205-2RS C3» دو قطعهٔ متفاوت‌اند.</li>
+    <li>دو قلم فقط وقتی یک قطعه‌اند که سازنده و شمارهٔ کامل هر دو یکی باشد. هم‌ارزی بین برندها هرگز خودکار نیست.</li>
+  </ol>
+  <p class="muted" style="font-size:14px;margin:8px 0 0">روی دادهٔ نمونهٔ پنج کارخانه با ۴۰۶ قلم، این قاعده‌ها ۲۶۹ از ۲۷۷ جفت قطعهٔ مشترک را پیدا کردند، بدون هیچ ادغام اشتباه. داده ساختگی است و قطعهٔ واقعی هر قلم از پیش معلوم است.</p>
+</div>
+
+<footer>قطعه‌یاب · رشین فراهانی · <a href="https://github.com/Rashiin/ghateyab">کد</a></footer>
+</main>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

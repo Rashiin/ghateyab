@@ -1,0 +1,238 @@
+// Rules for reading a spare-part description without a language model.
+//
+// An item is identified only when one known manufacturer and exactly one complete part number are
+// written in its description. Two items are grouped only when both are identified and both agree.
+// Anything uncertain is left out of every group and listed for an engineer. A missed group costs a
+// saving; a wrong group can put the wrong part on a machine, so the rules prefer to miss.
+(function (root) {
+  "use strict";
+
+  // Manufacturer -> spellings seen in storekeepers' descriptions. Latin forms are matched as whole
+  // words, Persian forms as phrases.
+  const BRANDS = {
+    "SKF": ["SKF", "اس کا اف", "اسکاف", "اس کی اف"],
+    "FAG": ["FAG", "فاگ"],
+    "INA": ["INA"],
+    "NSK": ["NSK", "ان اس کا"],
+    "NTN": ["NTN", "ان تی ان"],
+    "Koyo": ["KOYO", "کویو"],
+    "Timken": ["TIMKEN", "تیمکن"],
+    "Siemens": ["SIEMENS", "زیمنس"],
+    "Schneider": ["SCHNEIDER", "اشنایدر", "شنایدر"],
+    "Telemecanique": ["TELEMECANIQUE", "تله مکانیک"],
+    "ABB": ["ABB", "آ ب ب"],
+    "Eaton": ["EATON", "MOELLER", "ایتون", "مولر"],
+    "LS": ["LS ELECTRIC", "LSIS", "ال اس"],
+    "Mitsubishi": ["MITSUBISHI", "میتسوبیشی"],
+    "Omron": ["OMRON", "امرن", "اومرون", "امرون"],
+    "Delta": ["DELTA ELECTRONICS"],
+    "Danfoss": ["DANFOSS", "دانفوس"],
+    "Yaskawa": ["YASKAWA", "یاسکاوا"],
+    "Lenze": ["LENZE"],
+    "SEW": ["SEW", "SEW-EURODRIVE", "اس ای دبلیو"],
+    "Festo": ["FESTO", "فستو"],
+    "SMC": ["SMC", "اس ام سی"],
+    "Parker": ["PARKER", "پارکر"],
+    "Rexroth": ["REXROTH", "BOSCH REXROTH", "رکسروت", "رکس روت"],
+    "Camozzi": ["CAMOZZI", "کاموزی"],
+    "Sick": ["SICK", "سیک"],
+    "Pepperl+Fuchs": ["PEPPERL+FUCHS", "PEPPERL FUCHS", "P+F", "پپرل"],
+    "IFM": ["IFM", "آی اف ام"],
+    "Balluff": ["BALLUFF", "بالوف"],
+    "Autonics": ["AUTONICS", "آتونیکس", "اتونیکس"],
+    "Pilz": ["PILZ", "پیلز"],
+    "Phoenix Contact": ["PHOENIX CONTACT", "PHOENIX", "فونیکس"],
+    "Weidmuller": ["WEIDMULLER", "WEIDMÜLLER", "وایدمولر"],
+    "Endress+Hauser": ["ENDRESS+HAUSER", "ENDRESS HAUSER", "E+H", "اندرس"],
+    "Wika": ["WIKA", "ویکا"],
+    "Grundfos": ["GRUNDFOS", "گراندفوس", "گروندفوس"],
+    "Burgmann": ["BURGMANN", "EAGLEBURGMANN", "بورگمن"],
+    "Hydac": ["HYDAC", "هایداک"],
+    "Optibelt": ["OPTIBELT", "اپتی بلت", "اپتیبلت"],
+    "Gates": ["GATES", "گیتس"],
+    "Continental": ["CONTINENTAL", "کنتیننتال"],
+    "Renold": ["RENOLD", "رنولد"],
+    "Tsubaki": ["TSUBAKI", "تسوباکی"],
+    "WEG": ["WEG"],
+    "Legrand": ["LEGRAND", "لگراند"],
+  };
+
+  // Persian phrases storekeepers write in place of a bearing suffix.
+  const SUFFIX_PHRASES = [
+    [/دو ?طرف لاستیک(ی)?|لاستیکی دو ?طرف/g, " 2RS "],
+    [/دو ?طرف فلزی|دو ?طرف کاور فلزی|فلزی دو ?طرف/g, " 2Z "],
+    [/لقی ?C ?3/g, " C3 "],
+  ];
+  // Written after a number, these change which part it denotes, so they become part of the key.
+  const MODIFIERS = new Set(["C2", "C3", "C4", "P5", "P6", "2RS", "2RSR", "2RS1", "2Z", "2ZR", "ZZ", "DDU", "HT", "RS", "Z"]);
+  // Specs and units that carry digits but are never a part number on their own.
+  const UNIT = /^\d+([.,]\d+)?(V|VDC|VAC|DC|AC|A|MA|W|KW|HP|KVA|MM|CM|M|BAR|PSI|RPM|HZ|NM|KG|L|LIT|MIC|MICRON|IP\d\d)$/;
+  const THREAD = /^M\d{1,2}(X\d+([.,]\d+)?)?$/;
+  const IP = /^IP\d{2}$/;
+  const PLAIN_WORDS = new Set(["PLC", "HMI", "BRG", "NC", "NO", "DC", "AC", "VFD", "CPU", "IO", "LED", "PCS", "SET", "NEW", "OLD", "TYPE", "MODEL", "CODE", "PN", "QTY"]);
+
+  const FA = "۰۱۲۳۴۵۶۷۸۹", AR = "٠١٢٣٤٥٦٧٨٩";
+  function norm(s) {
+    s = String(s == null ? "" : s);
+    let out = "";
+    for (const ch of s) {
+      const f = FA.indexOf(ch), a = AR.indexOf(ch);
+      if (f >= 0) out += String(f);
+      else if (a >= 0) out += String(a);
+      else if (ch === "ي" || ch === "ى") out += "ی";
+      else if (ch === "ك") out += "ک";
+      else if (ch === "ـ" || ch === "‎" || ch === "‏") continue;
+      else if (ch === "‌") out += " ";
+      else out += ch;
+    }
+    return out.replace(/[ً-ْ]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  function expand(text) {
+    let t = norm(text).toUpperCase();
+    for (const [re, rep] of SUFFIX_PHRASES) t = t.replace(re, rep);
+    return t;
+  }
+
+  const LATIN_ALIAS = {};
+  const PERSIAN_ALIAS = [];
+  for (const [brand, aliases] of Object.entries(BRANDS)) {
+    for (const a of aliases) {
+      const n = norm(a).toUpperCase();
+      if (/[A-Z]/.test(n)) LATIN_ALIAS[n] = brand;
+      else PERSIAN_ALIAS.push([n, brand]);
+    }
+  }
+  const LATIN_KEYS = Object.keys(LATIN_ALIAS).sort((a, b) => b.length - a.length);
+
+  function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+  const LATIN_RE = LATIN_KEYS.map(k => [new RegExp("(^|[^A-Z0-9])" + escapeRe(k) + "(?=$|[^A-Z0-9])"), LATIN_ALIAS[k]]);
+
+  // Every manufacturer named in the text. More than one means the item is ambiguous.
+  function brandsIn(text) {
+    const t = norm(text).toUpperCase();
+    const found = new Set();
+    for (const [re, brand] of LATIN_RE) if (re.test(t)) found.add(brand);
+    const padded = " " + t.replace(/[^؀-ۿA-Z0-9]+/g, " ") + " ";
+    for (const [alias, brand] of PERSIAN_ALIAS) if (padded.includes(" " + alias + " ")) found.add(brand);
+    return [...found];
+  }
+
+  // Latin and digit words, keeping the separators that sit inside a part number.
+  function words(t) {
+    const out = [];
+    const re = /[A-Z0-9]+(?:[-/.+][A-Z0-9]+)*/g;
+    let m;
+    while ((m = re.exec(t))) out.push({ w: m[0], s: m.index, e: m.index + m[0].length });
+    return out;
+  }
+  const key = w => w.replace(/[-/.+\s]/g, "");
+  const hasDigit = w => /\d/.test(w);
+  const isSpec = w => UNIT.test(w) || THREAD.test(w) || IP.test(w);
+  // A Latin word that is plain language, not a code: it ends a part number.
+  const isWord = w => PLAIN_WORDS.has(w) || (/^[A-Z]{5,}$/.test(w) && !MODIFIERS.has(w));
+
+  // The part numbers written in a description, each as the text it came from and its key.
+  //
+  // Storekeepers write one number in pieces: «3RT2027 1BB40», «0110 D 020 BN4HC», «6205 دوطرف
+  // لاستیک لقی C3». So Latin words that follow each other with only spaces or hyphens between them
+  // are read as one number. Persian text, a manufacturer's name or a plain word ends it. A piece that
+  // is left off in one description gives a different key, so the cost of this reading is a missed
+  // group, never a wrong one.
+  function partNumbers(text, brandAliases) {
+    const t = expand(text);
+    const ws = words(t);
+    const runs = [];
+    let cur = [];
+    const flush = () => { if (cur.length) runs.push(cur); cur = []; };
+    for (let i = 0; i < ws.length; i++) {
+      const x = ws[i];
+      if (brandAliases.has(x.w) || isWord(x.w)) { flush(); continue; }
+      if (cur.length && !/^[\s\-]+$/.test(t.slice(cur[cur.length - 1].e, x.s))) flush();
+      cur.push(x);
+    }
+    flush();
+    const out = [];
+    for (let run of runs) {
+      // Specs at either end, such as 24VDC or M18, are not part of the number.
+      while (run.length && isSpec(run[0].w)) run = run.slice(1);
+      while (run.length && isSpec(run[run.length - 1].w)) run = run.slice(0, -1);
+      if (!run.some(x => hasDigit(x.w))) continue;
+      const txt = run.map(x => x.w).join(" ");
+      const k = key(txt);
+      if (k.length < 4) continue;
+      if (/^\d+$/.test(k) && k.length > 7) continue; // a long bare number reads as a code or a quantity
+      out.push({ text: txt, key: k });
+    }
+    const seen = new Set();
+    return out.filter(p => !seen.has(p.key) && seen.add(p.key));
+  }
+
+  // Read one description. identified is true only when one brand and one part number are written.
+  function read(desc) {
+    const brands = brandsIn(desc);
+    const aliasSet = new Set();
+    for (const b of brands) for (const a of BRANDS[b]) aliasSet.add(norm(a).toUpperCase());
+    const pns = partNumbers(desc, aliasSet);
+    let why = "";
+    if (!brands.length) why = "نام سازنده در شرح نیامده است";
+    else if (brands.length > 1) why = "چند سازنده در شرح آمده است: " + brands.join("، ");
+    else if (!pns.length) why = "شمارهٔ قطعه در شرح نیامده است";
+    else if (pns.length > 1) why = "چند شماره در شرح آمده است: " + pns.map(p => p.text).join("، ");
+    const identified = !why;
+    return {
+      brand: brands.length === 1 ? brands[0] : "",
+      pn: pns.length === 1 ? pns[0].text : "",
+      key: identified ? brands[0] + "|" + pns[0].key : "",
+      identified, why,
+    };
+  }
+
+  // Strip known suffixes, so 6205-2RS and 6205-2RS C3 share a base and can be shown side by side.
+  function base(k) {
+    let pn = k.split("|")[1] || "";
+    let changed = true;
+    while (changed) {
+      changed = false;
+      for (const m of ["2RS1", "2RSR", "2RS", "2ZR", "2Z", "ZZ", "DDU", "C2", "C3", "C4", "P5", "P6"]) {
+        if (pn.length > m.length + 3 && pn.endsWith(m)) { pn = pn.slice(0, -m.length); changed = true; break; }
+      }
+    }
+    return k.split("|")[0] + "|" + pn;
+  }
+
+  // rows: [{plant, code, desc, qty, price}] -> the report.
+  function analyse(rows) {
+    const reads = rows.map(r => read(r.desc));
+    const byKey = new Map();
+    reads.forEach((r, i) => { if (r.identified) { if (!byKey.has(r.key)) byKey.set(r.key, []); byKey.get(r.key).push(i); } });
+    const groups = [];
+    for (const [k, idx] of byKey) {
+      if (idx.length < 2) continue;
+      const plants = new Set(idx.map(i => rows[i].plant || ""));
+      const codes = new Set(idx.map(i => (rows[i].plant || "") + "\u0000" + (rows[i].code || i)));
+      if (codes.size < 2) continue; // the same code listed twice is one item, not a duplicate
+      const value = idx.reduce((s, i) => s + (num(rows[i].qty) * num(rows[i].price) || 0), 0);
+      const qty = idx.reduce((s, i) => s + (num(rows[i].qty) || 0), 0);
+      groups.push({ key: k, brand: k.split("|")[0], pn: reads[idx[0]].pn, idx, crossPlant: plants.size > 1, plants: plants.size, value, qty });
+    }
+    groups.sort((a, b) => (b.value - a.value) || (b.idx.length - a.idx.length));
+    // Near misses: same brand and base number, different suffix. Shown, never merged.
+    const byBase = new Map();
+    for (const [k, idx] of byKey) { const b = base(k); if (!byBase.has(b)) byBase.set(b, []); byBase.get(b).push({ key: k, idx }); }
+    const nearMisses = [...byBase.values()].filter(v => v.length > 1).map(v => v.map(x => ({ key: x.key, pn: reads[x.idx[0]].pn, idx: x.idx })));
+    const review = reads.map((r, i) => r.identified ? null : i).filter(i => i !== null);
+    return { reads, groups, nearMisses, review };
+  }
+
+  function num(v) {
+    if (v == null || v === "") return 0;
+    if (typeof v === "number") return v;
+    const n = Number(norm(v).replace(/[٬,\s]/g, "").replace("٫", "."));
+    return isFinite(n) ? n : 0;
+  }
+
+  const api = { BRANDS, norm, expand, brandsIn, partNumbers, read, analyse, base, num };
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.Rules = api;
+})(this);
