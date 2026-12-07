@@ -158,6 +158,7 @@ def main():
         "g_wrong": count(g["pairs_wrong"]),
         "e_found": count(e["pairs_found"]),
         "f_wrong": fa_digits(f["pairs_wrong"]),
+        "f_found": count(f["pairs_found"]),
         "f_danger": fa_digits(f["dangerous_suggestions"]),
         "g_buy": toman(g["safe_buy_value"]),
         "ceiling_buy": toman(s["ceiling_buy_value"]),
