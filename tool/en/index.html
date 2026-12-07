@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghateyab · Free duplicate check for spare parts</title>
+<meta name="description" content="Upload a spare-parts list and see which parts are held in more than one plant or under more than one code. Your file never leaves your browser.">
+<style>
+:root { --bg:#f6f7f5; --card:#fff; --ink:#18211d; --mute:#5b6660; --line:#e0e5e1; --acc:#0f6b55; --acc-ink:#fff; --acc2:#e2f1eb; --warn:#9a5b00; --warnbg:#fff4df; --bad:#b3261e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121715; --card:#1b2220; --ink:#e7ece9; --mute:#9aa59f; --line:#2c3632; --acc:#4fc3a0; --acc-ink:#0d1a15; --acc2:#1d3430; --warn:#f0b35a; --warnbg:#382c17; --bad:#ff8a80; } }
+:root[data-theme="dark"] { --bg:#121715; --card:#1b2220; --ink:#e7ece9; --mute:#9aa59f; --line:#2c3632; --acc:#4fc3a0; --acc-ink:#0d1a15; --acc2:#1d3430; --warn:#f0b35a; --warnbg:#382c17; --bad:#ff8a80; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 980px; margin: 0 auto; padding: 20px 16px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 4px 0 24px; }
+.brand { font-weight: 800; font-size: 20px; }
+.brand small { display: block; font-weight: 400; font-size: 13px; color: var(--mute); }
+a { color: var(--acc); }
+h1 { font-size: clamp(26px, 5vw, 40px); line-height: 1.25; letter-spacing: -0.01em; margin: 0 0 10px; }
+h1 em { font-style: normal; color: var(--acc); }
+h2 { font-size: 20px; margin: 0 0 8px; }
+.lead { color: var(--mute); font-size: 17px; margin: 0 0 20px; max-width: 760px; }
+.privacy { display: inline-flex; gap: 8px; align-items: center; background: var(--acc2); color: var(--ink); border-radius: 999px; padding: 4px 14px; font-size: 14px; margin-bottom: 20px; }
+.privacy b { color: var(--acc); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+#drop { border: 2px dashed var(--line); text-align: center; padding: 34px 16px; transition: border-color .15s, background .15s; }
+#drop.over { border-color: var(--acc); background: var(--acc2); }
+#drop p { margin: 6px 0; color: var(--mute); font-size: 14px; }
+.btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 12px 0 4px; }
+.btn { font: inherit; font-size: 15px; font-weight: 600; border: 1px solid var(--acc); background: var(--acc); color: var(--acc-ink); border-radius: 12px; padding: 9px 18px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn.ghost { background: transparent; color: var(--acc); }
+.btn:focus-visible, select:focus-visible { outline: 3px solid var(--acc2); outline-offset: 2px; }
+input[type=file] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+#error { color: var(--bad); margin: 12px 0 0; }
+#map { margin-top: 18px; }
+#file-name { color: var(--mute); font-size: 14px; margin: 0 0 12px; }
+#map-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }
+#map-fields label span { display: block; font-size: 14px; color: var(--mute); margin-bottom: 4px; }
+select { width: 100%; font: inherit; font-size: 15px; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+#report { margin-top: 26px; }
+#cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 22px; }
+.stat { padding: 14px 16px; }
+.stat .n { font-size: clamp(22px, 6vw, 30px); font-weight: 800; color: var(--acc); line-height: 1.4; overflow-wrap: anywhere; }
+.stat .t { font-weight: 700; }
+.stat .s { font-size: 13px; color: var(--mute); }
+section { margin-top: 22px; }
+.sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.sec-head p { margin: 0; color: var(--mute); font-size: 14px; }
+.grp { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; }
+.grp summary { cursor: pointer; padding: 10px 14px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.grp summary span { color: var(--mute); font-size: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 7px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+th { color: var(--mute); font-weight: 600; }
+.num { text-align: right; white-space: nowrap; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+.muted { color: var(--mute); }
+.near { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.chip { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; font-size: 14px; }
+.neq { color: var(--bad); font-weight: 800; }
+details.box > summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+.cta { background: var(--acc2); border-color: var(--acc); margin-top: 28px; }
+.cta h2 { color: var(--acc); }
+.cta ul { margin: 8px 0 14px; padding-left: 20px; }
+.how { margin-top: 28px; }
+.how ol { padding-left: 20px; margin: 6px 0; }
+footer { margin-top: 36px; color: var(--mute); font-size: 13px; text-align: center; }
+@media (max-width: 560px) { .grp summary { flex-direction: column; gap: 0; } th, td { padding: 6px 8px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">Ghateyab<small>Spare parts across every storeroom</small></div>
+  <a class="btn ghost" href="../" lang="fa">فارسی</a>
+</header>
+
+<h1>Which spare parts have you <em>bought twice</em>?</h1>
+<p class="lead">Upload your spare-parts list. In seconds, Ghateyab shows which parts are held in more than one plant or under more than one code, even when one storekeeper writes “BRG SKF 62052RS” and another “Rodamiento SKF 6205 2RS”. Parts that only look alike are never merged.</p>
+<div class="privacy"><b>●</b> Your file never leaves your browser. Nothing is uploaded or stored.</div>
+
+<div class="card" id="drop">
+  <h2>Your parts list</h2>
+  <p>Excel .xlsx or .csv with a description column. Code, plant, stock and price columns are optional.</p>
+  <div class="btns">
+    <label class="btn" for="file">Choose a file</label>
+    <input type="file" id="file" accept=".xlsx,.csv,.txt,.tsv">
+    <button class="btn ghost" id="sample" type="button">Try the sample</button>
+    <a class="btn ghost" href="sample.csv" download="ghateyab-sample.csv">Download the sample</a>
+  </div>
+  <p>Or drop the file here.</p>
+  <p id="error" hidden></p>
+</div>
+
+<div class="card" id="map" hidden>
+  <h2>Check the columns</h2>
+  <p id="file-name"></p>
+  <div id="map-fields"></div>
+  <button class="btn" id="run" type="button">Check</button>
+</div>
+
+<div id="report" hidden>
+  <div id="cards"></div>
+
+  <section>
+    <div class="sec-head"><h2>Shared and duplicate parts · <span id="n-groups"></span> groups</h2><button class="btn ghost" id="export" type="button">Export (CSV)</button></div>
+    <p class="muted" style="margin:0 0 6px;font-size:14px">Each group is one part: the manufacturer and the full part number are written in every row. Open a group to see its rows.</p>
+    <div id="groups"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Look alike, kept apart · <span id="n-near"></span></h2><p>Same manufacturer and base number, different suffix. This is where fuzzy matching in a spreadsheet sends the wrong part.</p></div>
+    <div id="near" class="card" style="padding:8px 16px"></div>
+  </section>
+
+  <section>
+    <details class="box card">
+      <summary>Items not identified · <span id="n-review"></span></summary>
+      <p class="muted" style="font-size:14px">These are in no group, because their description does not name a manufacturer or give a full part number. In the full version they go to a maintenance engineer.</p>
+      <div id="review"></div>
+    </details>
+  </section>
+</div>
+
+<div class="card cta">
+  <h2>This free version works on rules alone</h2>
+  <p style="margin:0">The full version runs on your own server, so your data stays inside:</p>
+  <ul>
+    <li>An open language model reads messier descriptions and free-text purchase requests. Code checks every reading against the text before it is used.</li>
+    <li>Every purchase request is checked against the stock of all plants before it is approved.</li>
+    <li>Demand for each part is forecast across the group, so plants can share safety stock instead of each holding its own.</li>
+  </ul>
+  <p style="margin:0 0 12px"><b>Free full report:</b> send a 200-row sample of your parts list and get the shared parts, duplicate codes and items to review within 48 hours.</p>
+  <a class="btn" href="mailto:farahanirashin@gmail.com?subject=Free%20Ghateyab%20report">Ask for a free report</a>
+</div>
+
+<div class="card how">
+  <h2>How it works</h2>
+  <ol>
+    <li>The manufacturer is found from known spellings. If no manufacturer is named, or two are, the item is set aside.</li>
+    <li>The part number is read with every suffix. 6205-2RS and 6205-2RS C3 are different parts.</li>
+    <li>A number written in pieces, such as “3RT2027 1BB40”, is read as one. Words in English, Spanish or German end it; specs such as 24VDC or M18 are dropped from its ends.</li>
+    <li>Two items are one part only when the manufacturer and the full number match. Equivalents across brands are never merged automatically.</li>
+  </ol>
+  <p class="muted" style="font-size:14px;margin:8px 0 0">On a made-up sample of three plants with 61 items described in English, Spanish and German, the rules found all 44 shared pairs with no wrong merge. On a larger Persian sample of 406 items they found 271 of 277, again with none wrong. Both samples are synthetic and the rules were tuned on them, so expect fewer finds on real data. The rule that keeps doubtful items apart does not change.</p>
+</div>
+
+<footer>Ghateyab · Rashin Farahani · <a href="https://github.com/Rashiin/ghateyab">Code</a></footer>
+</main>
+<script src="../rules.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

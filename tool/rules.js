@@ -70,6 +70,15 @@
   const THREAD = /^M\d{1,2}(X\d+([.,]\d+)?)?$/;
   const IP = /^IP\d{2}$/;
   const PLAIN_WORDS = new Set(["PLC", "HMI", "BRG", "NC", "NO", "DC", "AC", "VFD", "CPU", "IO", "LED", "PCS", "SET", "NEW", "OLD", "TYPE", "MODEL", "CODE", "PN", "QTY"]);
+  // Short everyday words in English, Spanish, German, French and Italian descriptions. Words of five
+  // letters or more already end a part number; these shorter ones would otherwise be read into it.
+  // One- and two-letter words are left alone, because codes such as «ADN 32 25 A P A» use them.
+  const STOP = new Set(("FOR AND THE WITH USED PUMP LINE BELT FAN OIL SEAL UNIT ROLL KIT PACK BOX SPARE PART ITEM " +
+    "SIDE LEFT TOP GEAR MAIN ROOM AREA HALL TANK ARM FROM INTO ONLY " +
+    "BALL RING BOLT NUT HOSE PIPE PLUG BUSH COIL FUSE LAMP BULB CARD LOCK BASE HEAD BODY WIRE CORD CAP " +
+    "PARA CON SIN DEL LAS LOS UNA UNO POR EJE " +
+    "MIT UND DER DIE DAS VOM ZUM ZUR EIN " +
+    "POUR AVEC LES DES UNE SUR PER").split(" "));
 
   const FA = "۰۱۲۳۴۵۶۷۸۹", AR = "٠١٢٣٤٥٦٧٨٩";
   function norm(s) {
@@ -121,7 +130,7 @@
   // Latin and digit words, keeping the separators that sit inside a part number.
   function words(t) {
     const out = [];
-    const re = /[A-Z0-9]+(?:[-/.+][A-Z0-9]+)*/g;
+    const re = /[A-Z0-9\u00C0-\u00D6\u00D8-\u00DE]+(?:[-/.+][A-Z0-9\u00C0-\u00D6\u00D8-\u00DE]+)*/g;
     let m;
     while ((m = re.exec(t))) out.push({ w: m[0], s: m.index, e: m.index + m[0].length });
     return out;
@@ -130,7 +139,7 @@
   const hasDigit = w => /\d/.test(w);
   const isSpec = w => UNIT.test(w) || THREAD.test(w) || IP.test(w);
   // A Latin word that is plain language, not a code: it ends a part number.
-  const isWord = w => PLAIN_WORDS.has(w) || (/^[A-Z]{5,}$/.test(w) && !MODIFIERS.has(w));
+  const isWord = w => PLAIN_WORDS.has(w) || STOP.has(w) || /[\u00C0-\u00DE]/.test(w) || (/^[A-Z]{5,}$/.test(w) && !MODIFIERS.has(w));
 
   // The part numbers written in a description, each as the text it came from and its key.
   //
@@ -174,17 +183,17 @@
     const aliasSet = new Set();
     for (const b of brands) for (const a of BRANDS[b]) aliasSet.add(norm(a).toUpperCase());
     const pns = partNumbers(desc, aliasSet);
-    let why = "";
-    if (!brands.length) why = "نام سازنده در شرح نیامده است";
-    else if (brands.length > 1) why = "چند سازنده در شرح آمده است: " + brands.join("، ");
-    else if (!pns.length) why = "شمارهٔ قطعه در شرح نیامده است";
-    else if (pns.length > 1) why = "چند شماره در شرح آمده است: " + pns.map(p => p.text).join("، ");
+    let why = "", whyEn = "";
+    if (!brands.length) { why = "نام سازنده در شرح نیامده است"; whyEn = "No manufacturer named"; }
+    else if (brands.length > 1) { why = "چند سازنده در شرح آمده است: " + brands.join("، "); whyEn = "More than one manufacturer: " + brands.join(", "); }
+    else if (!pns.length) { why = "شمارهٔ قطعه در شرح نیامده است"; whyEn = "No part number written"; }
+    else if (pns.length > 1) { why = "چند شماره در شرح آمده است: " + pns.map(p => p.text).join("، "); whyEn = "More than one number: " + pns.map(p => p.text).join(", "); }
     const identified = !why;
     return {
       brand: brands.length === 1 ? brands[0] : "",
       pn: pns.length === 1 ? pns[0].text : "",
       key: identified ? brands[0] + "|" + pns[0].key : "",
-      identified, why,
+      identified, why, whyEn,
     };
   }
 

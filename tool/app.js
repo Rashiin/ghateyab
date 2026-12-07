@@ -3,11 +3,15 @@
 (function () {
   "use strict";
   const $ = s => document.querySelector(s);
+  // The same code serves the Persian page and the English one; the page's lang attribute decides.
+  const EN = document.documentElement.lang === "en";
+  const t = (faText, enText) => EN ? enText : faText;
   const FA = "۰۱۲۳۴۵۶۷۸۹";
-  const fa = x => String(x).replace(/\d/g, d => FA[d]);
-  const sep = n => fa(Math.round(n).toLocaleString("en-US")).replace(/,/g, "٬");
-  // Big sums read better short: «۱۸٫۰۵ میلیارد». The unit is whatever the file uses.
-  const big = n => n >= 1e9 ? fa((n / 1e9).toFixed(2).replace(/\.?0+$/, "")).replace(".", "٫") + " میلیارد" : n >= 1e6 ? fa((n / 1e6).toFixed(1).replace(/\.0$/, "")).replace(".", "٫") + " میلیون" : sep(n);
+  const fa = x => EN ? String(x) : String(x).replace(/\d/g, d => FA[d]);
+  const dot = x => EN ? x : x.replace(".", "٫");
+  const sep = n => EN ? Math.round(n).toLocaleString("en-US") : fa(Math.round(n).toLocaleString("en-US")).replace(/,/g, "٬");
+  // Big sums read better short: «۱۸٫۰۵ میلیارد», «18.05 billion». The unit is whatever the file uses.
+  const big = n => n >= 1e9 ? dot(fa((n / 1e9).toFixed(2).replace(/\.?0+$/, ""))) + t(" میلیارد", " billion") : n >= 1e6 ? dot(fa((n / 1e6).toFixed(1).replace(/\.0$/, ""))) + t(" میلیون", " million") : sep(n);
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   // ---------- reading files ----------
@@ -23,7 +27,7 @@
     const dv = new DataView(buf), u8 = new Uint8Array(buf);
     let eocd = -1;
     for (let i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--) if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
-    if (eocd < 0) throw new Error("فایل اکسل معتبر نیست");
+    if (eocd < 0) throw new Error(t("فایل اکسل معتبر نیست", "This is not a valid Excel file"));
     const n = dv.getUint16(eocd + 10, true);
     let p = dv.getUint32(eocd + 16, true);
     const files = {};
@@ -114,11 +118,11 @@
   // ---------- columns ----------
 
   const FIELDS = [
-    { id: "desc", label: "شرح کالا", need: true, hints: ["شرح", "نام کالا", "عنوان", "description", "desc", "item name", "نام قطعه", "کالا"] },
-    { id: "code", label: "کد کالا", hints: ["کد", "شماره کالا", "شماره قطعه", "code", "part no", "item", "شماره فنی", "شناسه"] },
-    { id: "plant", label: "انبار یا کارخانه", hints: ["کارخانه", "انبار", "سایت", "واحد", "plant", "site", "warehouse", "store"] },
-    { id: "qty", label: "موجودی", hints: ["موجودی", "تعداد", "stock", "qty", "quantity", "on hand"] },
-    { id: "price", label: "قیمت واحد", hints: ["قیمت", "فی", "بها", "price", "cost", "unit"] },
+    { id: "desc", label: t("شرح کالا", "Description"), need: true, hints: ["شرح", "نام کالا", "عنوان", "description", "desc", "item name", "material description", "short text", "descripción", "descripcion", "bezeichnung", "beschreibung", "نام قطعه", "کالا"] },
+    { id: "code", label: t("کد کالا", "Item code"), hints: ["کد", "شماره کالا", "شماره قطعه", "code", "código", "codigo", "material", "part no", "item", "artikel", "شماره فنی", "شناسه"] },
+    { id: "plant", label: t("انبار یا کارخانه", "Plant or warehouse"), hints: ["کارخانه", "انبار", "سایت", "واحد", "plant", "site", "warehouse", "store", "planta", "almacén", "almacen", "werk", "lager"] },
+    { id: "qty", label: t("موجودی", "Stock"), hints: ["موجودی", "تعداد", "stock", "qty", "quantity", "on hand", "existencias", "cantidad", "bestand", "menge"] },
+    { id: "price", label: t("قیمت واحد", "Unit price"), hints: ["قیمت", "فی", "بها", "price", "cost", "precio", "coste", "preis", "unit"] },
   ];
 
   function headerRow(rows) {
@@ -160,26 +164,26 @@
       let rows;
       if (/\.xlsx$/i.test(file.name)) rows = await readXlsx(buf);
       else if (/\.(csv|txt|tsv)$/i.test(file.name)) rows = readCsv(decodeText(buf));
-      else if (/\.xls$/i.test(file.name)) throw new Error("فایل xls قدیمی است. در اکسل با «Save As» آن را xlsx یا csv ذخیره کنید.");
-      else throw new Error("فقط فایل xlsx یا csv");
+      else if (/\.xls$/i.test(file.name)) throw new Error(t("فایل xls قدیمی است. در اکسل با «Save As» آن را xlsx یا csv ذخیره کنید.", "Old .xls files are not supported. Save it as .xlsx or .csv in Excel."));
+      else throw new Error(t("فقط فایل xlsx یا csv", "Only .xlsx or .csv files"));
       setRows(file.name, rows);
     } catch (e) { showError(e.message || String(e)); }
   }
 
   function setRows(name, rows) {
     rows = rows.filter(r => r.some(c => String(c).trim()));
-    if (rows.length < 2) throw new Error("فایل خالی است یا فقط یک سطر دارد");
+    if (rows.length < 2) throw new Error(t("فایل خالی است یا فقط یک سطر دارد", "The file is empty or has a single row"));
     const h = headerRow(rows);
     state.name = name;
-    state.headers = rows[h].map((x, i) => String(x).trim() || "ستون " + fa(i + 1));
+    state.headers = rows[h].map((x, i) => String(x).trim() || t("ستون ", "Column ") + fa(i + 1));
     state.body = rows.slice(h + 1);
     state.map = guess(state.headers);
     renderMap();
   }
 
   function renderMap() {
-    $("#file-name").textContent = state.name + " · " + fa(state.body.length) + " ردیف";
-    const opts = i => `<option value="-1">ندارد</option>` + state.headers.map((h, k) => `<option value="${k}"${k === i ? " selected" : ""}>${esc(h)}</option>`).join("");
+    $("#file-name").textContent = state.name + " · " + fa(state.body.length) + t(" ردیف", " rows");
+    const opts = i => `<option value="-1">${t("ندارد", "None")}</option>` + state.headers.map((h, k) => `<option value="${k}"${k === i ? " selected" : ""}>${esc(h)}</option>`).join("");
     $("#map-fields").innerHTML = FIELDS.map(f => `<label><span>${f.label}${f.need ? " *" : ""}</span><select data-f="${f.id}">${opts(state.map[f.id])}</select></label>`).join("");
     $("#map").hidden = false;
     $("#report").hidden = true;
@@ -188,7 +192,7 @@
 
   function run() {
     document.querySelectorAll("#map-fields select").forEach(s => state.map[s.dataset.f] = +s.value);
-    if (state.map.desc < 0) { showError("ستون شرح کالا را انتخاب کنید"); return; }
+    if (state.map.desc < 0) { showError(t("ستون شرح کالا را انتخاب کنید", "Choose the description column")); return; }
     showError("");
     const m = state.map, cell = (r, i) => i >= 0 ? String(r[i] == null ? "" : r[i]).trim() : "";
     state.rows = state.body.map(r => ({ plant: cell(r, m.plant), code: cell(r, m.code), desc: cell(r, m.desc), qty: cell(r, m.qty), price: cell(r, m.price) }))
@@ -210,31 +214,31 @@
     });
     const value = rep.groups.reduce((s, g) => s + g.value, 0);
     const cards = [
-      [fa(rows.length), "قلم بررسی شد", `${fa(Math.round(100 * ident / rows.length))}٪ شناسایی شد`],
-      hasPlant ? [fa(cross.length), "قطعهٔ مشترک بین انبارها", "در بیش از یک انبار"] : null,
-      [fa(dupGroups.length), "قطعه با چند کد در یک انبار", "یک قطعه، چند بار کدگذاری"],
-      hasValue ? [big(value), "موجودی این قطعه‌ها", "به واحد قیمت فایل شما"] : null,
-      [fa(rep.review.length), "قلم برای بررسی مهندس", "شرح کافی نیست؛ یکی نشد"],
+      [fa(rows.length), t("قلم بررسی شد", "items checked"), t(`${fa(Math.round(100 * ident / rows.length))}٪ شناسایی شد`, `${Math.round(100 * ident / rows.length)}% identified`)],
+      hasPlant ? [fa(cross.length), t("قطعهٔ مشترک بین انبارها", "parts shared across plants"), t("در بیش از یک انبار", "held in more than one plant")] : null,
+      [fa(dupGroups.length), t("قطعه با چند کد در یک انبار", "parts with several codes in one plant"), t("یک قطعه، چند بار کدگذاری", "one part, coded more than once")],
+      hasValue ? [big(value), t("موجودی این قطعه‌ها", "stock value of these parts"), t("به واحد قیمت فایل شما", "in your file\u2019s currency")] : null,
+      [fa(rep.review.length), t("قلم برای بررسی مهندس", "items for an engineer"), t("شرح کافی نیست؛ یکی نشد", "description too thin; never grouped")],
     ].filter(Boolean);
     $("#cards").innerHTML = cards.map(([n, t, s]) => `<div class="card stat"><div class="n">${n}</div><div class="t">${t}</div><div class="s">${s}</div></div>`).join("");
 
     const row = i => `<tr><td>${esc(rows[i].plant)}</td><td class="ltr">${esc(rows[i].code)}</td><td>${esc(rows[i].desc)}</td><td class="num">${rows[i].qty ? fa(rows[i].qty) : ""}</td></tr>`;
-    const head = `<tr><th>انبار</th><th>کد</th><th>شرح انباردار</th><th class="num">موجودی</th></tr>`;
-    const groupHtml = g => `<details class="grp"><summary><b class="ltr">${esc(g.brand)} · ${esc(g.pn)}</b><span>${fa(g.idx.length)} قلم${g.plants > 1 ? " در " + fa(g.plants) + " انبار" : ""}${hasValue && g.value ? " · " + big(g.value) : ""}</span></summary><div class="tw"><table>${head}${g.idx.map(row).join("")}</table></div></details>`;
+    const head = `<tr><th>${t("انبار", "Plant")}</th><th>${t("کد", "Code")}</th><th>${t("شرح انباردار", "Storekeeper\u2019s description")}</th><th class="num">${t("موجودی", "Stock")}</th></tr>`;
+    const groupHtml = g => `<details class="grp"><summary><b class="ltr">${esc(g.brand)} · ${esc(g.pn)}</b><span>${t(fa(g.idx.length) + " قلم", g.idx.length + " items")}${g.plants > 1 ? t(" در " + fa(g.plants) + " انبار", " in " + g.plants + " plants") : ""}${hasValue && g.value ? " · " + big(g.value) : ""}</span></summary><div class="tw"><table>${head}${g.idx.map(row).join("")}</table></div></details>`;
     const LIMIT = 150;
     $("#groups").innerHTML = rep.groups.length
-      ? rep.groups.slice(0, LIMIT).map(groupHtml).join("") + (rep.groups.length > LIMIT ? `<p class="muted">${fa(LIMIT)} گروه اول نشان داده شد. همه در فایل خروجی هست.</p>` : "")
-      : `<p class="muted">در این فهرست قطعهٔ مشترک یا تکراری با سازنده و شمارهٔ کامل پیدا نشد.</p>`;
+      ? rep.groups.slice(0, LIMIT).map(groupHtml).join("") + (rep.groups.length > LIMIT ? `<p class="muted">${t(fa(LIMIT) + " گروه اول نشان داده شد. همه در فایل خروجی هست.", "Showing the first " + LIMIT + " groups. The export has all of them.")}</p>` : "")
+      : `<p class="muted">${t("در این فهرست قطعهٔ مشترک یا تکراری با سازنده و شمارهٔ کامل پیدا نشد.", "No shared or duplicate part with a manufacturer and a full part number was found in this list.")}</p>`;
     $("#n-groups").textContent = fa(rep.groups.length);
 
     $("#near").innerHTML = rep.nearMisses.length
       ? rep.nearMisses.slice(0, 40).map(v => `<div class="near">${v.map(x => `<span class="ltr chip">${esc(x.key.split("|")[0])} ${esc(x.pn)}</span>`).join('<span class="neq">≠</span>')}</div>`).join("")
-      : `<p class="muted">موردی نبود.</p>`;
+      : `<p class="muted">${t("موردی نبود.", "None.")}</p>`;
     $("#n-near").textContent = fa(rep.nearMisses.length);
 
     $("#review").innerHTML = rep.review.length
-      ? `<div class="tw"><table><tr><th>کد</th><th>شرح</th><th>چرا یکی نشد</th></tr>${rep.review.slice(0, 200).map(i => `<tr><td class="ltr">${esc(rows[i].code)}</td><td>${esc(rows[i].desc)}</td><td class="muted">${esc(rep.reads[i].why)}</td></tr>`).join("")}</table></div>`
-      : `<p class="muted">همهٔ اقلام شناسایی شد.</p>`;
+      ? `<div class="tw"><table><tr><th>${t("کد", "Code")}</th><th>${t("شرح", "Description")}</th><th>${t("چرا یکی نشد", "Why it was left out")}</th></tr>${rep.review.slice(0, 200).map(i => `<tr><td class="ltr">${esc(rows[i].code)}</td><td>${esc(rows[i].desc)}</td><td class="muted">${esc(EN ? rep.reads[i].whyEn : rep.reads[i].why)}</td></tr>`).join("")}</table></div>`
+      : `<p class="muted">${t("همهٔ اقلام شناسایی شد.", "Every item was identified.")}</p>`;
     $("#n-review").textContent = fa(rep.review.length);
 
     $("#report").hidden = false;
@@ -246,10 +250,10 @@
     const gid = new Map();
     rep.groups.forEach((g, k) => g.idx.forEach(i => gid.set(i, k + 1)));
     const q = s => '"' + String(s == null ? "" : s).replace(/"/g, '""') + '"';
-    const lines = [["گروه", "انبار", "کد", "شرح", "موجودی", "قیمت واحد", "سازنده", "شمارهٔ قطعه", "وضعیت"].map(q).join(",")];
+    const lines = [(EN ? ["Group", "Plant", "Code", "Description", "Stock", "Unit price", "Manufacturer", "Part number", "Status"] : ["گروه", "انبار", "کد", "شرح", "موجودی", "قیمت واحد", "سازنده", "شمارهٔ قطعه", "وضعیت"]).map(q).join(",")];
     rows.forEach((r, i) => {
       const rd = rep.reads[i];
-      lines.push([gid.get(i) || "", r.plant, r.code, r.desc, r.qty, r.price, rd.brand, rd.pn, rd.identified ? (gid.has(i) ? "مشترک یا تکراری" : "شناسایی شد") : rd.why].map(q).join(","));
+      lines.push([gid.get(i) || "", r.plant, r.code, r.desc, r.qty, r.price, rd.brand, rd.pn, rd.identified ? (gid.has(i) ? t("مشترک یا تکراری", "Shared or duplicate") : t("شناسایی شد", "Identified")) : (EN ? rd.whyEn : rd.why)].map(q).join(","));
     });
     const blob = new Blob(["﻿" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
@@ -273,9 +277,9 @@
     showError("");
     try {
       const res = await fetch("sample.csv");
-      setRows("دادهٔ نمونه، پنج کارخانهٔ ساختگی", readCsv(decodeText(await res.arrayBuffer())));
+      setRows(t("دادهٔ نمونه، پنج کارخانهٔ ساختگی", "Sample data, three made-up plants"), readCsv(decodeText(await res.arrayBuffer())));
       run();
-    } catch (e) { showError("بارگذاری دادهٔ نمونه نشد"); }
+    } catch (e) { showError(t("بارگذاری دادهٔ نمونه نشد", "The sample could not be loaded")); }
   });
   $("#run").addEventListener("click", run);
   $("#export").addEventListener("click", exportCsv);

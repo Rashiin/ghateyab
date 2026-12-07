@@ -1,0 +1,62 @@
+﻿Plant,Item code,Description,Stock,Unit price (EUR)
+Plant A · Detergents,A-4060,Sensor M18 PNP,2,
+Plant C · Plastics,C-4002,Bearing SKF 6205-2RS,5,9
+Plant C · Plastics,C-4052,Pump GRUNDFOS CR 58,9,1460
+Plant C · Plastics,C-4041,Zylinder SMC CDQ2B32-20DZ Presse,5,88
+Plant A · Detergents,A-4008,Kugellager FAG 6206-2RSR Pumpe,1,12
+Plant C · Plastics,C-4012,NSK 6308DDU ball bearing,6,24
+Plant B · Paper,B-4010,Bearing NSK 6308DDU,6,24
+Plant B · Paper,B-4003,Bearing SKF 6205-2RS,1,9
+Plant C · Plastics,C-4009,FAG 6206-2RSR ball bearing,7,12
+Plant A · Detergents,A-4027,Frequenzumrichter DANFOSS FC 302P7K5T5E20H1,8,2680
+Plant C · Plastics,C-4058,SKF bearing for mixer,5,
+Plant B · Paper,B-4013,Contactor 3RT20251BB40 Siemens para cuadro 3,0,68
+Plant A · Detergents,A-4001,Rodamiento SKF 6205-2RS,8,9
+Plant C · Plastics,C-4029,Sensor inductivo OMRON E2E-X5ME1,4,46
+Plant C · Plastics,C-4047,Filter element HYDAC 0110 D 010 BN4HC,0,64
+Plant B · Paper,B-4036,Cilindro neumático Festo DSBC50125PPVAN3,9,190
+Plant A · Detergents,A-4018,Contactor LC1D18BD Schneider para cuadro 3,4,55
+Plant B · Paper,B-4011,NSK 6308DDU ball bearing,8,24
+Plant B · Paper,B-4020,Schneider contactor LC1D18BD 24VDC,11,55
+Plant C · Plastics,C-4061,Filtro hidráulico 10 micras,3,
+Plant C · Plastics,C-4017,Schütz SIEMENS 3RT2026 1BB40,7,74
+Plant A · Detergents,A-4049,Elemento filtrante HYDAC 0110 D 020 BN4HC,9,64
+Plant A · Detergents,A-4053,Pump Grundfos CR 58,3,1460
+Plant C · Plastics,C-4015,Contactor 3RT20251BB40 Siemens para cuadro 3,4,68
+Plant C · Plastics,C-4030,Sensor inductivo OMRON E2EX5ME2,8,46
+Plant B · Paper,B-4004,SKF 6205-2RS C3 ball bearing,1,11
+Plant C · Plastics,C-4021,CPU 1214C Siemens 6ES7214-1AG40-0XB0,5,420
+Plant A · Detergents,A-4040,Cilindro neumático SMC CDQ2B32 20DZ,11,88
+Plant A · Detergents,A-4056,Bearing 6205 rubber seals,2,
+Plant C · Plastics,C-4025,Inverter DANFOSS FC-302P7K5T5E20H1,7,2680
+Plant A · Detergents,A-4051,Mechanical seal Burgmann MG1/35 G60,11,310
+Plant C · Plastics,C-4024,Inverter Danfoss FC-302P5K5T5E20H1,9,2150
+Plant C · Plastics,C-4037,Cilindro neumático Festo DSBC50125PPVAN3,9,190
+Plant C · Plastics,C-4019,Contactor LC1D18BD Schneider para cuadro 3,10,55
+Plant C · Plastics,C-4034,Proximity sensor IFM IG5594 M18,10,61
+Plant C · Plastics,C-4005,Kugellager SKF 6205 2Z Pumpe,7,8
+Plant A · Detergents,A-4032,Proximity sensor IFM IG5594 M18,12,61
+Plant B · Paper,B-4035,Proximity sensor IFM IG5594 M18,1,61
+Plant A · Detergents,A-4046,Filter element Hydac 0110 D 010 BN4HC,7,64
+Plant B · Paper,B-4059,"Belt for compressor, see drawing",5,
+Plant B · Paper,B-4039,Cilindro neumático FESTO DSBC-50-100-PPVA-N3,5,182
+Plant C · Plastics,C-4023,Inverter DANFOSS FC-302P5K5T5E20H1,9,2150
+Plant B · Paper,B-4007,Kugellager FAG 6206 2RSR Pumpe,10,12
+Plant B · Paper,B-4054,Bomba GRUNDFOS CR 58,6,1460
+Plant B · Paper,B-4006,BRG FAG 6206 2RSR conveyor,11,12
+Plant C · Plastics,C-4033,Sensor inductivo IFM IG5594,5,61
+Plant B · Paper,B-4055,Roller chain RENOLD 12B1 line 2,3,39
+Plant B · Paper,B-4044,V-belt Optibelt SPB 1400,7,23
+Plant A · Detergents,A-4043,V-belt Optibelt SPB 1250,1,21
+Plant B · Paper,B-4045,Keilriemen OPTIBELT SPB 1400,3,23
+Plant A · Detergents,A-4038,Zylinder FESTO DSBC-50-100-PPVA-N3 Presse,12,182
+Plant B · Paper,B-4057,Contactor 25A coil 24V,3,
+Plant B · Paper,B-4048,Filterelement Hydac 0110 D 020 BN4HC,12,64
+Plant B · Paper,B-4031,Sensor inductivo Omron E2EX5ME2,9,46
+Plant B · Paper,B-4042,Correa OPTIBELT SPB 1250 compresor,12,21
+Plant A · Detergents,A-4028,Sensor inductivo Omron E2E-X5ME1,12,46
+Plant B · Paper,B-4014,Contactor SIEMENS 3RT2025-1BB40,3,68
+Plant C · Plastics,C-4050,Cierre mecánico Burgmann MG1/35 G60 bomba,1,310
+Plant A · Detergents,A-4022,Inverter Danfoss FC302P5K5T5E20H1,10,2150
+Plant B · Paper,B-4016,Contactor SIEMENS 3RT2026-1BB40,9,74
+Plant B · Paper,B-4026,Variador DANFOSS FC302P7K5T5E20H1 mezcladora,9,2680

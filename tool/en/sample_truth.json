@@ -1,0 +1,246 @@
+{
+ "A-4001": {
+  "part": "b6205rs",
+  "identifiable": true
+ },
+ "C-4002": {
+  "part": "b6205rs",
+  "identifiable": true
+ },
+ "B-4003": {
+  "part": "b6205rs",
+  "identifiable": true
+ },
+ "B-4004": {
+  "part": "b6205rsc3",
+  "identifiable": true
+ },
+ "C-4005": {
+  "part": "b6205z",
+  "identifiable": true
+ },
+ "B-4006": {
+  "part": "b6206rs",
+  "identifiable": true
+ },
+ "B-4007": {
+  "part": "b6206rs",
+  "identifiable": true
+ },
+ "A-4008": {
+  "part": "b6206rs",
+  "identifiable": true
+ },
+ "C-4009": {
+  "part": "b6206rs",
+  "identifiable": true
+ },
+ "B-4010": {
+  "part": "b6308",
+  "identifiable": true
+ },
+ "B-4011": {
+  "part": "b6308",
+  "identifiable": true
+ },
+ "C-4012": {
+  "part": "b6308",
+  "identifiable": true
+ },
+ "B-4013": {
+  "part": "c25",
+  "identifiable": true
+ },
+ "B-4014": {
+  "part": "c25",
+  "identifiable": true
+ },
+ "C-4015": {
+  "part": "c25",
+  "identifiable": true
+ },
+ "B-4016": {
+  "part": "c26",
+  "identifiable": true
+ },
+ "C-4017": {
+  "part": "c26",
+  "identifiable": true
+ },
+ "A-4018": {
+  "part": "lc1",
+  "identifiable": true
+ },
+ "C-4019": {
+  "part": "lc1",
+  "identifiable": true
+ },
+ "B-4020": {
+  "part": "lc1",
+  "identifiable": true
+ },
+ "C-4021": {
+  "part": "plc",
+  "identifiable": true
+ },
+ "A-4022": {
+  "part": "vfd",
+  "identifiable": true
+ },
+ "C-4023": {
+  "part": "vfd",
+  "identifiable": true
+ },
+ "C-4024": {
+  "part": "vfd",
+  "identifiable": true
+ },
+ "C-4025": {
+  "part": "vfd2",
+  "identifiable": true
+ },
+ "B-4026": {
+  "part": "vfd2",
+  "identifiable": true
+ },
+ "A-4027": {
+  "part": "vfd2",
+  "identifiable": true
+ },
+ "A-4028": {
+  "part": "prox",
+  "identifiable": true
+ },
+ "C-4029": {
+  "part": "prox",
+  "identifiable": true
+ },
+ "C-4030": {
+  "part": "prox2",
+  "identifiable": true
+ },
+ "B-4031": {
+  "part": "prox2",
+  "identifiable": true
+ },
+ "A-4032": {
+  "part": "ifm",
+  "identifiable": true
+ },
+ "C-4033": {
+  "part": "ifm",
+  "identifiable": true
+ },
+ "C-4034": {
+  "part": "ifm",
+  "identifiable": true
+ },
+ "B-4035": {
+  "part": "ifm",
+  "identifiable": true
+ },
+ "B-4036": {
+  "part": "cyl",
+  "identifiable": true
+ },
+ "C-4037": {
+  "part": "cyl",
+  "identifiable": true
+ },
+ "A-4038": {
+  "part": "cyl2",
+  "identifiable": true
+ },
+ "B-4039": {
+  "part": "cyl2",
+  "identifiable": true
+ },
+ "A-4040": {
+  "part": "smc",
+  "identifiable": true
+ },
+ "C-4041": {
+  "part": "smc",
+  "identifiable": true
+ },
+ "B-4042": {
+  "part": "belt",
+  "identifiable": true
+ },
+ "A-4043": {
+  "part": "belt",
+  "identifiable": true
+ },
+ "B-4044": {
+  "part": "belt2",
+  "identifiable": true
+ },
+ "B-4045": {
+  "part": "belt2",
+  "identifiable": true
+ },
+ "A-4046": {
+  "part": "filt",
+  "identifiable": true
+ },
+ "C-4047": {
+  "part": "filt",
+  "identifiable": true
+ },
+ "B-4048": {
+  "part": "filt2",
+  "identifiable": true
+ },
+ "A-4049": {
+  "part": "filt2",
+  "identifiable": true
+ },
+ "C-4050": {
+  "part": "seal",
+  "identifiable": true
+ },
+ "A-4051": {
+  "part": "seal",
+  "identifiable": true
+ },
+ "C-4052": {
+  "part": "pump",
+  "identifiable": true
+ },
+ "A-4053": {
+  "part": "pump",
+  "identifiable": true
+ },
+ "B-4054": {
+  "part": "pump",
+  "identifiable": true
+ },
+ "B-4055": {
+  "part": "chain",
+  "identifiable": true
+ },
+ "A-4056": {
+  "part": null,
+  "identifiable": false
+ },
+ "B-4057": {
+  "part": null,
+  "identifiable": false
+ },
+ "C-4058": {
+  "part": null,
+  "identifiable": false
+ },
+ "B-4059": {
+  "part": null,
+  "identifiable": false
+ },
+ "A-4060": {
+  "part": null,
+  "identifiable": false
+ },
+ "C-4061": {
+  "part": null,
+  "identifiable": false
+ }
+}
