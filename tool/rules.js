@@ -2,10 +2,12 @@
 //
 // An item is identified only when one known manufacturer and exactly one complete part number are
 // written in its description. Two items are grouped only when both are identified and both agree.
-// Anything uncertain is left out of every group and listed for an engineer. A missed group costs a
-// saving; a wrong group can put the wrong part on a machine, so the rules prefer to miss.
+// Agreeing means the same number and the same remaining words: anything the rules do not recognise,
+// such as a clearance, a voltage or «دست دوم», blocks the merge until an engineer looks. A missed
+// group costs a saving; a wrong group can put the wrong part on a machine, so the rules prefer to miss.
 (function (root) {
   "use strict";
+  const WORDS = typeof module === "object" && module.exports ? require("./vocab.js") : VOCAB;
 
   // Manufacturer -> spellings seen in storekeepers' descriptions. Latin forms are matched as whole
   // words, Persian forms as phrases.
@@ -74,7 +76,7 @@
   // letters or more already end a part number; these shorter ones would otherwise be read into it.
   // One- and two-letter words are left alone, because codes such as «ADN 32 25 A P A» use them.
   const STOP = new Set(("FOR AND THE WITH USED PUMP LINE BELT FAN OIL SEAL UNIT ROLL KIT PACK BOX SPARE PART ITEM " +
-    "SIDE LEFT TOP GEAR MAIN ROOM AREA HALL TANK ARM FROM INTO ONLY " +
+    "MECH SIDE LEFT TOP GEAR MAIN ROOM AREA HALL TANK ARM FROM INTO ONLY " +
     "BALL RING BOLT NUT HOSE PIPE PLUG BUSH COIL FUSE LAMP BULB CARD LOCK BASE HEAD BODY WIRE CORD CAP " +
     "PARA CON SIN DEL LAS LOS UNA UNO POR EJE " +
     "MIT UND DER DIE DAS VOM ZUM ZUR EIN " +
@@ -171,10 +173,68 @@
       const k = key(txt);
       if (k.length < 4) continue;
       if (/^\d+$/.test(k) && k.length > 7) continue; // a long bare number reads as a code or a quantity
-      out.push({ text: txt, key: k });
+      out.push({ text: txt, key: k, cuts: cuts(txt), s: run[0].s, e: run[run.length - 1].e });
     }
     const seen = new Set();
     return out.filter(p => !seen.has(p.key) && seen.add(p.key));
+  }
+
+  // Where a number is split between two digits: 1.250 and 12.50 have the same characters but are
+  // different numbers. Empty when the storekeeper wrote no separator at all.
+  function cuts(txt) {
+    const out = [];
+    let n = 0;
+    for (let i = 0; i < txt.length; i++) {
+      if (/[-/.+\s]/.test(txt[i])) { if (/\d/.test(txt[i - 1] || "") && /\d/.test(txt[i + 1] || "")) out.push(n); }
+      else n++;
+    }
+    return out.join(",");
+  }
+
+  const UNIT_WORDS = { "ولت": "V", "آمپر": "A", "کیلووات": "KW", "وات": "W", "بار": "BAR", "میلیمتر": "MM" };
+  const flat = s => norm(s).toUpperCase().replace(/[^A-Z0-9\u00C0-\u00DE\u0621-\u06D3]+/g, " ").trim();
+  const byLength = (a, b) => b[0].length - a[0].length;
+  const KINDS = Object.entries(WORDS.kinds).flatMap(([k, ws]) => ws.map(w => [flat(w), k])).sort(byLength);
+  const PLACES = WORDS.places.map(w => [flat(w)]).sort(byLength);
+
+  // What a description says besides the manufacturer and the number.
+  function leftovers(desc, brand, pn) {
+    const t = expand(desc);
+    const tidy = s => " " + (s.match(/[A-Z0-9\u00C0-\u00DE\u0621-\u06D3]+(?:[.,/]\d+)*/g) || []).join(" ") + " ";
+    let front = tidy(t.slice(0, pn.s)), back = tidy(t.slice(pn.e));
+    const drop = w => {
+      const has = x => x.includes(" " + w + " ");
+      const had = has(front) || has(back);
+      while (has(front)) front = front.replace(" " + w + " ", " ");
+      while (has(back)) back = back.replace(" " + w + " ", " ");
+      return had;
+    };
+    BRANDS[brand].map(flat).sort((x, y) => y.length - x.length).forEach(drop);
+    // Places and «for» are read only after the number: before it they say what the item is. A place
+    // may carry its own number, as in «خط ۲».
+    back = back.replace(/ (FOR|PARA|برای)(?= )/g, "");
+    for (const [w] of PLACES) back = back.replace(new RegExp(" " + escapeRe(w) + "( \\d{1,2})?(?= )", "g"), "");
+    const kinds = new Set();
+    for (const [w, k] of KINDS) if (drop(w)) kinds.add(k);
+    if (kinds.size > 1) kinds.delete("sensor");
+    const rest = (front + back).replace(/(\d) (ولت|آمپر|کیلووات|وات|بار|میلیمتر)(?= )/g, (_, d, u) => d + UNIT_WORDS[u]);
+    return { kinds: [...kinds], extras: [...new Set(rest.split(/\s+/).filter(Boolean))].sort() };
+  }
+
+  // Can these readings, which share a manufacturer and number, be one part? Returns the reason if not.
+  function clash(rs) {
+    const ex = new Set(rs.map(r => r.extras.join(" ")));
+    if (ex.size > 1) {
+      const words = [...new Set(rs.flatMap(r => r.extras))].filter(w => !rs.every(r => r.extras.includes(w)));
+      return { why: "«" + words.join("»، «") + "» فقط در بعضی از شرح‌ها آمده است", whyEn: "Only some descriptions say " + words.join(", ") };
+    }
+    const kinds = new Set(rs.flatMap(r => r.kinds));
+    if (kinds.has("photo sensor") || kinds.has("proximity sensor")) kinds.delete("sensor");
+    if (kinds.size > 1) return { why: "شرح‌ها دو نوع کالای متفاوت را می‌گویند", whyEn: "The descriptions name different kinds of item" };
+    const odd = rs.some(r => !r.kinds.length) && [...kinds].some(k => !(WORDS.usual[rs[0].brand] || []).includes(k));
+    if (odd) return { why: "فقط بعضی از شرح‌ها نوع کالا را گفته‌اند و با کار معمول این سازنده نمی‌خواند", whyEn: "Only some descriptions name the kind of item, and it is not what this manufacturer usually makes" };
+    if (new Set(rs.map(r => r.cuts).filter(Boolean)).size > 1) return { why: "جداکننده‌های شماره در جای متفاوتی آمده‌اند", whyEn: "The number is split in different places" };
+    return null;
   }
 
   // Read one description. identified is true only when one brand and one part number are written.
@@ -189,7 +249,9 @@
     else if (!pns.length) { why = "شمارهٔ قطعه در شرح نیامده است"; whyEn = "No part number written"; }
     else if (pns.length > 1) { why = "چند شماره در شرح آمده است: " + pns.map(p => p.text).join("، "); whyEn = "More than one number: " + pns.map(p => p.text).join(", "); }
     const identified = !why;
+    const more = identified ? leftovers(desc, brands[0], pns[0]) : { kinds: [], extras: [] };
     return {
+      kinds: more.kinds, extras: more.extras, cuts: identified ? pns[0].cuts : "",
       brand: brands.length === 1 ? brands[0] : "",
       pn: pns.length === 1 ? pns[0].text : "",
       key: identified ? brands[0] + "|" + pns[0].key : "",
@@ -214,10 +276,17 @@
   function analyse(rows) {
     const reads = rows.map(r => read(r.desc));
     const byKey = new Map();
-    reads.forEach((r, i) => { if (r.identified) { if (!byKey.has(r.key)) byKey.set(r.key, []); byKey.get(r.key).push(i); } });
+    // Items are first split by their remaining words, so 24 V and 220 V versions land apart.
+    reads.forEach((r, i) => {
+      if (!r.identified) return;
+      const k = r.key + "|" + r.extras.join(" ");
+      if (!byKey.has(k)) byKey.set(k, []);
+      byKey.get(k).push(i);
+    });
     const groups = [];
     for (const [k, idx] of byKey) {
       if (idx.length < 2) continue;
+      if (clash(idx.map(i => reads[i]))) continue;
       const plants = new Set(idx.map(i => rows[i].plant || ""));
       const codes = new Set(idx.map(i => (rows[i].plant || "") + "\u0000" + (rows[i].code || i)));
       if (codes.size < 2) continue; // the same code listed twice is one item, not a duplicate
@@ -229,9 +298,20 @@
     // Near misses: same brand and base number, different suffix. Shown, never merged.
     const byBase = new Map();
     for (const [k, idx] of byKey) { const b = base(k); if (!byBase.has(b)) byBase.set(b, []); byBase.get(b).push({ key: k, idx }); }
-    const nearMisses = [...byBase.values()].filter(v => v.length > 1).map(v => v.map(x => ({ key: x.key, pn: reads[x.idx[0]].pn, idx: x.idx })));
+    const nearMisses = [...byBase.values()].filter(v => v.length > 1).map(v => v.map(x => ({ key: x.key, pn: [reads[x.idx[0]].pn, ...reads[x.idx[0]].extras].join(" "), idx: x.idx })));
     const review = reads.map((r, i) => r.identified ? null : i).filter(i => i !== null);
     return { reads, groups, nearMisses, review };
+  }
+
+  // Judge two descriptions: "same", "different", or "engineer" when the rules cannot be sure.
+  function compare(a, b) {
+    const x = read(a), y = read(b);
+    let verdict = "same", why = "سازنده، شمارهٔ کامل و بقیهٔ شرح یکی است", whyEn = "Manufacturer, full number and the remaining words agree";
+    if (!x.identified || !y.identified) { const z = x.identified ? y : x; verdict = "engineer"; why = z.why; whyEn = z.whyEn; }
+    else if (x.brand !== y.brand) { verdict = "different"; why = "سازنده فرق دارد: " + x.brand + " و " + y.brand; whyEn = "Different manufacturers: " + x.brand + ", " + y.brand; }
+    else if (x.key !== y.key) { verdict = "different"; why = "شمارهٔ قطعه فرق دارد: " + x.pn + " و " + y.pn; whyEn = "Different part numbers: " + x.pn + ", " + y.pn; }
+    else { const c = clash([x, y]); if (c) { verdict = "engineer"; why = c.why; whyEn = c.whyEn; } }
+    return { verdict, why, whyEn, a: x, b: y };
   }
 
   function num(v) {
@@ -241,7 +321,7 @@
     return isFinite(n) ? n : 0;
   }
 
-  const api = { BRANDS, norm, expand, brandsIn, partNumbers, read, analyse, base, num };
+  const api = { BRANDS, norm, expand, brandsIn, partNumbers, read, analyse, compare, base, num };
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.Rules = api;
 })(this);

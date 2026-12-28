@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قطعه‌یاب | سعی کنید گولش بزنید</title>
+<meta name="description" content="دو شرح قطعه بنویسید و ببینید هر روش چه قطعه‌ای را روی خط تولید می‌فرستد.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>سعی کنید گولش بزنید</h1>
+  <p>خط شیر برای یک قطعه ایستاده است. دو سیستم تصمیم می‌گیرند قطعهٔ انبار روی آن نصب شود یا نه.</p>
+</header>
+<form id="form">
+  <label class="f"><span>خط این را می‌خواهد</span><input id="a" dir="auto" autocomplete="off" spellcheck="false"></label>
+  <label class="f"><span>انبار این را دارد</span><input id="b" dir="auto" autocomplete="off" spellcheck="false"></label>
+  <fieldset><legend>جواب درست، فقط بین من و شما</legend>
+    <label><input type="radio" name="truth" value="diff" checked><span>دو قطعهٔ متفاوت‌اند</span></label>
+    <label><input type="radio" name="truth" value="same"><span>یک قطعه‌اند</span></label>
+  </fieldset>
+  <button class="go">بفرست روی خط</button>
+</form>
+<nav id="tries" aria-label="نمونه‌های آماده"></nav>
+<div id="stage">
+  <canvas aria-hidden="true"></canvas>
+  <section id="l1"><div class="say" id="s1" aria-live="polite"><h2>شباهت متن، روش رایج</h2><strong></strong><p></p></div></section>
+  <section id="l2"><div class="say" id="s2" aria-live="polite"><h2>قطعه‌یاب</h2><strong></strong><p></p></div></section>
+</div>
+<p id="win" hidden>گولش زدید. اگر این دو واقعاً متفاوت‌اند، همین جفت را برای ما نگه دارید؛ دنبال همین می‌گردیم.</p>
+<p id="score" aria-live="polite"></p>
+<main>
+  <h2>ما <span id="n-all"></span> بار سعی کردیم</h2>
+  <p>هر سطر دو قطعهٔ متفاوت است که عمداً شبیه هم نوشته‌ایم. شباهت متن <b id="n-old"></b> تا را یکی می‌داند که با قرمز آمده‌اند. قطعه‌یاب <b id="n-mine"></b>. روی هر کدام بزنید تا روی خط برود.</p>
+  <ol id="attacks"></ol>
+  <button id="more" type="button">همهٔ جفت‌ها را نشان بده</button>
+  <h2>چرا دست نگه می‌دارد</h2>
+  <p>قطعه‌یاب دو قلم را فقط وقتی یکی می‌داند که سازنده و شمارهٔ کامل در هر دو نوشته شده باشد و بقیهٔ شرح هم فرقی نشان ندهد. کلمه‌ای را که نشناسد نادیده نمی‌گیرد و از مهندس می‌پرسد.</p>
+  <p>این فهرست را خودمان نوشته‌ایم و نسخهٔ اول قاعده در بیشترش شکست خورد. بعد از اصلاح، هیچ‌کدام رد نمی‌شود. این هنوز ضمانت نیست، برای همین صفحه را به شما داده‌ایم.</p>
+  <p>صحنهٔ بالا نمایشی است و فقط تصمیم هر روش را نشان می‌دهد. در کارخانهٔ واقعی، نتیجهٔ قطعهٔ اشتباه به خود قطعه بستگی دارد.</p>
+  <p>همه‌چیز در مرورگر شما اجرا می‌شود و متنی جایی فرستاده نمی‌شود. اینجا نسخهٔ قاعده‌محور کار می‌کند. در نسخهٔ کامل، مدل زبانی هم شرح را می‌خواند ولی حکم با همین قاعده است.</p>
+  <footer><a href="../../web/">دموی کامل با پنج کارخانه</a><a href="../">بررسی فایل انبار خودتان</a></footer>
+</main>
+<script src="../vocab.js"></script><script src="../rules.js"></script><script src="../similarity.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>

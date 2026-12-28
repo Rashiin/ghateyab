@@ -2,8 +2,8 @@
 
 A model reads each storekeeper's description and proposes what part it is. Code accepts the
 reading only if the brand and the complete part number are written in the description itself.
-Two items are the same part only when both readings were accepted and they agree. Everything
-else goes to an engineer, with what the code could and could not confirm.
+Two items are the same part only when both readings were accepted, they agree, and nothing else in
+the two descriptions, such as a clearance or a voltage, sets them apart (qualify.py). Everything else goes to an engineer, with what the code could and could not confirm.
 
 Money and quantities are always computed by code from the item rows.
 """
@@ -11,6 +11,7 @@ import difflib
 import math
 import re
 
+from .qualify import clash, leftovers
 from .text import norm
 
 # Persian phrases storekeepers use in place of a bearing suffix, mapped to the suffix.
@@ -93,6 +94,24 @@ def pn_in_text(pn: str, text: str) -> tuple[bool, str]:
     return False, "این شماره در شرح نیامده است"
 
 
+def pn_span(pn: str, text: str) -> tuple[int, int]:
+    """Where an accepted part number sits in the expanded text."""
+    key, toks = pn_key(pn), _spans(_expand(text))
+    for i in range(len(toks)):
+        joined = ""
+        for j in range(i, min(len(toks), i + 8)):
+            joined += toks[j][0]
+            if joined == key:
+                return toks[i][1], toks[j][2]
+            if not key.startswith(joined):
+                break
+    raise ValueError(f"{pn} is not in {text}")
+
+
+def rest_of(pn: str, brand: str, brands: dict, text: str, request: bool = False) -> dict:
+    return leftovers(_expand(text), pn_span(pn, text), brands[brand], request)
+
+
 def brand_in_text(brand: str, brands: dict, text: str) -> bool:
     t = norm(text).upper().replace("‌", " ")
     return any(norm(a).upper() in t for a in brands.get(brand, []))
@@ -148,6 +167,8 @@ class Run:
                                "part_number": pn, "brand_ok": b_ok, "pn_ok": pn_ok,
                                "identified": b_ok and pn_ok, "checks": checks,
                                "raw": out["raw"], "cassette": out["cassette"]}
+            self.reads[iid].update(rest_of(pn, brand, self.d["brands"], it["desc"]) if b_ok and pn_ok
+                                   else {"kinds": [], "extras": [], "cuts": ""})
 
     # grouping
     def groups(self) -> list[list[str]]:
@@ -168,14 +189,15 @@ class Run:
                     if r >= FUZZY_THRESHOLD:
                         uf.union(ids[a], ids[b])
         else:
-            seen = {}
+            same = {}
             for i in ids:
                 r = self.reads[i]
                 if r["identified"]:
-                    k = (r["brand"], pn_key(r["part_number"]))
-                    if k in seen:
-                        uf.union(i, seen[k])
-                    seen.setdefault(k, i)
+                    same.setdefault((r["brand"], pn_key(r["part_number"]), tuple(r["extras"])), []).append(i)
+            for g in same.values():
+                if not clash([self.reads[i] for i in g]):
+                    for i in g[1:]:
+                        uf.union(i, g[0])
         return uf.groups()
 
     def suggestions(self, groups) -> list[dict]:
@@ -249,7 +271,15 @@ class Run:
                     res["group"] = eq
                     out.append(res)
                     continue
-                res["group"] = group_of[same[0]]
+                rest = {"brand": brand, **rest_of(pn, brand, self.d["brands"], req["text"], request=True)}
+                fits = [i for i in same if not clash([rest, self.reads[i]])]
+                res["checks"].append({"check": "بقیهٔ درخواست با شرح انبار می‌خواند", "ok": bool(fits),
+                                      "detail": "" if fits else clash([rest, self.reads[same[0]]])})
+                if not fits:
+                    res["status"] = "need_number"
+                    out.append(res)
+                    continue
+                res["group"] = group_of[fits[0]]
             else:
                 key = norm(req["text"]).upper()
                 scored = []

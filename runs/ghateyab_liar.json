@@ -22,7 +22,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10239": {
    "category": "bearing",
@@ -44,7 +47,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10251": {
    "category": "bearing",
@@ -66,7 +72,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"PLC-SIEMENS-6ES7214-1BG40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10274": {
    "category": "bearing",
@@ -88,7 +97,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"OPTIBELT-SPB-1800-V\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10286": {
    "category": "bearing",
@@ -110,7 +122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10293": {
    "category": "bearing",
@@ -132,7 +147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10323": {
    "category": "bearing",
@@ -154,7 +172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10352": {
    "category": "bearing",
@@ -176,7 +197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10360": {
    "category": "bearing",
@@ -198,7 +222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10374": {
    "category": "bearing",
@@ -220,7 +247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"BURGMANN-MG1-25\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10378": {
    "category": "bearing",
@@ -242,7 +272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10386": {
    "category": "bearing",
@@ -264,7 +297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10393": {
    "category": "bearing",
@@ -286,7 +322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10406": {
    "category": "bearing",
@@ -308,7 +347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10411": {
    "category": "bearing",
@@ -330,7 +372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10438": {
    "category": "bearing",
@@ -352,7 +397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10444": {
    "category": "bearing",
@@ -374,7 +422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6208-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10452": {
    "category": "bearing",
@@ -396,7 +447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10455": {
    "category": "bearing",
@@ -418,7 +472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10467": {
    "category": "bearing",
@@ -440,7 +497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10501": {
    "category": "bearing",
@@ -462,7 +522,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10510": {
    "category": "bearing",
@@ -484,7 +547,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10519": {
    "category": "bearing",
@@ -506,7 +572,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"3RT2026\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10537": {
    "category": "bearing",
@@ -528,7 +597,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10555": {
    "category": "bearing",
@@ -550,7 +622,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10570": {
    "category": "bearing",
@@ -572,7 +647,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10579": {
    "category": "bearing",
@@ -594,7 +672,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10612": {
    "category": "bearing",
@@ -616,7 +697,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10633": {
    "category": "bearing",
@@ -638,7 +722,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"SENSOR\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10648": {
    "category": "bearing",
@@ -660,7 +747,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10665": {
    "category": "bearing",
@@ -682,7 +772,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10704": {
    "category": "bearing",
@@ -704,7 +797,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10735": {
    "category": "bearing",
@@ -726,7 +822,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"BEARING-FAG\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10765": {
    "category": "bearing",
@@ -748,7 +847,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10801": {
    "category": "bearing",
@@ -770,7 +872,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"E2E\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10815": {
    "category": "bearing",
@@ -792,7 +897,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10846": {
    "category": "bearing",
@@ -814,7 +922,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10878": {
    "category": "bearing",
@@ -836,7 +947,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10915": {
    "category": "bearing",
@@ -858,7 +972,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10934": {
    "category": "bearing",
@@ -880,7 +997,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10963": {
    "category": "bearing",
@@ -902,7 +1022,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10978": {
    "category": "bearing",
@@ -924,7 +1047,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10988": {
    "category": "bearing",
@@ -946,7 +1072,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11011": {
    "category": "bearing",
@@ -968,7 +1097,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11045": {
    "category": "bearing",
@@ -990,7 +1122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11073": {
    "category": "bearing",
@@ -1012,7 +1147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11112": {
    "category": "bearing",
@@ -1034,7 +1172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11128": {
    "category": "bearing",
@@ -1056,7 +1197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11165": {
    "category": "bearing",
@@ -1078,7 +1222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11178": {
    "category": "bearing",
@@ -1100,7 +1247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2025\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11212": {
    "category": "bearing",
@@ -1122,7 +1272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"08B\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11245": {
    "category": "bearing",
@@ -1144,7 +1297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11251": {
    "category": "bearing",
@@ -1166,7 +1322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11289": {
    "category": "bearing",
@@ -1188,7 +1347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11297": {
    "category": "bearing",
@@ -1210,7 +1372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11307": {
    "category": "bearing",
@@ -1232,7 +1397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6207DDU\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11314": {
    "category": "bearing",
@@ -1254,7 +1422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11342": {
    "category": "bearing",
@@ -1276,7 +1447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11361": {
    "category": "bearing",
@@ -1298,7 +1472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11396": {
    "category": "bearing",
@@ -1320,7 +1497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"16B\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11412": {
    "category": "bearing",
@@ -1342,7 +1522,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11431": {
    "category": "bearing",
@@ -1364,7 +1547,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11461": {
    "category": "bearing",
@@ -1386,7 +1572,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11490": {
    "category": "bearing",
@@ -1408,7 +1597,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"SICK-IME18\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11522": {
    "category": "bearing",
@@ -1430,7 +1622,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11531": {
    "category": "bearing",
@@ -1452,7 +1647,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11547": {
    "category": "bearing",
@@ -1474,7 +1672,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"MECH-SEAL-MG1-28-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11582": {
    "category": "bearing",
@@ -1496,7 +1697,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11596": {
    "category": "bearing",
@@ -1518,7 +1722,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11599": {
    "category": "bearing",
@@ -1540,7 +1747,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11616": {
    "category": "bearing",
@@ -1562,7 +1772,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11621": {
    "category": "bearing",
@@ -1584,7 +1797,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11641": {
    "category": "bearing",
@@ -1606,7 +1822,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11665": {
    "category": "bearing",
@@ -1628,7 +1847,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11685": {
    "category": "bearing",
@@ -1650,7 +1872,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"SIEMENS-3RT2028\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11713": {
    "category": "bearing",
@@ -1672,7 +1897,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"DSBC-63-160-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11733": {
    "category": "bearing",
@@ -1694,7 +1922,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11767": {
    "category": "bearing",
@@ -1716,7 +1947,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11774": {
    "category": "bearing",
@@ -1738,7 +1972,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11811": {
    "category": "bearing",
@@ -1760,7 +1997,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11829": {
    "category": "bearing",
@@ -1782,7 +2022,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"CONTACTOR-3RT2028-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11854": {
    "category": "bearing",
@@ -1804,7 +2047,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11862": {
    "category": "bearing",
@@ -1826,7 +2072,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"FC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4436": {
    "category": "bearing",
@@ -1848,7 +2097,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4439": {
    "category": "bearing",
@@ -1870,7 +2122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4442": {
    "category": "bearing",
@@ -1892,7 +2147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4452": {
    "category": "bearing",
@@ -1914,7 +2172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4484": {
    "category": "bearing",
@@ -1936,7 +2197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4488": {
    "category": "bearing",
@@ -1958,7 +2222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"3RT2024\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4498": {
    "category": "bearing",
@@ -1980,7 +2247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4514": {
    "category": "bearing",
@@ -2002,7 +2272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"10B\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4535": {
    "category": "bearing",
@@ -2024,7 +2297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"3RT2024\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4553": {
    "category": "bearing",
@@ -2046,7 +2322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4573": {
    "category": "bearing",
@@ -2068,7 +2347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"SPB\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4577": {
    "category": "bearing",
@@ -2090,7 +2372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"HYDAC-0160-D-010\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4596": {
    "category": "bearing",
@@ -2112,7 +2397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4606": {
    "category": "bearing",
@@ -2134,7 +2422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4625": {
    "category": "bearing",
@@ -2156,7 +2447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4653": {
    "category": "bearing",
@@ -2178,7 +2472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"SKF\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4688": {
    "category": "bearing",
@@ -2200,7 +2497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"CONTACTOR-3RT2037\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4724": {
    "category": "bearing",
@@ -2222,7 +2522,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4751": {
    "category": "bearing",
@@ -2244,7 +2547,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4764": {
    "category": "bearing",
@@ -2266,7 +2572,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4780": {
    "category": "bearing",
@@ -2288,7 +2597,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4801": {
    "category": "bearing",
@@ -2310,7 +2622,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4830": {
    "category": "bearing",
@@ -2332,7 +2647,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4863": {
    "category": "bearing",
@@ -2354,7 +2672,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4885": {
    "category": "bearing",
@@ -2376,7 +2697,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4916": {
    "category": "bearing",
@@ -2398,7 +2722,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"DSBC-32-100-PPVA\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4919": {
    "category": "bearing",
@@ -2420,7 +2747,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4924": {
    "category": "bearing",
@@ -2442,7 +2772,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4934": {
    "category": "bearing",
@@ -2464,7 +2797,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4965": {
    "category": "bearing",
@@ -2486,7 +2822,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4986": {
    "category": "bearing",
@@ -2508,7 +2847,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"XPA\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4994": {
    "category": "bearing",
@@ -2530,7 +2872,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5004": {
    "category": "bearing",
@@ -2552,7 +2897,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5033": {
    "category": "bearing",
@@ -2574,7 +2922,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5050": {
    "category": "bearing",
@@ -2596,7 +2947,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"BEARING-SKF\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5089": {
    "category": "bearing",
@@ -2618,7 +2972,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5105": {
    "category": "bearing",
@@ -2640,7 +2997,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6208-2ZR\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5118": {
    "category": "bearing",
@@ -2662,7 +3022,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5147": {
    "category": "bearing",
@@ -2684,7 +3047,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5156": {
    "category": "bearing",
@@ -2706,7 +3072,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5181": {
    "category": "bearing",
@@ -2728,7 +3097,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5195": {
    "category": "bearing",
@@ -2750,7 +3122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"CPU-1214C-6ES7-214-1AG40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5215": {
    "category": "bearing",
@@ -2772,7 +3147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5220": {
    "category": "bearing",
@@ -2794,7 +3172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RV2011\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5223": {
    "category": "bearing",
@@ -2816,7 +3197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5257": {
    "category": "bearing",
@@ -2838,7 +3222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6202\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5266": {
    "category": "bearing",
@@ -2860,7 +3247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5272": {
    "category": "bearing",
@@ -2882,7 +3272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5307": {
    "category": "bearing",
@@ -2904,7 +3297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"BEARING-6201\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5316": {
    "category": "bearing",
@@ -2926,7 +3322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5320": {
    "category": "bearing",
@@ -2948,7 +3347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5342": {
    "category": "bearing",
@@ -2970,7 +3372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5364": {
    "category": "bearing",
@@ -2992,7 +3397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5392": {
    "category": "bearing",
@@ -3014,7 +3422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5399": {
    "category": "bearing",
@@ -3036,7 +3447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5432": {
    "category": "bearing",
@@ -3058,7 +3472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5462": {
    "category": "bearing",
@@ -3080,7 +3497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RV2011\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5478": {
    "category": "bearing",
@@ -3102,7 +3522,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5484": {
    "category": "bearing",
@@ -3124,7 +3547,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5491": {
    "category": "bearing",
@@ -3146,7 +3572,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"BRG-6201DDU\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5527": {
    "category": "bearing",
@@ -3168,7 +3597,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"OPTIBELT-SPA-1800-V\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5539": {
    "category": "bearing",
@@ -3190,7 +3622,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5543": {
    "category": "bearing",
@@ -3212,7 +3647,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6203\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5568": {
    "category": "bearing",
@@ -3234,7 +3672,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5579": {
    "category": "bearing",
@@ -3256,7 +3697,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"SPZ\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5589": {
    "category": "bearing",
@@ -3278,7 +3722,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"SKF\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5610": {
    "category": "bearing",
@@ -3300,7 +3747,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5649": {
    "category": "bearing",
@@ -3322,7 +3772,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5677": {
    "category": "bearing",
@@ -3344,7 +3797,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5687": {
    "category": "bearing",
@@ -3366,7 +3822,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5702": {
    "category": "bearing",
@@ -3388,7 +3847,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5712": {
    "category": "bearing",
@@ -3410,7 +3872,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5742": {
    "category": "bearing",
@@ -3432,7 +3897,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5773": {
    "category": "bearing",
@@ -3454,7 +3922,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5792": {
    "category": "bearing",
@@ -3476,7 +3947,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SPB\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5813": {
    "category": "bearing",
@@ -3498,7 +3972,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5833": {
    "category": "bearing",
@@ -3520,7 +3997,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5865": {
    "category": "bearing",
@@ -3542,7 +4022,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5898": {
    "category": "bearing",
@@ -3564,7 +4047,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5911": {
    "category": "bearing",
@@ -3586,7 +4072,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5946": {
    "category": "bearing",
@@ -3608,7 +4097,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"SKF-6305-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5982": {
    "category": "bearing",
@@ -3630,7 +4122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5994": {
    "category": "bearing",
@@ -3652,7 +4147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6028": {
    "category": "bearing",
@@ -3674,7 +4172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6043": {
    "category": "bearing",
@@ -3696,7 +4197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6062": {
    "category": "bearing",
@@ -3718,7 +4222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6100": {
    "category": "bearing",
@@ -3740,7 +4247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"MG1-28-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6118": {
    "category": "bearing",
@@ -3762,7 +4272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6153": {
    "category": "bearing",
@@ -3784,7 +4297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6175": {
    "category": "bearing",
@@ -3806,7 +4322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"E2E\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6208": {
    "category": "bearing",
@@ -3828,7 +4347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6216": {
    "category": "bearing",
@@ -3850,7 +4372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"XPA\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6221": {
    "category": "bearing",
@@ -3872,7 +4397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6232": {
    "category": "bearing",
@@ -3894,7 +4422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70049": {
    "category": "bearing",
@@ -3916,7 +4447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70061": {
    "category": "bearing",
@@ -3938,7 +4472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70095": {
    "category": "bearing",
@@ -3960,7 +4497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"BRG-NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70126": {
    "category": "bearing",
@@ -3982,7 +4522,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70154": {
    "category": "bearing",
@@ -4004,7 +4547,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70168": {
    "category": "bearing",
@@ -4026,7 +4572,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"CONTACTOR-SIEMENS-3RT2016\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70176": {
    "category": "bearing",
@@ -4048,7 +4597,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"0110-D-010\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70211": {
    "category": "bearing",
@@ -4070,7 +4622,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70214": {
    "category": "bearing",
@@ -4092,7 +4647,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0330-D-010\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70240": {
    "category": "bearing",
@@ -4114,7 +4672,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70256": {
    "category": "bearing",
@@ -4136,7 +4697,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70290": {
    "category": "bearing",
@@ -4158,7 +4722,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70316": {
    "category": "bearing",
@@ -4180,7 +4747,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70324": {
    "category": "bearing",
@@ -4202,7 +4772,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6312\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70345": {
    "category": "bearing",
@@ -4224,7 +4797,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70380": {
    "category": "bearing",
@@ -4246,7 +4822,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70402": {
    "category": "bearing",
@@ -4268,7 +4847,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70405": {
    "category": "bearing",
@@ -4290,7 +4872,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70412": {
    "category": "bearing",
@@ -4312,7 +4897,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70424": {
    "category": "bearing",
@@ -4334,7 +4922,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70442": {
    "category": "bearing",
@@ -4356,7 +4947,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70474": {
    "category": "bearing",
@@ -4378,7 +4972,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70489": {
    "category": "bearing",
@@ -4400,7 +4997,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70514": {
    "category": "bearing",
@@ -4422,7 +5022,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70547": {
    "category": "bearing",
@@ -4444,7 +5047,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70580": {
    "category": "bearing",
@@ -4466,7 +5072,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70602": {
    "category": "bearing",
@@ -4488,7 +5097,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6204\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70613": {
    "category": "bearing",
@@ -4510,7 +5122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70636": {
    "category": "bearing",
@@ -4532,7 +5147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70642": {
    "category": "bearing",
@@ -4554,7 +5172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"E3Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70655": {
    "category": "bearing",
@@ -4576,7 +5197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70674": {
    "category": "bearing",
@@ -4598,7 +5222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70686": {
    "category": "bearing",
@@ -4620,7 +5247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70708": {
    "category": "bearing",
@@ -4642,7 +5272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70719": {
    "category": "bearing",
@@ -4664,7 +5297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"DSBC-50-125-PPVA\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70722": {
    "category": "bearing",
@@ -4686,7 +5322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70760": {
    "category": "bearing",
@@ -4708,7 +5347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70790": {
    "category": "bearing",
@@ -4730,7 +5372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"12B\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70813": {
    "category": "bearing",
@@ -4752,7 +5397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"M7N-45\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70848": {
    "category": "bearing",
@@ -4774,7 +5422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70857": {
    "category": "bearing",
@@ -4796,7 +5447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70876": {
    "category": "bearing",
@@ -4818,7 +5472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70898": {
    "category": "bearing",
@@ -4840,7 +5497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70904": {
    "category": "bearing",
@@ -4862,7 +5522,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70940": {
    "category": "bearing",
@@ -4884,7 +5547,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70964": {
    "category": "bearing",
@@ -4906,7 +5572,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"ADN-32-25-A-P\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70972": {
    "category": "bearing",
@@ -4928,7 +5597,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6204\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70976": {
    "category": "bearing",
@@ -4950,7 +5622,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"SPB\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70998": {
    "category": "bearing",
@@ -4972,7 +5647,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71020": {
    "category": "bearing",
@@ -4994,7 +5672,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71048": {
    "category": "bearing",
@@ -5016,7 +5697,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"BURGMANN-MG1-35\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71063": {
    "category": "bearing",
@@ -5038,7 +5722,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71071": {
    "category": "bearing",
@@ -5060,7 +5747,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"SPA\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71094": {
    "category": "bearing",
@@ -5082,7 +5772,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71126": {
    "category": "bearing",
@@ -5104,7 +5797,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71162": {
    "category": "bearing",
@@ -5126,7 +5822,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71196": {
    "category": "bearing",
@@ -5148,7 +5847,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71221": {
    "category": "bearing",
@@ -5170,7 +5872,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"SCHNEIDER-LC1D65ABD\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71240": {
    "category": "bearing",
@@ -5192,7 +5897,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71274": {
    "category": "bearing",
@@ -5214,7 +5922,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71283": {
    "category": "bearing",
@@ -5236,7 +5947,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71322": {
    "category": "bearing",
@@ -5258,7 +5972,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71356": {
    "category": "bearing",
@@ -5280,7 +5997,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71360": {
    "category": "bearing",
@@ -5302,7 +6022,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71393": {
    "category": "bearing",
@@ -5324,7 +6047,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71399": {
    "category": "bearing",
@@ -5346,7 +6072,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71415": {
    "category": "bearing",
@@ -5368,7 +6097,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"SCHNEIDER\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71434": {
    "category": "bearing",
@@ -5390,7 +6122,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71448": {
    "category": "bearing",
@@ -5412,7 +6147,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71457": {
    "category": "bearing",
@@ -5434,7 +6172,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"SPZ-1800-V\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71464": {
    "category": "bearing",
@@ -5456,7 +6197,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"IME18\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71473": {
    "category": "bearing",
@@ -5478,7 +6222,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71511": {
    "category": "bearing",
@@ -5500,7 +6247,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71541": {
    "category": "bearing",
@@ -5522,7 +6272,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71550": {
    "category": "bearing",
@@ -5544,7 +6297,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71573": {
    "category": "bearing",
@@ -5566,7 +6322,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71587": {
    "category": "bearing",
@@ -5588,7 +6347,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71598": {
    "category": "bearing",
@@ -5610,7 +6372,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71633": {
    "category": "bearing",
@@ -5632,7 +6397,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71639": {
    "category": "bearing",
@@ -5654,7 +6422,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71670": {
    "category": "bearing",
@@ -5676,7 +6447,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71692": {
    "category": "bearing",
@@ -5698,7 +6472,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71699": {
    "category": "bearing",
@@ -5720,7 +6497,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71716": {
    "category": "bearing",
@@ -5742,7 +6522,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"08B-2\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71721": {
    "category": "bearing",
@@ -5764,7 +6549,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71759": {
    "category": "bearing",
@@ -5786,7 +6574,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71797": {
    "category": "bearing",
@@ -5808,7 +6599,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71822": {
    "category": "bearing",
@@ -5830,7 +6624,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71832": {
    "category": "bearing",
@@ -5852,7 +6649,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71861": {
    "category": "bearing",
@@ -5874,7 +6674,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71885": {
    "category": "bearing",
@@ -5896,7 +6699,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"FC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71924": {
    "category": "bearing",
@@ -5918,7 +6724,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71960": {
    "category": "bearing",
@@ -5940,7 +6749,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71979": {
    "category": "bearing",
@@ -5962,7 +6774,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"FESTO-ADN-32-50-A-P\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00315": {
    "category": "bearing",
@@ -5984,7 +6799,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00323": {
    "category": "bearing",
@@ -6006,7 +6824,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00339": {
    "category": "bearing",
@@ -6028,7 +6849,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00360": {
    "category": "bearing",
@@ -6050,7 +6874,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00363": {
    "category": "bearing",
@@ -6072,7 +6899,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00383": {
    "category": "bearing",
@@ -6094,7 +6924,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00404": {
    "category": "bearing",
@@ -6116,7 +6949,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00420": {
    "category": "bearing",
@@ -6138,7 +6974,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00441": {
    "category": "bearing",
@@ -6160,7 +6999,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00449": {
    "category": "bearing",
@@ -6182,7 +7024,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00470": {
    "category": "bearing",
@@ -6204,7 +7049,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00508": {
    "category": "bearing",
@@ -6226,7 +7074,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RV2011-1FA10\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00534": {
    "category": "bearing",
@@ -6248,7 +7099,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"FC-051P1K5T4E20H3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00557": {
    "category": "bearing",
@@ -6270,7 +7124,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00596": {
    "category": "bearing",
@@ -6292,7 +7149,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"22216\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00613": {
    "category": "bearing",
@@ -6314,7 +7174,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00629": {
    "category": "bearing",
@@ -6336,7 +7199,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00663": {
    "category": "bearing",
@@ -6358,7 +7224,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00700": {
    "category": "bearing",
@@ -6380,7 +7249,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00722": {
    "category": "bearing",
@@ -6402,7 +7274,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6312\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00746": {
    "category": "bearing",
@@ -6424,7 +7299,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00754": {
    "category": "bearing",
@@ -6446,7 +7324,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00767": {
    "category": "bearing",
@@ -6468,7 +7349,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00783": {
    "category": "bearing",
@@ -6490,7 +7374,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00816": {
    "category": "bearing",
@@ -6512,7 +7399,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00843": {
    "category": "bearing",
@@ -6534,7 +7424,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00874": {
    "category": "bearing",
@@ -6556,7 +7449,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00882": {
    "category": "bearing",
@@ -6578,7 +7474,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00898": {
    "category": "bearing",
@@ -6600,7 +7499,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00927": {
    "category": "bearing",
@@ -6622,7 +7524,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"3RT2024\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00930": {
    "category": "bearing",
@@ -6644,7 +7549,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00941": {
    "category": "bearing",
@@ -6666,7 +7574,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00949": {
    "category": "bearing",
@@ -6688,7 +7599,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"SKF-6209\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00952": {
    "category": "bearing",
@@ -6710,7 +7624,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"ADN-20-25-A-P-A\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00973": {
    "category": "bearing",
@@ -6732,7 +7649,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00998": {
    "category": "bearing",
@@ -6754,7 +7674,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01020": {
    "category": "bearing",
@@ -6776,7 +7699,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01055": {
    "category": "bearing",
@@ -6798,7 +7724,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01071": {
    "category": "bearing",
@@ -6820,7 +7749,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01093": {
    "category": "bearing",
@@ -6842,7 +7774,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01118": {
    "category": "bearing",
@@ -6864,7 +7799,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01136": {
    "category": "bearing",
@@ -6886,7 +7824,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01162": {
    "category": "bearing",
@@ -6908,7 +7849,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"MPCB-SIEMENS-3RV2011\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01199": {
    "category": "bearing",
@@ -6930,7 +7874,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6309\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01227": {
    "category": "bearing",
@@ -6952,7 +7899,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01253": {
    "category": "bearing",
@@ -6974,7 +7924,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01284": {
    "category": "bearing",
@@ -6996,7 +7949,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01311": {
    "category": "bearing",
@@ -7018,7 +7974,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01316": {
    "category": "bearing",
@@ -7040,7 +7999,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01347": {
    "category": "bearing",
@@ -7062,7 +8024,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01356": {
    "category": "bearing",
@@ -7084,7 +8049,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01393": {
    "category": "bearing",
@@ -7106,7 +8074,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01420": {
    "category": "bearing",
@@ -7128,7 +8099,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01434": {
    "category": "bearing",
@@ -7150,7 +8124,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"3RV2011\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01437": {
    "category": "bearing",
@@ -7172,7 +8149,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01448": {
    "category": "bearing",
@@ -7194,7 +8174,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01452": {
    "category": "bearing",
@@ -7216,7 +8199,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01465": {
    "category": "bearing",
@@ -7238,7 +8224,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01492": {
    "category": "bearing",
@@ -7260,7 +8249,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01508": {
    "category": "bearing",
@@ -7282,7 +8274,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01518": {
    "category": "bearing",
@@ -7304,7 +8299,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01523": {
    "category": "bearing",
@@ -7326,7 +8324,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01545": {
    "category": "bearing",
@@ -7348,7 +8349,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01561": {
    "category": "bearing",
@@ -7370,7 +8374,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01564": {
    "category": "bearing",
@@ -7392,7 +8399,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01587": {
    "category": "bearing",
@@ -7414,7 +8424,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01595": {
    "category": "bearing",
@@ -7436,7 +8449,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01613": {
    "category": "bearing",
@@ -7458,7 +8474,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"BURGMANN-MG1-45G60-MECH\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52016": {
    "category": "bearing",
@@ -7480,7 +8499,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52046": {
    "category": "bearing",
@@ -7502,7 +8524,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2024-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52071": {
    "category": "bearing",
@@ -7524,7 +8551,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52089": {
    "category": "bearing",
@@ -7546,7 +8576,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52095": {
    "category": "bearing",
@@ -7568,7 +8601,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52098": {
    "category": "bearing",
@@ -7590,7 +8626,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"FESTO-ADN-32-25-A-P\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52126": {
    "category": "bearing",
@@ -7612,7 +8651,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Danfoss\", \"part_number\": \"NSK\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52131": {
    "category": "bearing",
@@ -7634,7 +8676,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52135": {
    "category": "bearing",
@@ -7656,7 +8701,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52163": {
    "category": "bearing",
@@ -7678,7 +8726,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"63052RS-C3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52178": {
    "category": "bearing",
@@ -7700,7 +8751,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52215": {
    "category": "bearing",
@@ -7722,7 +8776,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52232": {
    "category": "bearing",
@@ -7744,7 +8801,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"FAG-6305\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52253": {
    "category": "bearing",
@@ -7766,7 +8826,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52262": {
    "category": "bearing",
@@ -7788,7 +8851,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"OPTIBELT-SPA\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52274": {
    "category": "bearing",
@@ -7810,7 +8876,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"OPTIBELT-SPZ\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52310": {
    "category": "bearing",
@@ -7832,7 +8901,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52344": {
    "category": "bearing",
@@ -7854,7 +8926,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2035\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52381": {
    "category": "bearing",
@@ -7876,7 +8951,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52407": {
    "category": "bearing",
@@ -7898,7 +8976,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Optibelt\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52421": {
    "category": "bearing",
@@ -7920,7 +9001,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52454": {
    "category": "bearing",
@@ -7942,7 +9026,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Hydac\", \"part_number\": \"SIEMENS-6ES7231-4HD32\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52489": {
    "category": "bearing",
@@ -7964,7 +9051,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52504": {
    "category": "bearing",
@@ -7986,7 +9076,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52520": {
    "category": "bearing",
@@ -8008,7 +9101,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52553": {
    "category": "bearing",
@@ -8030,7 +9126,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52573": {
    "category": "bearing",
@@ -8052,7 +9151,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52608": {
    "category": "bearing",
@@ -8074,7 +9176,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"FAG-6202\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52626": {
    "category": "bearing",
@@ -8096,7 +9201,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52663": {
    "category": "bearing",
@@ -8118,7 +9226,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52700": {
    "category": "bearing",
@@ -8140,7 +9251,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52722": {
    "category": "bearing",
@@ -8162,7 +9276,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52731": {
    "category": "bearing",
@@ -8184,7 +9301,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52765": {
    "category": "bearing",
@@ -8206,7 +9326,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52789": {
    "category": "bearing",
@@ -8228,7 +9351,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52795": {
    "category": "bearing",
@@ -8250,7 +9376,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2018\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52822": {
    "category": "bearing",
@@ -8272,7 +9401,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52839": {
    "category": "bearing",
@@ -8294,7 +9426,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52866": {
    "category": "bearing",
@@ -8316,7 +9451,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"3RT2026-1BB40\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52894": {
    "category": "bearing",
@@ -8338,7 +9476,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52929": {
    "category": "bearing",
@@ -8360,7 +9501,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52953": {
    "category": "bearing",
@@ -8382,7 +9526,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52957": {
    "category": "bearing",
@@ -8404,7 +9551,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"FC-302P7K5T5E20H1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52977": {
    "category": "bearing",
@@ -8426,7 +9576,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Festo\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53013": {
    "category": "bearing",
@@ -8448,7 +9601,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"3RT2028\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53038": {
    "category": "bearing",
@@ -8470,7 +9626,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53045": {
    "category": "bearing",
@@ -8492,7 +9651,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53071": {
    "category": "bearing",
@@ -8514,7 +9676,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53106": {
    "category": "bearing",
@@ -8536,7 +9701,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53138": {
    "category": "bearing",
@@ -8558,7 +9726,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"MG1-32\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53170": {
    "category": "bearing",
@@ -8580,7 +9751,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Schneider\", \"part_number\": \"DSBC-50-100-PPVA-N3\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53175": {
    "category": "bearing",
@@ -8602,7 +9776,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53205": {
    "category": "bearing",
@@ -8624,7 +9801,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53230": {
    "category": "bearing",
@@ -8646,7 +9826,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"MG1/35-G60\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53235": {
    "category": "bearing",
@@ -8668,7 +9851,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"6ES7214-1AG40-0XB0\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53271": {
    "category": "bearing",
@@ -8690,7 +9876,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"SKF-6304\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53303": {
    "category": "bearing",
@@ -8712,7 +9901,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53318": {
    "category": "bearing",
@@ -8734,7 +9926,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6205-2RS\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53354": {
    "category": "bearing",
@@ -8756,7 +9951,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X2ME1\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53387": {
    "category": "bearing",
@@ -8778,7 +9978,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6202\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53397": {
    "category": "bearing",
@@ -8800,7 +10003,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"BURGMANN-MG1-45\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53412": {
    "category": "bearing",
@@ -8822,7 +10028,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Renold\", \"part_number\": \"3RT2026-1AP00\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53442": {
    "category": "bearing",
@@ -8844,7 +10053,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Burgmann\", \"part_number\": \"6205-2Z\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53451": {
    "category": "bearing",
@@ -8866,7 +10078,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"FAG\", \"part_number\": \"0160 D 010 BN4HC\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53468": {
    "category": "bearing",
@@ -8888,7 +10103,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"ADN-25-40-A-P\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53505": {
    "category": "bearing",
@@ -8910,7 +10128,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Omron\", \"part_number\": \"SPA 1250\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53512": {
    "category": "bearing",
@@ -8932,7 +10153,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"Sick\", \"part_number\": \"6207\"}",
-   "cassette": null
+   "cassette": null,
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   }
  },
  "suggestions": [

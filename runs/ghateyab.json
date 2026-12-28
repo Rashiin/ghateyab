@@ -34,10 +34,6 @@
    "D00441"
   ],
   [
-   "A-10452",
-   "PL/71048"
-  ],
-  [
    "A-10467",
    "D01518"
   ],
@@ -50,10 +46,6 @@
   [
    "A-10510",
    "PL/70876"
-  ],
-  [
-   "A-10519",
-   "PL/70898"
   ],
   [
    "A-10537",
@@ -230,10 +222,6 @@
    "PL/70964"
   ],
   [
-   "A-11811",
-   "MB5589"
-  ],
-  [
    "A-11829",
    "E-53013",
    "MB5156",
@@ -281,10 +269,6 @@
    "E-53318",
    "MB5089",
    "PL/71393"
-  ],
-  [
-   "MB5195",
-   "PL/71832"
   ],
   [
    "MB5215",
@@ -430,7 +414,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2025-1BB40\"\n}",
-   "cassette": "68eba6cf7af6cec7858d"
+   "cassette": "68eba6cf7af6cec7858d",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-10239": {
    "category": "bearing",
@@ -452,7 +441,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6208-2RSR\"\n}",
-   "cassette": "3e7d4e933fa1c582608a"
+   "cassette": "3e7d4e933fa1c582608a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-10251": {
    "category": "plc",
@@ -474,7 +468,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7214-1BG40-0XB0\"}",
-   "cassette": "4d39f5f40c6afcd9c2ee"
+   "cassette": "4d39f5f40c6afcd9c2ee",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "A-10274": {
    "category": "belt",
@@ -496,7 +495,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB1800\"\n}",
-   "cassette": "87329336ab19b75095f9"
+   "cassette": "87329336ab19b75095f9",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10286": {
    "category": "bearing",
@@ -518,7 +522,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6306-2Z\"\n}",
-   "cassette": "acede432e714829b6f68"
+   "cassette": "acede432e714829b6f68",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-10293": {
    "category": "bearing",
@@ -540,7 +549,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63092RS\"\n}",
-   "cassette": "8e79efe526d2dab14eee"
+   "cassette": "8e79efe526d2dab14eee",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10323": {
    "category": "contactor",
@@ -562,7 +576,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111HA10\"}",
-   "cassette": "be2804eff04bd70aff23"
+   "cassette": "be2804eff04bd70aff23",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10352": {
    "category": "contactor",
@@ -584,7 +603,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"\"\n}",
-   "cassette": "c435c7859cb033d8c60c"
+   "cassette": "c435c7859cb033d8c60c",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10360": {
    "category": "contactor",
@@ -606,7 +628,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2037-1AP00\"\n}",
-   "cassette": "4a8d54a9e5157491ece4"
+   "cassette": "4a8d54a9e5157491ece4",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-10374": {
    "category": "mechanical_seal",
@@ -628,7 +655,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/25 G60\"\n}",
-   "cassette": "3932e10cbd0813a39bee"
+   "cassette": "3932e10cbd0813a39bee",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "A-10378": {
    "category": "plc",
@@ -650,7 +682,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7221-1BF32-0XB0\"}",
-   "cassette": "6c1fc1ac191186e50b4a"
+   "cassette": "6c1fc1ac191186e50b4a",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "A-10386": {
    "category": "bearing",
@@ -672,7 +709,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6207-2Z\"\n}",
-   "cassette": "4b1d5d1e9303d3c02b48"
+   "cassette": "4b1d5d1e9303d3c02b48",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10393": {
    "category": "mechanical_seal",
@@ -694,7 +734,12 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/32-G60\"}",
-   "cassette": "2ef432acfe106644f477"
+   "cassette": "2ef432acfe106644f477",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "A-10406": {
    "category": "belt",
@@ -716,7 +761,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB1400\"\n}",
-   "cassette": "7ea41a0f4dbdfc97f9c4"
+   "cassette": "7ea41a0f4dbdfc97f9c4",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10411": {
    "category": "pneumatic_cylinder",
@@ -738,7 +788,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"\"\n}",
-   "cassette": "217e7a307dd2f8d8077e"
+   "cassette": "217e7a307dd2f8d8077e",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10438": {
    "category": "contactor",
@@ -760,7 +813,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2027 1BB40\"\n}",
-   "cassette": "af5919b2446e843851d8"
+   "cassette": "af5919b2446e843851d8",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-10444": {
    "category": "bearing",
@@ -782,7 +840,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6208-2RS C3\"}",
-   "cassette": "890265f62aad8fbb68c2"
+   "cassette": "890265f62aad8fbb68c2",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-10452": {
    "category": "mechanical_seal",
@@ -804,7 +867,14 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/35-G60\"\n}",
-   "cassette": "8a0eea06c73a6398f328"
+   "cassette": "8a0eea06c73a6398f328",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [
+    "سانتریفیوژ"
+   ],
+   "cuts": "3"
   },
   "A-10455": {
    "category": "sensor",
@@ -826,7 +896,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Omron\",\n  \"part_number\": \"E2E-X2ME1\"\n}",
-   "cassette": "8bb73e5199f35e3fac34"
+   "cassette": "8bb73e5199f35e3fac34",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10467": {
    "category": "filter",
@@ -848,7 +923,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Hydac\", \"part_number\": \"0110D020BN4HC\"}",
-   "cassette": "ef209f3360c69f995c35"
+   "cassette": "ef209f3360c69f995c35",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10501": {
    "category": "inverter",
@@ -870,7 +950,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P4K0T4E20H3\"\n}",
-   "cassette": "92f9e7175c88274ec095"
+   "cassette": "92f9e7175c88274ec095",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10510": {
    "category": "bearing",
@@ -892,7 +977,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"63082ZC3\"}",
-   "cassette": "b583f339371a2e5beb1b"
+   "cassette": "b583f339371a2e5beb1b",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10519": {
    "category": "contactor",
@@ -914,7 +1004,15 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2026-1AP00\"\n}",
-   "cassette": "2911a8a16a315d366dde"
+   "cassette": "2911a8a16a315d366dde",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [
+    "220V",
+    "بوبین"
+   ],
+   "cuts": "7"
   },
   "A-10537": {
    "category": "contactor",
@@ -936,7 +1034,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2024 1BB40\"\n}",
-   "cassette": "d047aa06259d93c16293"
+   "cassette": "d047aa06259d93c16293",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-10555": {
    "category": "sensor",
@@ -958,7 +1061,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Sick\",\n  \"part_number\": \"IME12-04BPSZC0K\"\n}",
-   "cassette": "3e1b494afc5e03e53a85"
+   "cassette": "3e1b494afc5e03e53a85",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "A-10570": {
    "category": "contactor",
@@ -980,7 +1088,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D32M7\"\n}",
-   "cassette": "e07fd842a1ac590c4104"
+   "cassette": "e07fd842a1ac590c4104",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10579": {
    "category": "pneumatic_cylinder",
@@ -1002,7 +1115,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN2050APA\"\n}",
-   "cassette": "93abcbb6fe24bd292605"
+   "cassette": "93abcbb6fe24bd292605",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10612": {
    "category": "bearing",
@@ -1024,7 +1142,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6202DDU3\"\n}",
-   "cassette": "9f6b357cb8b3ba6d022b"
+   "cassette": "9f6b357cb8b3ba6d022b",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-10633": {
    "category": "sensor",
@@ -1046,7 +1167,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Sick\", \"part_number\": \"WL4S3P2230\"}",
-   "cassette": "18f18df80064120b20a0"
+   "cassette": "18f18df80064120b20a0",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10648": {
    "category": "bearing",
@@ -1068,7 +1194,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6201 2RSR\"\n}",
-   "cassette": "a1c2621808972bb98496"
+   "cassette": "a1c2621808972bb98496",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-10665": {
    "category": "bearing",
@@ -1090,7 +1221,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6305ZZ\"\n}",
-   "cassette": "7546ce130a319f308c99"
+   "cassette": "7546ce130a319f308c99",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10704": {
    "category": "bearing",
@@ -1112,7 +1248,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207-2Z\"\n}",
-   "cassette": "8c9a08ecd792ad22c26f"
+   "cassette": "8c9a08ecd792ad22c26f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-10735": {
    "category": "bearing",
@@ -1134,7 +1275,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"62022ZR\"\n}",
-   "cassette": "a4722e1b960b7371f79c"
+   "cassette": "a4722e1b960b7371f79c",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10765": {
    "category": "filter",
@@ -1156,7 +1302,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Hydac\", \"part_number\": \"0110D005BN4HC\"}",
-   "cassette": "368383be3c2732921348"
+   "cassette": "368383be3c2732921348",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10801": {
    "category": "sensor",
@@ -1178,7 +1329,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Omron\",\n  \"part_number\": \"E2E-X5ME1\"\n}",
-   "cassette": "a3b4ad1bab5510023140"
+   "cassette": "a3b4ad1bab5510023140",
+   "kinds": [
+    "proximity sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10815": {
    "category": "contactor",
@@ -1200,7 +1356,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D12BD\"\n}",
-   "cassette": "c8c0fa41613f3916cd70"
+   "cassette": "c8c0fa41613f3916cd70",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10846": {
    "category": "belt",
@@ -1222,7 +1383,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA1250\"\n}",
-   "cassette": "e0a763047eea0ab773ef"
+   "cassette": "e0a763047eea0ab773ef",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10878": {
    "category": "belt",
@@ -1244,7 +1410,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1800\"\n}",
-   "cassette": "2ff3b159da61fb129c4e"
+   "cassette": "2ff3b159da61fb129c4e",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10915": {
    "category": "bearing",
@@ -1266,7 +1437,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6202ZZ\"\n}",
-   "cassette": "94b1510761c06d1e9713"
+   "cassette": "94b1510761c06d1e9713",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10934": {
    "category": "contactor",
@@ -1288,7 +1464,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111EA10\"}",
-   "cassette": "2ee2e1fc25b66189e330"
+   "cassette": "2ee2e1fc25b66189e330",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10963": {
    "category": "sensor",
@@ -1310,7 +1491,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Omron\",\n  \"part_number\": \"E2E-X10ME1\"\n}",
-   "cassette": "1a534eb0fc5b2ae60c24"
+   "cassette": "1a534eb0fc5b2ae60c24",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-10978": {
    "category": "bearing",
@@ -1332,7 +1518,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6205-2RS\"\n}",
-   "cassette": "e1545a7ce3f4bea681a1"
+   "cassette": "e1545a7ce3f4bea681a1",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-10988": {
    "category": "bearing",
@@ -1354,7 +1545,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6312-2Z\"\n}",
-   "cassette": "5f0f742fc072273a8287"
+   "cassette": "5f0f742fc072273a8287",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-11011": {
    "category": "bearing",
@@ -1376,7 +1572,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6204ZZ\"\n}",
-   "cassette": "2c64873034fdece838ad"
+   "cassette": "2c64873034fdece838ad",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11045": {
    "category": "filter",
@@ -1398,7 +1599,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D010BN4HC\"\n}",
-   "cassette": "a49dc37cb76ef98a3c85"
+   "cassette": "a49dc37cb76ef98a3c85",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11073": {
    "category": "plc",
@@ -1420,7 +1626,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7223-1PL32-0XB0\"}",
-   "cassette": "1d4436eee84021cf2514"
+   "cassette": "1d4436eee84021cf2514",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "A-11112": {
    "category": "bearing",
@@ -1442,7 +1653,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6208-2ZR\"\n}",
-   "cassette": "e2f2787250bb7843070f"
+   "cassette": "e2f2787250bb7843070f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-11128": {
    "category": "belt",
@@ -1464,7 +1680,12 @@
     }
    ],
    "raw": "{\"category\": \"belt\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-302P15KT5E20H1\"}",
-   "cassette": "1ad0001f11706f04bddc"
+   "cassette": "1ad0001f11706f04bddc",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11165": {
    "category": "pneumatic_cylinder",
@@ -1486,7 +1707,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-50-100-PPVA-N3\"\n}",
-   "cassette": "10ab4ea6b9e5bf7222ce"
+   "cassette": "10ab4ea6b9e5bf7222ce",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "A-11178": {
    "category": "contactor",
@@ -1508,7 +1734,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2025-1AP00\"\n}",
-   "cassette": "d5093c8972bb69991305"
+   "cassette": "d5093c8972bb69991305",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-11212": {
    "category": "chain",
@@ -1530,7 +1761,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"08B-1 Tablo 3\"\n}",
-   "cassette": "6664d9e0569562c53ed1"
+   "cassette": "6664d9e0569562c53ed1",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11245": {
    "category": "contactor",
@@ -1552,7 +1786,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D25M7\"\n}",
-   "cassette": "8aa2731819f224e1c268"
+   "cassette": "8aa2731819f224e1c268",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11251": {
    "category": "contactor",
@@ -1574,7 +1811,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2018 1BB40\"\n}",
-   "cassette": "1bcffa4bc292974b05eb"
+   "cassette": "1bcffa4bc292974b05eb",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-11289": {
    "category": "filter",
@@ -1596,7 +1838,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D020BN4HC\"\n}",
-   "cassette": "7313a5590bdabee67a52"
+   "cassette": "7313a5590bdabee67a52",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11297": {
    "category": "belt",
@@ -1618,7 +1865,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"\"\n}",
-   "cassette": "037535752e97aaca2548"
+   "cassette": "037535752e97aaca2548",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11307": {
    "category": "bearing",
@@ -1640,7 +1890,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6207DDU\"\n}",
-   "cassette": "888cc2d6a170e0870797"
+   "cassette": "888cc2d6a170e0870797",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11314": {
    "category": "bearing",
@@ -1662,7 +1917,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6202-2RS\"\n}",
-   "cassette": "d3880d1b6ba595692a34"
+   "cassette": "d3880d1b6ba595692a34",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-11342": {
    "category": "bearing",
@@ -1684,7 +1944,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6306-2RS C3\"\n}",
-   "cassette": "21c95d92960ac2c96b57"
+   "cassette": "21c95d92960ac2c96b57",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-11361": {
    "category": "bearing",
@@ -1706,7 +1971,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62042Z\"\n}",
-   "cassette": "765d154ffe25247abebc"
+   "cassette": "765d154ffe25247abebc",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11396": {
    "category": "chain",
@@ -1728,7 +1998,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"16B-1\"\n}",
-   "cassette": "0f391cf6a19324dbf56d"
+   "cassette": "0f391cf6a19324dbf56d",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11412": {
    "category": "filter",
@@ -1750,7 +2025,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0240 D 010 BN4HC\"\n}",
-   "cassette": "7f31ab525a671d2da9be"
+   "cassette": "7f31ab525a671d2da9be",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11431": {
    "category": "pneumatic_cylinder",
@@ -1772,7 +2052,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-100-PPVA-N3\"\n}",
-   "cassette": "a1c6122839e082fbc92d"
+   "cassette": "a1c6122839e082fbc92d",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "A-11461": {
    "category": "inverter",
@@ -1794,7 +2079,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P1K5T4E20H3\"\n}",
-   "cassette": "1b9a6b402a48238defc5"
+   "cassette": "1b9a6b402a48238defc5",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11490": {
    "category": "sensor",
@@ -1816,7 +2106,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Sick\", \"part_number\": \"IME18-08BPSZC0K\"}",
-   "cassette": "14ef89aae8ccb863c07f"
+   "cassette": "14ef89aae8ccb863c07f",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "A-11522": {
    "category": "bearing",
@@ -1838,7 +2133,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"63052RS-C3\"}",
-   "cassette": "e0534f48719484dc7cc8"
+   "cassette": "e0534f48719484dc7cc8",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11531": {
    "category": "bearing",
@@ -1860,7 +2160,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"6204\"\n}",
-   "cassette": "b634eeb32c7643085028"
+   "cassette": "b634eeb32c7643085028",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11547": {
    "category": "mechanical_seal",
@@ -1882,7 +2185,12 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/28 G60\"}",
-   "cassette": "f3f29d5d94f7af5f03ee"
+   "cassette": "f3f29d5d94f7af5f03ee",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "A-11582": {
    "category": "filter",
@@ -1904,7 +2212,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Hydac\", \"part_number\": \"0160D020BN4HC\"}",
-   "cassette": "bd9895aa10e3bff97d5b"
+   "cassette": "bd9895aa10e3bff97d5b",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11596": {
    "category": "sensor",
@@ -1926,7 +2239,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Omron\",\n  \"part_number\": \"E2E-X8MD1\"\n}",
-   "cassette": "1039f8437d21963e8701"
+   "cassette": "1039f8437d21963e8701",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11599": {
    "category": "sensor",
@@ -1948,7 +2266,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2EX8ME1\"}",
-   "cassette": "4dbe5f734d06793526da"
+   "cassette": "4dbe5f734d06793526da",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11616": {
    "category": "bearing",
@@ -1970,7 +2293,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6306-2RS\"\n}",
-   "cassette": "15a786376caa5ae7f9bf"
+   "cassette": "15a786376caa5ae7f9bf",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-11621": {
    "category": "pneumatic_cylinder",
@@ -1992,7 +2320,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-32-160-PPVA-N3\"\n}",
-   "cassette": "cc8c2a9af4852149c0d5"
+   "cassette": "cc8c2a9af4852149c0d5",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "A-11641": {
    "category": "contactor",
@@ -2014,7 +2347,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D50AM7\"\n}",
-   "cassette": "4f6dc46ccd6a02cd2cd8"
+   "cassette": "4f6dc46ccd6a02cd2cd8",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "A-11665": {
    "category": "contactor",
@@ -2036,7 +2372,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2036-1AP00\"\n}",
-   "cassette": "fdbc380dd32451727d93"
+   "cassette": "fdbc380dd32451727d93",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-11685": {
    "category": "contactor",
@@ -2058,7 +2399,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2028-1AP00\"\n}",
-   "cassette": "bbbedf24e7e81c22dba5"
+   "cassette": "bbbedf24e7e81c22dba5",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-11713": {
    "category": "pneumatic_cylinder",
@@ -2080,7 +2426,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-160-PPVA-N3\"\n}",
-   "cassette": "c05e6c6382322560f589"
+   "cassette": "c05e6c6382322560f589",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "A-11733": {
    "category": "contactor",
@@ -2102,7 +2453,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV2011-1CA10\"}",
-   "cassette": "1c02d0350d7623b96302"
+   "cassette": "1c02d0350d7623b96302",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-11767": {
    "category": "pneumatic_cylinder",
@@ -2124,7 +2480,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN-32-25-A-P-A\"\n}",
-   "cassette": "f1d1690f16a4d9f8d3bf"
+   "cassette": "f1d1690f16a4d9f8d3bf",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "A-11774": {
    "category": "inverter",
@@ -2146,7 +2507,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-302P3K0T5E20H1\"\n}",
-   "cassette": "78a05f52467872ad47d1"
+   "cassette": "78a05f52467872ad47d1",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11811": {
    "category": "bearing",
@@ -2168,7 +2534,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"22220E\"\n}",
-   "cassette": "d3e8c86563379b772b8a"
+   "cassette": "d3e8c86563379b772b8a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "A-11829": {
    "category": "contactor",
@@ -2190,7 +2561,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2028-1BB40\"\n}",
-   "cassette": "b1542e9b818da5df2c99"
+   "cassette": "b1542e9b818da5df2c99",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "A-11854": {
    "category": "bearing",
@@ -2212,7 +2588,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6205-2RS-C3\"\n}",
-   "cassette": "026cbdc751cbff49fe62"
+   "cassette": "026cbdc751cbff49fe62",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "A-11862": {
    "category": "inverter",
@@ -2234,7 +2615,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-302P7K5T5E20H1\"\n}",
-   "cassette": "734601cac59e7b284c1d"
+   "cassette": "734601cac59e7b284c1d",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4436": {
    "category": "pneumatic_cylinder",
@@ -2256,7 +2642,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-40-160-PPVA-N3\"\n}",
-   "cassette": "16642dce93327eca15b2"
+   "cassette": "16642dce93327eca15b2",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB4439": {
    "category": "belt",
@@ -2278,7 +2669,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC302P7K5T5E20H1\"\n}",
-   "cassette": "c01202320d46eb26d887"
+   "cassette": "c01202320d46eb26d887",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4442": {
    "category": "pneumatic_cylinder",
@@ -2300,7 +2696,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-200-PPVA-N3\"\n}",
-   "cassette": "711dfdf8fc38503ca472"
+   "cassette": "711dfdf8fc38503ca472",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB4452": {
    "category": "belt",
@@ -2322,7 +2723,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPZ 1400\"\n}",
-   "cassette": "5d1a5c56d68c3c725875"
+   "cassette": "5d1a5c56d68c3c725875",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4484": {
    "category": "belt",
@@ -2344,7 +2750,12 @@
     }
    ],
    "raw": "{\"category\": \"belt\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-302P11KT5E20H1\"}",
-   "cassette": "6dc7ec91cf8fc5240c45"
+   "cassette": "6dc7ec91cf8fc5240c45",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4488": {
    "category": "contactor",
@@ -2366,7 +2777,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2024-1BB40\"\n}",
-   "cassette": "6e0aac4b8a12626e09aa"
+   "cassette": "6e0aac4b8a12626e09aa",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB4498": {
    "category": "sensor",
@@ -2388,7 +2804,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X5ME1M18\"}",
-   "cassette": "88bf14e4c39cac508880"
+   "cassette": "88bf14e4c39cac508880",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4514": {
    "category": "chain",
@@ -2410,7 +2831,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"10B-1\"\n}",
-   "cassette": "1070faec9203e8086f98"
+   "cassette": "1070faec9203e8086f98",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4535": {
    "category": "contactor",
@@ -2432,7 +2858,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2024 1AP00\"\n}",
-   "cassette": "ea1da985f56461dfbadb"
+   "cassette": "ea1da985f56461dfbadb",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB4553": {
    "category": "pneumatic_cylinder",
@@ -2454,7 +2885,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN3225A\"\n}",
-   "cassette": "f59ccbb6c7449c460bc0"
+   "cassette": "f59ccbb6c7449c460bc0",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4573": {
    "category": "belt",
@@ -2476,7 +2910,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB 1400\"\n}",
-   "cassette": "869a2d7bb236d660675f"
+   "cassette": "869a2d7bb236d660675f",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4577": {
    "category": "filter",
@@ -2498,7 +2937,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Hydac\", \"part_number\": \"0160D010BN4HC\"}",
-   "cassette": "d40f9b5571fd64bbafe0"
+   "cassette": "d40f9b5571fd64bbafe0",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4596": {
    "category": "pneumatic_cylinder",
@@ -2520,7 +2964,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC63160PPVAN3\"\n}",
-   "cassette": "df712add22ce872f846f"
+   "cassette": "df712add22ce872f846f",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB4606": {
    "category": "mechanical_seal",
@@ -2542,7 +2991,10 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/30G60 2RS\"}",
-   "cassette": "c1b258adf6cf15ea98e9"
+   "cassette": "c1b258adf6cf15ea98e9",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4625": {
    "category": "bearing",
@@ -2564,7 +3016,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6208ZZ\"\n}",
-   "cassette": "788c9613fde48519cd02"
+   "cassette": "788c9613fde48519cd02",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4653": {
    "category": "bearing",
@@ -2586,7 +3041,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62082Z\"\n}",
-   "cassette": "249ac3d788b23033adaf"
+   "cassette": "249ac3d788b23033adaf",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4688": {
    "category": "contactor",
@@ -2608,7 +3068,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2037-1BB40\"}",
-   "cassette": "fe006f99002dbfb005b8"
+   "cassette": "fe006f99002dbfb005b8",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB4724": {
    "category": "bearing",
@@ -2630,7 +3095,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63122RS\"\n}",
-   "cassette": "86710dd6fc29cef180c9"
+   "cassette": "86710dd6fc29cef180c9",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4751": {
    "category": "mechanical_seal",
@@ -2652,7 +3122,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/32G60\"\n}",
-   "cassette": "f671bdcfc41fdea7c7ed"
+   "cassette": "f671bdcfc41fdea7c7ed",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "MB4764": {
    "category": "belt",
@@ -2674,7 +3149,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1800\"\n}",
-   "cassette": "3c834e148ba604c5838b"
+   "cassette": "3c834e148ba604c5838b",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4780": {
    "category": "pneumatic_cylinder",
@@ -2696,7 +3176,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-40-50-PPVA-N3\"\n}",
-   "cassette": "59c030b1627f076a0006"
+   "cassette": "59c030b1627f076a0006",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB4801": {
    "category": "bearing",
@@ -2718,7 +3203,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62072ZB3\"\n}",
-   "cassette": "0a4c07f34c0e7647cbcd"
+   "cassette": "0a4c07f34c0e7647cbcd",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4830": {
    "category": "bearing",
@@ -2740,7 +3228,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6202DDU\"\n}",
-   "cassette": "9c61841875e07a7bb2af"
+   "cassette": "9c61841875e07a7bb2af",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4863": {
    "category": "sensor",
@@ -2762,7 +3253,10 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"\"}",
-   "cassette": "9d72d6137c9d8789d0c3"
+   "cassette": "9d72d6137c9d8789d0c3",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4885": {
    "category": "bearing",
@@ -2784,7 +3278,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6204-2Z\"\n}",
-   "cassette": "4986aa3cdeb7c34f128c"
+   "cassette": "4986aa3cdeb7c34f128c",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB4916": {
    "category": "pneumatic_cylinder",
@@ -2806,7 +3305,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-32-100-PPVA-N3\"\n}",
-   "cassette": "322f959072a350fddf63"
+   "cassette": "322f959072a350fddf63",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB4919": {
    "category": "bearing",
@@ -2828,7 +3332,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6305DDU\"\n}",
-   "cassette": "8b7b8e2df9e1782582bb"
+   "cassette": "8b7b8e2df9e1782582bb",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4924": {
    "category": "contactor",
@@ -2850,7 +3357,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"3RT2027\"\n}",
-   "cassette": "8e97249b1f009c0d207c"
+   "cassette": "8e97249b1f009c0d207c",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4934": {
    "category": "pneumatic_cylinder",
@@ -2872,7 +3382,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC50-100PPVAN3\"\n}",
-   "cassette": "33696c0775364b58c08d"
+   "cassette": "33696c0775364b58c08d",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB4965": {
    "category": "chain",
@@ -2894,7 +3409,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"16B-2DD\"\n}",
-   "cassette": "1a4bc44bae713868569e"
+   "cassette": "1a4bc44bae713868569e",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB4986": {
    "category": "belt",
@@ -2916,7 +3434,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1400\"\n}",
-   "cassette": "285d61ca682b4e2d3f5a"
+   "cassette": "285d61ca682b4e2d3f5a",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB4994": {
    "category": "bearing",
@@ -2938,7 +3461,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6205DDU\"\n}",
-   "cassette": "40220ea934d328b40360"
+   "cassette": "40220ea934d328b40360",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5004": {
    "category": "belt",
@@ -2960,7 +3488,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPZ 875\"\n}",
-   "cassette": "3d2e90e07845d63c47a7"
+   "cassette": "3d2e90e07845d63c47a7",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5033": {
    "category": "bearing",
@@ -2982,7 +3515,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6305-2Z\"\n}",
-   "cassette": "340f778797a2767c8a2f"
+   "cassette": "340f778797a2767c8a2f",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5050": {
    "category": "bearing",
@@ -3004,7 +3540,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62082RS\"}",
-   "cassette": "2125b980a790df0ff65f"
+   "cassette": "2125b980a790df0ff65f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5089": {
    "category": "bearing",
@@ -3026,7 +3567,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62012RS\"\n}",
-   "cassette": "d004388251769b398e6a"
+   "cassette": "d004388251769b398e6a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5105": {
    "category": "bearing",
@@ -3048,7 +3594,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6208 2ZR\"\n}",
-   "cassette": "98c60283b30e0c3d1448"
+   "cassette": "98c60283b30e0c3d1448",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5118": {
    "category": "sensor",
@@ -3070,7 +3621,14 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Omron\",\n  \"part_number\": \"E2E-X5ME2\"\n}",
-   "cassette": "8480b8a2fddb5120fe30"
+   "cassette": "8480b8a2fddb5120fe30",
+   "kinds": [
+    "proximity sensor"
+   ],
+   "extras": [
+    "NC"
+   ],
+   "cuts": ""
   },
   "MB5147": {
    "category": "bearing",
@@ -3092,7 +3650,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"SPZ2\"\n}",
-   "cassette": "b9c870853ef0bb7c69e4"
+   "cassette": "b9c870853ef0bb7c69e4",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5156": {
    "category": "contactor",
@@ -3114,7 +3675,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2028-1BB40\"}",
-   "cassette": "456cfb4e94cff05dd1ed"
+   "cassette": "456cfb4e94cff05dd1ed",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB5181": {
    "category": "bearing",
@@ -3136,7 +3702,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6208-2ZR\"\n}",
-   "cassette": "c72181bc8df67d96dabb"
+   "cassette": "c72181bc8df67d96dabb",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5195": {
    "category": "plc",
@@ -3158,7 +3729,14 @@
     }
    ],
    "raw": "{\n  \"category\": \"plc\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"6ES7 214-1AG40-0XB0\"\n}",
-   "cassette": "9877b6a704c3d4ed7ff7"
+   "cassette": "9877b6a704c3d4ed7ff7",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [
+    "1214C"
+   ],
+   "cuts": "4,7,12"
   },
   "MB5215": {
    "category": "bearing",
@@ -3180,7 +3758,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6208DDU\"\n}",
-   "cassette": "99d1dbc12ea1f1314fd7"
+   "cassette": "99d1dbc12ea1f1314fd7",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5220": {
    "category": "contactor",
@@ -3202,7 +3785,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV2011-1EA10\"}",
-   "cassette": "90509fda6428f8d9888b"
+   "cassette": "90509fda6428f8d9888b",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB5223": {
    "category": "contactor",
@@ -3224,7 +3812,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV2011-1CA10\"}",
-   "cassette": "b9ca44127cc2d6328207"
+   "cassette": "b9ca44127cc2d6328207",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB5257": {
    "category": "bearing",
@@ -3246,7 +3839,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6202-2RSR\"\n}",
-   "cassette": "f4d224e3f9501547bb82"
+   "cassette": "f4d224e3f9501547bb82",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5266": {
    "category": "bearing",
@@ -3268,7 +3866,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6207DDU\"\n}",
-   "cassette": "d8b737a01997518d8e33"
+   "cassette": "d8b737a01997518d8e33",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5272": {
    "category": "mechanical_seal",
@@ -3290,7 +3893,10 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/40-G60-2\"}",
-   "cassette": "1dbe5292651fc4a5ad1e"
+   "cassette": "1dbe5292651fc4a5ad1e",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5307": {
    "category": "bearing",
@@ -3312,7 +3918,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6201-2RSR\"\n}",
-   "cassette": "9dd953d10d168ee9e05e"
+   "cassette": "9dd953d10d168ee9e05e",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5316": {
    "category": "filter",
@@ -3334,7 +3945,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D010BN4HC\"\n}",
-   "cassette": "a1b98f548989e45037dd"
+   "cassette": "a1b98f548989e45037dd",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5320": {
    "category": "contactor",
@@ -3356,7 +3972,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT20161AP00\"\n}",
-   "cassette": "b42b319867d98d5ce3ae"
+   "cassette": "b42b319867d98d5ce3ae",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5342": {
    "category": "bearing",
@@ -3378,7 +3999,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"62072ZR\"\n}",
-   "cassette": "8061b3f1db2dcb18a007"
+   "cassette": "8061b3f1db2dcb18a007",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5364": {
    "category": "inverter",
@@ -3400,7 +4026,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC302P4K0T5E20H1\"\n}",
-   "cassette": "e6100886d4002c148009"
+   "cassette": "e6100886d4002c148009",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5392": {
    "category": "bearing",
@@ -3422,7 +4053,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"ASCA\"\n}",
-   "cassette": "554aeb29571900d017a3"
+   "cassette": "554aeb29571900d017a3",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5399": {
    "category": "inverter",
@@ -3444,7 +4078,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P4K0T4E20H3\"\n}",
-   "cassette": "4fd08cd0fa4f9a2188a0"
+   "cassette": "4fd08cd0fa4f9a2188a0",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5432": {
    "category": "contactor",
@@ -3466,7 +4105,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"\"\n}",
-   "cassette": "fe75f03ff284ff758e4c"
+   "cassette": "fe75f03ff284ff758e4c",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5462": {
    "category": "sensor",
@@ -3488,7 +4130,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RV2011-1FA10\"\n}",
-   "cassette": "14797bd6a63ade170133"
+   "cassette": "14797bd6a63ade170133",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "MB5478": {
    "category": "bearing",
@@ -3510,7 +4157,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6206-2RS\"\n}",
-   "cassette": "c3dad3ccbc5021e5b2d9"
+   "cassette": "c3dad3ccbc5021e5b2d9",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5484": {
    "category": "pneumatic_cylinder",
@@ -3532,7 +4184,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN-32-50-A-P-A\"\n}",
-   "cassette": "cdb5ed72c4125a583ba3"
+   "cassette": "cdb5ed72c4125a583ba3",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "MB5491": {
    "category": "bearing",
@@ -3554,7 +4211,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6201DDU\"\n}",
-   "cassette": "405872ffc8c8fa4dc752"
+   "cassette": "405872ffc8c8fa4dc752",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5527": {
    "category": "belt",
@@ -3576,7 +4238,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA1800\"\n}",
-   "cassette": "8538d803311627d06939"
+   "cassette": "8538d803311627d06939",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5539": {
    "category": "belt",
@@ -3598,7 +4265,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA1250\"\n}",
-   "cassette": "f4bbe48d2fa7f140f410"
+   "cassette": "f4bbe48d2fa7f140f410",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5543": {
    "category": "bearing",
@@ -3620,7 +4292,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6203-2RS\"\n}",
-   "cassette": "855edc2e423fb32d996d"
+   "cassette": "855edc2e423fb32d996d",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5568": {
    "category": "contactor",
@@ -3642,7 +4319,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D50AM7\"\n}",
-   "cassette": "7cae6213945853fb0bdd"
+   "cassette": "7cae6213945853fb0bdd",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5579": {
    "category": "belt",
@@ -3664,7 +4346,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPZ 1060\"\n}",
-   "cassette": "fbb497245dd631dbedc1"
+   "cassette": "fbb497245dd631dbedc1",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5589": {
    "category": "bearing",
@@ -3686,7 +4373,15 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"22220E\"\n}",
-   "cassette": "e1387f21b47b2de0a179"
+   "cassette": "e1387f21b47b2de0a179",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [
+    "ای",
+    "بشکه"
+   ],
+   "cuts": ""
   },
   "MB5610": {
    "category": "belt",
@@ -3708,7 +4403,12 @@
     }
    ],
    "raw": "{\"category\": \"belt\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-302P2K2T5E20H1\"}",
-   "cassette": "b2de48a5fbf1d0353c0b"
+   "cassette": "b2de48a5fbf1d0353c0b",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5649": {
    "category": "mechanical_seal",
@@ -3730,7 +4430,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/38-G60\"\n}",
-   "cassette": "6bdbef9ed7c099db2b65"
+   "cassette": "6bdbef9ed7c099db2b65",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "MB5677": {
    "category": "belt",
@@ -3752,7 +4457,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P1K5T4E20H3\"\n}",
-   "cassette": "864cff0763bff6eca980"
+   "cassette": "864cff0763bff6eca980",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5687": {
    "category": "bearing",
@@ -3774,7 +4484,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62072RSC3\"}",
-   "cassette": "d3396789d4fa5fbe1c7b"
+   "cassette": "d3396789d4fa5fbe1c7b",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5702": {
    "category": "contactor",
@@ -3796,7 +4511,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT20371AP00\"\n}",
-   "cassette": "597118daa07a4487b033"
+   "cassette": "597118daa07a4487b033",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5712": {
    "category": "plc",
@@ -3818,7 +4538,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7222-1BF32-0XB0\"}",
-   "cassette": "8c5f2826ee69a847defe"
+   "cassette": "8c5f2826ee69a847defe",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "MB5742": {
    "category": "belt",
@@ -3840,7 +4565,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA 1060\"\n}",
-   "cassette": "877aa1fe574f1e375964"
+   "cassette": "877aa1fe574f1e375964",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5773": {
    "category": "bearing",
@@ -3862,7 +4592,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6207 2RSR\"\n}",
-   "cassette": "68efdc67b247b0a2a423"
+   "cassette": "68efdc67b247b0a2a423",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5792": {
    "category": "belt",
@@ -3884,7 +4619,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB1250\"\n}",
-   "cassette": "a79b1057261c88019a11"
+   "cassette": "a79b1057261c88019a11",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5813": {
    "category": "sensor",
@@ -3906,7 +4646,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111GA10\"}",
-   "cassette": "a49876f253c86961188e"
+   "cassette": "a49876f253c86961188e",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5833": {
    "category": "mechanical_seal",
@@ -3928,7 +4673,12 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/45-G60\"}",
-   "cassette": "709e66c27c214fe41b13"
+   "cassette": "709e66c27c214fe41b13",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "MB5865": {
    "category": "sensor",
@@ -3950,7 +4700,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"E2E\"\n}",
-   "cassette": "48e5713763de82116eaa"
+   "cassette": "48e5713763de82116eaa",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB5898": {
    "category": "filter",
@@ -3972,7 +4725,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D020BN4HC\"\n}",
-   "cassette": "e95a9025b2121ab22408"
+   "cassette": "e95a9025b2121ab22408",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5911": {
    "category": "bearing",
@@ -3994,7 +4752,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"NU 312 ECP\"\n}",
-   "cassette": "bf2988a22f748105fee0"
+   "cassette": "bf2988a22f748105fee0",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5946": {
    "category": "bearing",
@@ -4016,7 +4779,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63052RS C3\"\n}",
-   "cassette": "2403972b90a8de771a85"
+   "cassette": "2403972b90a8de771a85",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB5982": {
    "category": "bearing",
@@ -4038,7 +4806,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62052RS\"\n}",
-   "cassette": "25089b0f0cd7c1957aef"
+   "cassette": "25089b0f0cd7c1957aef",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB5994": {
    "category": "bearing",
@@ -4060,7 +4833,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62052RS\"}",
-   "cassette": "5e09717b859068c52d54"
+   "cassette": "5e09717b859068c52d54",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB6028": {
    "category": "bearing",
@@ -4082,7 +4860,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"62022ZR\"\n}",
-   "cassette": "8d508fdbc6e483922127"
+   "cassette": "8d508fdbc6e483922127",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB6043": {
    "category": "contactor",
@@ -4104,7 +4887,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7212-1AE40-0XB0\"}",
-   "cassette": "a2d9f1d7b418f98fac79"
+   "cassette": "a2d9f1d7b418f98fac79",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "MB6062": {
    "category": "pneumatic_cylinder",
@@ -4126,7 +4914,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC40100PPVAN3\"\n}",
-   "cassette": "cc2fafd83d5ae5f09801"
+   "cassette": "cc2fafd83d5ae5f09801",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "MB6100": {
    "category": "mechanical_seal",
@@ -4148,7 +4941,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/28-G60\"\n}",
-   "cassette": "348c22f1b4595e0cf093"
+   "cassette": "348c22f1b4595e0cf093",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "MB6118": {
    "category": "contactor",
@@ -4170,7 +4968,15 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2026-1BB40\"\n}",
-   "cassette": "e2d804333188fa35416c"
+   "cassette": "e2d804333188fa35416c",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [
+    "24VDC",
+    "بوبین"
+   ],
+   "cuts": "7"
   },
   "MB6153": {
    "category": "filter",
@@ -4192,7 +4998,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6311-2Z\"\n}",
-   "cassette": "582359bfe2177e2cc239"
+   "cassette": "582359bfe2177e2cc239",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "MB6175": {
    "category": "sensor",
@@ -4214,7 +5025,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"E2E-X2ME1\"\n}",
-   "cassette": "2b22739191866f5ce188"
+   "cassette": "2b22739191866f5ce188",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6208": {
    "category": "contactor",
@@ -4236,7 +5050,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D65ABD\"\n}",
-   "cassette": "1ff0b4db47845cb832e5"
+   "cassette": "1ff0b4db47845cb832e5",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "MB6216": {
    "category": "belt",
@@ -4258,7 +5075,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1060\"\n}",
-   "cassette": "35c076d96f42e48dfdf4"
+   "cassette": "35c076d96f42e48dfdf4",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB6221": {
    "category": "bearing",
@@ -4280,7 +5102,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63062RS C3\"\n}",
-   "cassette": "7deb2fc436034c33a235"
+   "cassette": "7deb2fc436034c33a235",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "MB6232": {
    "category": "filter",
@@ -4302,7 +5129,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"\"\n}",
-   "cassette": "57609fdccadf0ee96d5c"
+   "cassette": "57609fdccadf0ee96d5c",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70049": {
    "category": "bearing",
@@ -4324,7 +5154,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"63112RS\"}",
-   "cassette": "bbb2f1d9da7a44852cfc"
+   "cassette": "bbb2f1d9da7a44852cfc",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70061": {
    "category": "chain",
@@ -4346,7 +5181,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"20B-2\"\n}",
-   "cassette": "f5affaf937327f7fd027"
+   "cassette": "f5affaf937327f7fd027",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70095": {
    "category": "bearing",
@@ -4368,7 +5208,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"NSK\", \"part_number\": \"6207DDU\"}",
-   "cassette": "ba045e1a8d73a02301f5"
+   "cassette": "ba045e1a8d73a02301f5",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70126": {
    "category": "contactor",
@@ -4390,7 +5235,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"\"\n}",
-   "cassette": "fd39c6eba5aaed88b20d"
+   "cassette": "fd39c6eba5aaed88b20d",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70154": {
    "category": "contactor",
@@ -4412,7 +5260,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D50ABD\"\n}",
-   "cassette": "f06b2c88760db28413d5"
+   "cassette": "f06b2c88760db28413d5",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70168": {
    "category": "contactor",
@@ -4434,7 +5285,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2016-1BB40\"}",
-   "cassette": "6c7d84bf018e1cd74566"
+   "cassette": "6c7d84bf018e1cd74566",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/70176": {
    "category": "filter",
@@ -4456,7 +5312,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Hydac\", \"part_number\": \"0110D010BN4HC\"}",
-   "cassette": "d133475eb0cd881c2163"
+   "cassette": "d133475eb0cd881c2163",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70211": {
    "category": "bearing",
@@ -4478,7 +5339,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62072RSC3\"}",
-   "cassette": "956496d6cb02c623580e"
+   "cassette": "956496d6cb02c623580e",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70214": {
    "category": "filter",
@@ -4500,7 +5366,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D010BN4HC\"\n}",
-   "cassette": "9ae0edd8b51e213b418b"
+   "cassette": "9ae0edd8b51e213b418b",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70240": {
    "category": "contactor",
@@ -4522,7 +5393,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2028-1BB40\"\n}",
-   "cassette": "b7e4f2ac8bc12b0e7de4"
+   "cassette": "b7e4f2ac8bc12b0e7de4",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/70256": {
    "category": "belt",
@@ -4544,7 +5420,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6007-2Z\"\n}",
-   "cassette": "245485c583f1a7f291f4"
+   "cassette": "245485c583f1a7f291f4",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70290": {
    "category": "inverter",
@@ -4566,7 +5447,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P4K0T4E20H3\"\n}",
-   "cassette": "4f5aed0af5cd227df79e"
+   "cassette": "4f5aed0af5cd227df79e",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70316": {
    "category": "bearing",
@@ -4588,7 +5474,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6309-2Z\"\n}",
-   "cassette": "0348dab798d90e455ed4"
+   "cassette": "0348dab798d90e455ed4",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70324": {
    "category": "bearing",
@@ -4610,7 +5501,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63122RS\"\n}",
-   "cassette": "070bd966780a77019a7f"
+   "cassette": "070bd966780a77019a7f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70345": {
    "category": "contactor",
@@ -4632,7 +5528,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2037-1BB40\"\n}",
-   "cassette": "4023818f011a376772b6"
+   "cassette": "4023818f011a376772b6",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/70380": {
    "category": "belt",
@@ -4654,7 +5555,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPZ 1400\"\n}",
-   "cassette": "d1012844ea76724bc08b"
+   "cassette": "d1012844ea76724bc08b",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70402": {
    "category": "chain",
@@ -4676,7 +5582,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"20B-1\"\n}",
-   "cassette": "6aee6d1ad1300e6f657d"
+   "cassette": "6aee6d1ad1300e6f657d",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70405": {
    "category": "plc",
@@ -4698,7 +5609,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7223-1PL32-0XB0\"}",
-   "cassette": "4c931f189f51c6e851f7"
+   "cassette": "4c931f189f51c6e851f7",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "PL/70412": {
    "category": "contactor",
@@ -4720,7 +5636,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D65AM7\"\n}",
-   "cassette": "5634049c52fce028e850"
+   "cassette": "5634049c52fce028e850",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70424": {
    "category": "sensor",
@@ -4742,7 +5663,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Omron\",\n  \"part_number\": \"E2E-X10ME1\"\n}",
-   "cassette": "f02e654a888c5d055e9f"
+   "cassette": "f02e654a888c5d055e9f",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70442": {
    "category": "chain",
@@ -4764,7 +5690,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"16B1\"\n}",
-   "cassette": "d6f7cdac2bbaaa8cf2aa"
+   "cassette": "d6f7cdac2bbaaa8cf2aa",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70474": {
    "category": "belt",
@@ -4786,7 +5717,12 @@
     }
    ],
    "raw": "{\"category\": \"belt\", \"manufacturer\": \"Omron\", \"part_number\": \"E3Z-D61\"}",
-   "cassette": "8c1c96702e538b4bc0c6"
+   "cassette": "8c1c96702e538b4bc0c6",
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70489": {
    "category": "bearing",
@@ -4808,7 +5744,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6202DDU\"\n}",
-   "cassette": "51a863486380dc82f791"
+   "cassette": "51a863486380dc82f791",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70514": {
    "category": "mechanical_seal",
@@ -4830,7 +5771,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"BURGMANN-2\"\n}",
-   "cassette": "edd0964a501508a9b929"
+   "cassette": "edd0964a501508a9b929",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70547": {
    "category": "bearing",
@@ -4852,7 +5796,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6208DDU\"\n}",
-   "cassette": "f1e01893bf65c8c4189b"
+   "cassette": "f1e01893bf65c8c4189b",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70580": {
    "category": "inverter",
@@ -4874,7 +5823,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-302P2K2T5E20H1\"\n}",
-   "cassette": "fd195f6fc4304bb914f6"
+   "cassette": "fd195f6fc4304bb914f6",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70602": {
    "category": "bearing",
@@ -4896,7 +5850,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6204-2RS\"}",
-   "cassette": "50a3f7ce5e6f01d01be5"
+   "cassette": "50a3f7ce5e6f01d01be5",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70613": {
    "category": "bearing",
@@ -4918,7 +5877,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6201DDU\"\n}",
-   "cassette": "3a3c52f572d30f3f36ae"
+   "cassette": "3a3c52f572d30f3f36ae",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70636": {
    "category": "pneumatic_cylinder",
@@ -4940,7 +5904,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC32160PPVAN3\"\n}",
-   "cassette": "dbd12bf0e821d0343314"
+   "cassette": "dbd12bf0e821d0343314",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70642": {
    "category": "other",
@@ -4962,7 +5931,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"other\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"E3Z-T61\"\n}",
-   "cassette": "4556fc028a4814c1cd2f"
+   "cassette": "4556fc028a4814c1cd2f",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70655": {
    "category": "bearing",
@@ -4984,7 +5956,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6202-2Z\"\n}",
-   "cassette": "7c72aaac3c722d7b63b6"
+   "cassette": "7c72aaac3c722d7b63b6",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70674": {
    "category": "filter",
@@ -5006,7 +5981,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Hydac\", \"part_number\": \"0240D020BN4HC\"}",
-   "cassette": "15add6ae76e31823d4b1"
+   "cassette": "15add6ae76e31823d4b1",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70686": {
    "category": "belt",
@@ -5028,7 +6008,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"\"\n}",
-   "cassette": "e57d8f694a7ce7522d4b"
+   "cassette": "e57d8f694a7ce7522d4b",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70708": {
    "category": "bearing",
@@ -5050,7 +6033,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6205-2RSR\"\n}",
-   "cassette": "e082d530d30bce24951a"
+   "cassette": "e082d530d30bce24951a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70719": {
    "category": "pneumatic_cylinder",
@@ -5072,7 +6060,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-50-125-PPVA-N3\"\n}",
-   "cassette": "5bb4a0ae746a085d7dd5"
+   "cassette": "5bb4a0ae746a085d7dd5",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "PL/70722": {
    "category": "bearing",
@@ -5094,7 +6087,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63112Z\"\n}",
-   "cassette": "13aaccdce50125bafa8f"
+   "cassette": "13aaccdce50125bafa8f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70760": {
    "category": "bearing",
@@ -5116,7 +6114,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62052RS\"\n}",
-   "cassette": "6acdebc0dcad71badb3c"
+   "cassette": "6acdebc0dcad71badb3c",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70790": {
    "category": "chain",
@@ -5138,7 +6139,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"12B-1\"\n}",
-   "cassette": "9869779d3514ac74a776"
+   "cassette": "9869779d3514ac74a776",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70813": {
    "category": "mechanical_seal",
@@ -5160,7 +6166,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"M7N/45-G9\"\n}",
-   "cassette": "cd2fcb3fab0b19f2a835"
+   "cassette": "cd2fcb3fab0b19f2a835",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70848": {
    "category": "bearing",
@@ -5182,7 +6193,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6205-2Z\"\n}",
-   "cassette": "c3d5843dfa26580de90e"
+   "cassette": "c3d5843dfa26580de90e",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70857": {
    "category": "bearing",
@@ -5204,7 +6220,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62082\"}",
-   "cassette": "a95e8262eec122c8d0bb"
+   "cassette": "a95e8262eec122c8d0bb",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70876": {
    "category": "bearing",
@@ -5226,7 +6245,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6308-2Z/C3\"\n}",
-   "cassette": "9ebf31f9c9872b0fa50a"
+   "cassette": "9ebf31f9c9872b0fa50a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70898": {
    "category": "contactor",
@@ -5248,7 +6272,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2026-1AP00\"\n}",
-   "cassette": "c5c12dd4af2d53ea48e6"
+   "cassette": "c5c12dd4af2d53ea48e6",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/70904": {
    "category": "pneumatic_cylinder",
@@ -5270,7 +6299,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-50-PPVA-N3\"\n}",
-   "cassette": "5a8fc57776e691fd7cc6"
+   "cassette": "5a8fc57776e691fd7cc6",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "PL/70940": {
    "category": "contactor",
@@ -5292,7 +6326,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2018-1AP00\"}",
-   "cassette": "bc7c87699664c984e592"
+   "cassette": "bc7c87699664c984e592",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/70964": {
    "category": "pneumatic_cylinder",
@@ -5314,7 +6353,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN-32-25-A-P-A\"\n}",
-   "cassette": "c5db8dad337e8035d58d"
+   "cassette": "c5db8dad337e8035d58d",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "PL/70972": {
    "category": "bearing",
@@ -5336,7 +6380,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6204-2ZR\"\n}",
-   "cassette": "75a028c130d9c5433c36"
+   "cassette": "75a028c130d9c5433c36",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/70976": {
    "category": "belt",
@@ -5358,7 +6407,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB 1600\"\n}",
-   "cassette": "50694a440a7e7bd1c69e"
+   "cassette": "50694a440a7e7bd1c69e",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/70998": {
    "category": "sensor",
@@ -5380,7 +6434,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E X5ME1\"}",
-   "cassette": "20b8a69844d13a956976"
+   "cassette": "20b8a69844d13a956976",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71020": {
    "category": "sensor",
@@ -5402,7 +6461,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Sick\", \"part_number\": \"WL12-3P2431\"}",
-   "cassette": "4d695cce9b3bb97b8876"
+   "cassette": "4d695cce9b3bb97b8876",
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71048": {
    "category": "mechanical_seal",
@@ -5424,7 +6488,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG135G60\"\n}",
-   "cassette": "e2d6478cdafc8f4f95ee"
+   "cassette": "e2d6478cdafc8f4f95ee",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "PL/71063": {
    "category": "bearing",
@@ -5446,7 +6515,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"63052RS C3\"}",
-   "cassette": "4476ec38075d54b839c9"
+   "cassette": "4476ec38075d54b839c9",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71071": {
    "category": "belt",
@@ -5468,7 +6542,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA-1250\"\n}",
-   "cassette": "7055990702cbdfe7c400"
+   "cassette": "7055990702cbdfe7c400",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71094": {
    "category": "chain",
@@ -5490,7 +6569,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"16B-3\"\n}",
-   "cassette": "8c2d48ff8ca8b028b350"
+   "cassette": "8c2d48ff8ca8b028b350",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71126": {
    "category": "contactor",
@@ -5512,7 +6596,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D32BD\"\n}",
-   "cassette": "0ae568a5035d93996acf"
+   "cassette": "0ae568a5035d93996acf",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71162": {
    "category": "mechanical_seal",
@@ -5534,7 +6621,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"شفت 35\"\n}",
-   "cassette": "2a48f06a4ecc75c637b3"
+   "cassette": "2a48f06a4ecc75c637b3",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71196": {
    "category": "chain",
@@ -5556,7 +6648,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"12B2\"\n}",
-   "cassette": "d79e650167de03690b24"
+   "cassette": "d79e650167de03690b24",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71221": {
    "category": "contactor",
@@ -5578,7 +6675,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D65ABD\"\n}",
-   "cassette": "f5eb690b7d4434e8daf6"
+   "cassette": "f5eb690b7d4434e8daf6",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71240": {
    "category": "contactor",
@@ -5600,7 +6702,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D50AM7\"\n}",
-   "cassette": "b8e3f3f1bd6bddee7313"
+   "cassette": "b8e3f3f1bd6bddee7313",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71274": {
    "category": "bearing",
@@ -5622,7 +6729,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"\"\n}",
-   "cassette": "17787dbc7e19044ae2e0"
+   "cassette": "17787dbc7e19044ae2e0",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71283": {
    "category": "belt",
@@ -5644,7 +6754,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1800\"\n}",
-   "cassette": "a6b984185d2da2097923"
+   "cassette": "a6b984185d2da2097923",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71322": {
    "category": "contactor",
@@ -5666,7 +6781,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1-D25BD\"\n}",
-   "cassette": "be9d8ca8e85c8fd7f788"
+   "cassette": "be9d8ca8e85c8fd7f788",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71356": {
    "category": "contactor",
@@ -5688,7 +6808,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D38BD\"\n}",
-   "cassette": "3ac09f71e9e5deb0f397"
+   "cassette": "3ac09f71e9e5deb0f397",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71360": {
    "category": "belt",
@@ -5710,7 +6833,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC 302P4K0T5E20H1\"\n}",
-   "cassette": "cdae068c9ed9c07f2a36"
+   "cassette": "cdae068c9ed9c07f2a36",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71393": {
    "category": "bearing",
@@ -5732,7 +6860,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62012RS\"\n}",
-   "cassette": "85273e3c3542cf40b731"
+   "cassette": "85273e3c3542cf40b731",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71399": {
    "category": "contactor",
@@ -5754,7 +6887,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2036-1BB40\"\n}",
-   "cassette": "ad0152715496ee6108fe"
+   "cassette": "ad0152715496ee6108fe",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/71415": {
    "category": "contactor",
@@ -5776,7 +6914,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D18M7\"\n}",
-   "cassette": "15c2c318e2aada3c17f9"
+   "cassette": "15c2c318e2aada3c17f9",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71434": {
    "category": "contactor",
@@ -5798,7 +6941,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111EA10\"}",
-   "cassette": "dd0e7d9646dcb61e15f3"
+   "cassette": "dd0e7d9646dcb61e15f3",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/71448": {
    "category": "pneumatic_cylinder",
@@ -5820,7 +6968,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"50-100\"\n}",
-   "cassette": "2d0f867b048f5b6690e8"
+   "cassette": "2d0f867b048f5b6690e8",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71457": {
    "category": "belt",
@@ -5842,7 +6993,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPZ1800\"\n}",
-   "cassette": "c57494d3c04002c8ae82"
+   "cassette": "c57494d3c04002c8ae82",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71464": {
    "category": "sensor",
@@ -5864,7 +7020,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Sick\", \"part_number\": \"IME18-08BPSZC0S\"}",
-   "cassette": "65412ca74b7dd391ec6f"
+   "cassette": "65412ca74b7dd391ec6f",
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "PL/71473": {
    "category": "bearing",
@@ -5886,7 +7047,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6201-2RSR\"\n}",
-   "cassette": "c376a06ad8b78c62cb6f"
+   "cassette": "c376a06ad8b78c62cb6f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71511": {
    "category": "filter",
@@ -5908,7 +7074,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D020BN4HC\"\n}",
-   "cassette": "21d13d908db147671a16"
+   "cassette": "21d13d908db147671a16",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71541": {
    "category": "bearing",
@@ -5930,7 +7101,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62042Z\"}",
-   "cassette": "ba3b185d429a51e3ad1b"
+   "cassette": "ba3b185d429a51e3ad1b",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71550": {
    "category": "pneumatic_cylinder",
@@ -5952,7 +7128,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-32-100-PPVA-N3\"\n}",
-   "cassette": "2503fa9ec5036a4f74b9"
+   "cassette": "2503fa9ec5036a4f74b9",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "PL/71573": {
    "category": "bearing",
@@ -5974,7 +7155,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6204ZZ\"\n}",
-   "cassette": "94a0c4ff722d8aa9b0ee"
+   "cassette": "94a0c4ff722d8aa9b0ee",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71587": {
    "category": "bearing",
@@ -5996,7 +7182,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6305DDU\"\n}",
-   "cassette": "6707fcb905a20ccfe6d6"
+   "cassette": "6707fcb905a20ccfe6d6",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71598": {
    "category": "bearing",
@@ -6018,7 +7209,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6004-2RS\"\n}",
-   "cassette": "4c4965100446e8e506aa"
+   "cassette": "4c4965100446e8e506aa",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71633": {
    "category": "pneumatic_cylinder",
@@ -6040,7 +7236,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-160-PPVA-N3\"\n}",
-   "cassette": "3fc6c17e30da5c5d29e7"
+   "cassette": "3fc6c17e30da5c5d29e7",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "PL/71639": {
    "category": "belt",
@@ -6062,7 +7263,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA 1060\"\n}",
-   "cassette": "2a23021547decce3ea67"
+   "cassette": "2a23021547decce3ea67",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71670": {
    "category": "sensor",
@@ -6084,7 +7290,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111GA10\"}",
-   "cassette": "85123dc0e677e2b4c567"
+   "cassette": "85123dc0e677e2b4c567",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71692": {
    "category": "contactor",
@@ -6106,7 +7317,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2017-1BB41\"\n}",
-   "cassette": "4b56e8a61eb6012cfd45"
+   "cassette": "4b56e8a61eb6012cfd45",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "PL/71699": {
    "category": "bearing",
@@ -6128,7 +7344,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6207-2RSR\"\n}",
-   "cassette": "d3bf0592852eb6af8512"
+   "cassette": "d3bf0592852eb6af8512",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71716": {
    "category": "chain",
@@ -6150,7 +7371,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"08B-2\"\n}",
-   "cassette": "635609c3312a4cbd4d71"
+   "cassette": "635609c3312a4cbd4d71",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71721": {
    "category": "sensor",
@@ -6172,7 +7398,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Sick\", \"part_number\": \"WT12-2P430\"}",
-   "cassette": "5f4e2960e71958a117b3"
+   "cassette": "5f4e2960e71958a117b3",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71759": {
    "category": "contactor",
@@ -6194,7 +7425,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT20371AP00\"\n}",
-   "cassette": "a7921700af2d1dba412f"
+   "cassette": "a7921700af2d1dba412f",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71797": {
    "category": "belt",
@@ -6216,7 +7452,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207 2Z\"\n}",
-   "cassette": "9a487f2c433329a82b4e"
+   "cassette": "9a487f2c433329a82b4e",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71822": {
    "category": "filter",
@@ -6238,7 +7479,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0160 D 010 BN4HC\"\n}",
-   "cassette": "63fcb8ac1bfff5815b97"
+   "cassette": "63fcb8ac1bfff5815b97",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71832": {
    "category": "plc",
@@ -6260,7 +7506,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"plc\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"6ES7214-1AG40-0XB0\"\n}",
-   "cassette": "b8684ea0c209ace7d396"
+   "cassette": "b8684ea0c209ace7d396",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "PL/71861": {
    "category": "mechanical_seal",
@@ -6282,7 +7533,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"M7N/35 G9\"\n}",
-   "cassette": "120b76ee3016eb1f0d1f"
+   "cassette": "120b76ee3016eb1f0d1f",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71885": {
    "category": "inverter",
@@ -6304,7 +7560,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-302P5K5T5E20H1\"\n}",
-   "cassette": "68480e648f37eaf94ea0"
+   "cassette": "68480e648f37eaf94ea0",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "PL/71924": {
    "category": "inverter",
@@ -6326,7 +7587,14 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC302\"\n}",
-   "cassette": "1ddd8b0db681eea2e133"
+   "cassette": "1ddd8b0db681eea2e133",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [
+    "7.5KW"
+   ],
+   "cuts": ""
   },
   "PL/71960": {
    "category": "bearing",
@@ -6348,7 +7616,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6202-2Z\"\n}",
-   "cassette": "5918776e5392fe03ce2f"
+   "cassette": "5918776e5392fe03ce2f",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "PL/71979": {
    "category": "pneumatic_cylinder",
@@ -6370,7 +7643,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN3250A PA\"\n}",
-   "cassette": "cf7cdc59229fed17c3ba"
+   "cassette": "cf7cdc59229fed17c3ba",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "D00315": {
    "category": "inverter",
@@ -6392,7 +7670,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P2K2T4E20H3\"\n}",
-   "cassette": "7092807e460facd7f322"
+   "cassette": "7092807e460facd7f322",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00323": {
    "category": "bearing",
@@ -6414,7 +7697,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207-2RS C3\"\n}",
-   "cassette": "e0d279834b59edbff0d9"
+   "cassette": "e0d279834b59edbff0d9",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00339": {
    "category": "bearing",
@@ -6436,7 +7724,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6201-2ZR\"\n}",
-   "cassette": "73f13b45ce3517a58b74"
+   "cassette": "73f13b45ce3517a58b74",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00360": {
    "category": "pneumatic_cylinder",
@@ -6458,7 +7751,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-50-PPVA-N3\"\n}",
-   "cassette": "f479cd1ff952b3d97932"
+   "cassette": "f479cd1ff952b3d97932",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "D00363": {
    "category": "bearing",
@@ -6480,7 +7778,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62012Z\"\n}",
-   "cassette": "b2948d7f491f95e6a896"
+   "cassette": "b2948d7f491f95e6a896",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00383": {
    "category": "plc",
@@ -6502,7 +7805,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7222-1BF32-0XB0\"}",
-   "cassette": "095252f2bf555f8b8006"
+   "cassette": "095252f2bf555f8b8006",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "D00404": {
    "category": "bearing",
@@ -6524,7 +7832,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"6204\"\n}",
-   "cassette": "b634eeb32c7643085028"
+   "cassette": "b634eeb32c7643085028",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00420": {
    "category": "contactor",
@@ -6546,7 +7857,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT20241BB40\"\n}",
-   "cassette": "4e05e7487daf8a3b8797"
+   "cassette": "4e05e7487daf8a3b8797",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00441": {
    "category": "bearing",
@@ -6568,7 +7884,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"62082RS-C3\"}",
-   "cassette": "1d4c63c1d5d818e30ff7"
+   "cassette": "1d4c63c1d5d818e30ff7",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00449": {
    "category": "bearing",
@@ -6590,7 +7911,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6207-2RSR\"\n}",
-   "cassette": "91dedc02f0a32ff01a58"
+   "cassette": "91dedc02f0a32ff01a58",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00470": {
    "category": "sensor",
@@ -6612,7 +7938,10 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"unknown\", \"part_number\": \"E2E X2ME1\"}",
-   "cassette": "a7993dea948afc8235f7"
+   "cassette": "a7993dea948afc8235f7",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00508": {
    "category": "belt",
@@ -6634,7 +7963,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RV2011-1FA10\"\n}",
-   "cassette": "032f5f7466aee7b072a2"
+   "cassette": "032f5f7466aee7b072a2",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D00534": {
    "category": "inverter",
@@ -6656,7 +7990,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"inverter\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-051P1K5T4E20H3\"\n}",
-   "cassette": "b9bdfb87464d6d76e7a2"
+   "cassette": "b9bdfb87464d6d76e7a2",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00557": {
    "category": "bearing",
@@ -6678,7 +8017,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6305-2Z\"\n}",
-   "cassette": "01f70619a32842503449"
+   "cassette": "01f70619a32842503449",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00596": {
    "category": "bearing",
@@ -6700,7 +8042,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"22216E\"}",
-   "cassette": "6f58e9a12f81e406611e"
+   "cassette": "6f58e9a12f81e406611e",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00613": {
    "category": "sensor",
@@ -6722,7 +8069,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"E3Z-T61\"\n}",
-   "cassette": "f3417f2bbf67243292f6"
+   "cassette": "f3417f2bbf67243292f6",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00629": {
    "category": "bearing",
@@ -6744,7 +8094,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"6305-2RS\"\n}",
-   "cassette": "99fda05ccacf6bba704a"
+   "cassette": "99fda05ccacf6bba704a",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00663": {
    "category": "bearing",
@@ -6766,7 +8119,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6201-2RSR\"\n}",
-   "cassette": "0e1c2a8877786724ecdb"
+   "cassette": "0e1c2a8877786724ecdb",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00700": {
    "category": "bearing",
@@ -6788,7 +8146,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6202-2ZR\"\n}",
-   "cassette": "c322c330052535cd9ef8"
+   "cassette": "c322c330052535cd9ef8",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00722": {
    "category": "bearing",
@@ -6810,7 +8173,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6312-2RS\"\n}",
-   "cassette": "f22faa0df50d4b888483"
+   "cassette": "f22faa0df50d4b888483",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00746": {
    "category": "contactor",
@@ -6832,7 +8200,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"\"\n}",
-   "cassette": "2795faa6c17b0419108a"
+   "cassette": "2795faa6c17b0419108a",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00754": {
    "category": "belt",
@@ -6854,7 +8225,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB 1400\"\n}",
-   "cassette": "197450959af29cdcf77f"
+   "cassette": "197450959af29cdcf77f",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00767": {
    "category": "sensor",
@@ -6876,7 +8252,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111CA10\"}",
-   "cassette": "95d2eb9b3a8d9a2eee97"
+   "cassette": "95d2eb9b3a8d9a2eee97",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00783": {
    "category": "bearing",
@@ -6898,7 +8279,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207DDU\"\n}",
-   "cassette": "3daad1a280bc2e0044c9"
+   "cassette": "3daad1a280bc2e0044c9",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00816": {
    "category": "contactor",
@@ -6920,7 +8304,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D38M7\"\n}",
-   "cassette": "d92912b3612c763170c2"
+   "cassette": "d92912b3612c763170c2",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00843": {
    "category": "contactor",
@@ -6942,7 +8331,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT20281AP00\"\n}",
-   "cassette": "0b2d6131cf7f87e58e6b"
+   "cassette": "0b2d6131cf7f87e58e6b",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00874": {
    "category": "sensor",
@@ -6964,7 +8358,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X8ME2\"}",
-   "cassette": "b8ae7b34d845e6495f9a"
+   "cassette": "b8ae7b34d845e6495f9a",
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00882": {
    "category": "sensor",
@@ -6986,7 +8385,10 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"unknown\", \"part_number\": \"E3Z-R61\"}",
-   "cassette": "c97ac2af690df1a940f1"
+   "cassette": "c97ac2af690df1a940f1",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00898": {
    "category": "contactor",
@@ -7008,7 +8410,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2036-1BB40\"\n}",
-   "cassette": "7ccc1e61231350e0d2c2"
+   "cassette": "7ccc1e61231350e0d2c2",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D00927": {
    "category": "contactor",
@@ -7030,7 +8437,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RT2024-1AP00\"}",
-   "cassette": "95f461a3e2ce2031a303"
+   "cassette": "95f461a3e2ce2031a303",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D00930": {
    "category": "mechanical_seal",
@@ -7052,7 +8464,12 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/25-G60\"}",
-   "cassette": "c4c0c2cf3c60c03fbe72"
+   "cassette": "c4c0c2cf3c60c03fbe72",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "D00941": {
    "category": "bearing",
@@ -7074,7 +8491,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6204DDU\"\n}",
-   "cassette": "b6876d12eb1bf5a83501"
+   "cassette": "b6876d12eb1bf5a83501",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00949": {
    "category": "bearing",
@@ -7096,7 +8518,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6209-2Z\"\n}",
-   "cassette": "2547808ecce7bdeccb76"
+   "cassette": "2547808ecce7bdeccb76",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D00952": {
    "category": "pneumatic_cylinder",
@@ -7118,7 +8545,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN2025A\"\n}",
-   "cassette": "18aaa2c6f8ae9fdecacf"
+   "cassette": "18aaa2c6f8ae9fdecacf",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D00973": {
    "category": "filter",
@@ -7140,7 +8570,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0330D020BN4HC\"\n}",
-   "cassette": "83960e9f9d371538cfdc"
+   "cassette": "83960e9f9d371538cfdc",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D00998": {
    "category": "belt",
@@ -7162,7 +8597,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC 302P4K0T5E20H1\"\n}",
-   "cassette": "04fedd410a106986b743"
+   "cassette": "04fedd410a106986b743",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01020": {
    "category": "contactor",
@@ -7184,7 +8624,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2038-1AP00\"\n}",
-   "cassette": "ba7121664e6f210a00e2"
+   "cassette": "ba7121664e6f210a00e2",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D01055": {
    "category": "contactor",
@@ -7206,7 +8651,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RV20111DA10\"\n}",
-   "cassette": "10993244efb853ff01c8"
+   "cassette": "10993244efb853ff01c8",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01071": {
    "category": "pneumatic_cylinder",
@@ -7228,7 +8678,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-32-160-PPVA-N3\"\n}",
-   "cassette": "87c2d81d014725e04ada"
+   "cassette": "87c2d81d014725e04ada",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "D01093": {
    "category": "pneumatic_cylinder",
@@ -7250,7 +8705,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"\"\n}",
-   "cassette": "649fdd14276d0cae2864"
+   "cassette": "649fdd14276d0cae2864",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01118": {
    "category": "bearing",
@@ -7272,7 +8730,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63062RS\"\n}",
-   "cassette": "1d524d7773b997d6b1e5"
+   "cassette": "1d524d7773b997d6b1e5",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01136": {
    "category": "pneumatic_cylinder",
@@ -7294,7 +8757,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"DSBC\"\n}",
-   "cassette": "acefcbb06232965ece35"
+   "cassette": "acefcbb06232965ece35",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01162": {
    "category": "plc",
@@ -7316,7 +8782,12 @@
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV2011-1HA10\"}",
-   "cassette": "c09a46e4137637cc2742"
+   "cassette": "c09a46e4137637cc2742",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D01199": {
    "category": "bearing",
@@ -7338,7 +8809,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6309 2Z\"}",
-   "cassette": "0df70c59a0a0c62b74f9"
+   "cassette": "0df70c59a0a0c62b74f9",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D01227": {
    "category": "bearing",
@@ -7360,7 +8836,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6204-2Z\"\n}",
-   "cassette": "1e2e099705f5c4781f1b"
+   "cassette": "1e2e099705f5c4781f1b",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D01253": {
    "category": "contactor",
@@ -7382,7 +8863,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"\"\n}",
-   "cassette": "c435c7859cb033d8c60c"
+   "cassette": "c435c7859cb033d8c60c",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01284": {
    "category": "sensor",
@@ -7404,7 +8888,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Sick\", \"part_number\": \"WTB4S-3P2161\"}",
-   "cassette": "fb6f2d825e95de4d205c"
+   "cassette": "fb6f2d825e95de4d205c",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01311": {
    "category": "chain",
@@ -7426,7 +8915,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"10B-2\"\n}",
-   "cassette": "b753098570bbb226a19f"
+   "cassette": "b753098570bbb226a19f",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01316": {
    "category": "contactor",
@@ -7448,7 +8942,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2018-1AP00\"\n}",
-   "cassette": "a884f4be2cf9c4461597"
+   "cassette": "a884f4be2cf9c4461597",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D01347": {
    "category": "chain",
@@ -7470,7 +8969,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"10B-1\"\n}",
-   "cassette": "558cb7d96c44fe00b36f"
+   "cassette": "558cb7d96c44fe00b36f",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01356": {
    "category": "bearing",
@@ -7492,7 +8996,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6202DDU\"\n}",
-   "cassette": "46e98a1202256e26179e"
+   "cassette": "46e98a1202256e26179e",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01393": {
    "category": "bearing",
@@ -7514,7 +9021,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63052Z\"\n}",
-   "cassette": "f80b0c29b8c8f29d361a"
+   "cassette": "f80b0c29b8c8f29d361a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01420": {
    "category": "contactor",
@@ -7536,7 +9048,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Schneider\", \"part_number\": \"LC1D38BD\"}",
-   "cassette": "6ead061a94e616d2c1d2"
+   "cassette": "6ead061a94e616d2c1d2",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01434": {
    "category": "contactor",
@@ -7558,7 +9075,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RV2011-1EA10\"\n}",
-   "cassette": "c2d206449f3bd73f5d65"
+   "cassette": "c2d206449f3bd73f5d65",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "D01437": {
    "category": "contactor",
@@ -7580,7 +9102,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D65ABD\"\n}",
-   "cassette": "fe525a34522f558aa02d"
+   "cassette": "fe525a34522f558aa02d",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01448": {
    "category": "pneumatic_cylinder",
@@ -7602,7 +9127,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN-20-50-A-P-A\"\n}",
-   "cassette": "56aafd7aa6868cfcc9ad"
+   "cassette": "56aafd7aa6868cfcc9ad",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "D01452": {
    "category": "inverter",
@@ -7624,7 +9154,12 @@
     }
    ],
    "raw": "{\"category\": \"inverter\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-051P4K0T4E20H3\"}",
-   "cassette": "b8e1a42bdd5341131687"
+   "cassette": "b8e1a42bdd5341131687",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01465": {
    "category": "bearing",
@@ -7646,7 +9181,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62022RS\"\n}",
-   "cassette": "124ffea61e6bffc1e825"
+   "cassette": "124ffea61e6bffc1e825",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01492": {
    "category": "bearing",
@@ -7668,7 +9208,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"62072ZR\"\n}",
-   "cassette": "79a7da69c44b06611a04"
+   "cassette": "79a7da69c44b06611a04",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01508": {
    "category": "belt",
@@ -7690,7 +9235,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1800\"\n}",
-   "cassette": "4d0fd828178063b34304"
+   "cassette": "4d0fd828178063b34304",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01518": {
    "category": "filter",
@@ -7712,7 +9262,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0110D020BN4HC\"\n}",
-   "cassette": "ae1a105f2399881da4e6"
+   "cassette": "ae1a105f2399881da4e6",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01523": {
    "category": "belt",
@@ -7734,7 +9289,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPZ 1000\"\n}",
-   "cassette": "9925182c7ac97482e77f"
+   "cassette": "9925182c7ac97482e77f",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01545": {
    "category": "sensor",
@@ -7756,7 +9316,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E X10ME2\"}",
-   "cassette": "327f993b41b9d5e414d5"
+   "cassette": "327f993b41b9d5e414d5",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01561": {
    "category": "plc",
@@ -7778,7 +9343,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"plc\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"6ES72151AG400XB0\"\n}",
-   "cassette": "36be1d115944d127456d"
+   "cassette": "36be1d115944d127456d",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "D01564": {
    "category": "bearing",
@@ -7800,7 +9370,10 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6204ZZ\"}",
-   "cassette": "80ddf5304c5cb1ea8f24"
+   "cassette": "80ddf5304c5cb1ea8f24",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "D01587": {
    "category": "sensor",
@@ -7822,7 +9395,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X2ME2\"}",
-   "cassette": "1bc6c86f2bf850c987a8"
+   "cassette": "1bc6c86f2bf850c987a8",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "D01595": {
    "category": "bearing",
@@ -7844,7 +9422,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6310-2RS C3\"}",
-   "cassette": "32a53ff34d6728779e8c"
+   "cassette": "32a53ff34d6728779e8c",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "D01613": {
    "category": "mechanical_seal",
@@ -7866,7 +9449,12 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/45G60\"}",
-   "cassette": "4f67e795efe9423996ab"
+   "cassette": "4f67e795efe9423996ab",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "E-52016": {
    "category": "bearing",
@@ -7888,7 +9476,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6204ZZ\"\n}",
-   "cassette": "d8c47e9104f5fc258e8f"
+   "cassette": "d8c47e9104f5fc258e8f",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52046": {
    "category": "contactor",
@@ -7910,7 +9501,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2024-1BB40\"\n}",
-   "cassette": "1fd60f4f93caaa7f1ff8"
+   "cassette": "1fd60f4f93caaa7f1ff8",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52071": {
    "category": "bearing",
@@ -7932,7 +9528,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6201DDU\"\n}",
-   "cassette": "52c6d60e34ef09021911"
+   "cassette": "52c6d60e34ef09021911",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52089": {
    "category": "pneumatic_cylinder",
@@ -7954,7 +9555,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC40160PPVAN3\"\n}",
-   "cassette": "6c8fc98c98cbf63cb5be"
+   "cassette": "6c8fc98c98cbf63cb5be",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "E-52095": {
    "category": "inverter",
@@ -7976,7 +9582,12 @@
     }
    ],
    "raw": "{\"category\": \"inverter\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-302P4K0T5E20H1\"}",
-   "cassette": "9f8dce0154efe5d56def"
+   "cassette": "9f8dce0154efe5d56def",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52098": {
    "category": "pneumatic_cylinder",
@@ -7998,7 +9609,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN-32-25-A-P-A\"\n}",
-   "cassette": "4af1e8f6d6416243f4bb"
+   "cassette": "4af1e8f6d6416243f4bb",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "5"
   },
   "E-52126": {
    "category": "bearing",
@@ -8020,7 +9636,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6202DDU\"\n}",
-   "cassette": "9b302d8b2d0503e7ad8d"
+   "cassette": "9b302d8b2d0503e7ad8d",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52131": {
    "category": "sensor",
@@ -8042,7 +9663,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2EX10ME2\"}",
-   "cassette": "8fab73dabbb5df3c970a"
+   "cassette": "8fab73dabbb5df3c970a",
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52135": {
    "category": "other",
@@ -8064,7 +9690,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"other\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC-302P2K2T5E20H1\"\n}",
-   "cassette": "fb53e7351b335b7ae07c"
+   "cassette": "fb53e7351b335b7ae07c",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52163": {
    "category": "bearing",
@@ -8086,7 +9717,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63052RS C3\"\n}",
-   "cassette": "0529b2b4a4f08b44a61a"
+   "cassette": "0529b2b4a4f08b44a61a",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52178": {
    "category": "contactor",
@@ -8108,7 +9744,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2015-1AP01\"\n}",
-   "cassette": "e66a3c04b5d0d3aacb91"
+   "cassette": "e66a3c04b5d0d3aacb91",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52215": {
    "category": "sensor",
@@ -8130,7 +9771,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X2D1-N\"}",
-   "cassette": "e67577a082fb6d17d476"
+   "cassette": "e67577a082fb6d17d476",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52232": {
    "category": "bearing",
@@ -8152,7 +9798,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6305-2RSR\"\n}",
-   "cassette": "d4fafefef24315429546"
+   "cassette": "d4fafefef24315429546",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-52253": {
    "category": "bearing",
@@ -8174,7 +9825,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"63052Z\"\n}",
-   "cassette": "942f9a2f1e7a1937342b"
+   "cassette": "942f9a2f1e7a1937342b",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52262": {
    "category": "filter",
@@ -8196,7 +9852,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPA 1400\"\n}",
-   "cassette": "4505a5794092f64ea9ab"
+   "cassette": "4505a5794092f64ea9ab",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52274": {
    "category": "belt",
@@ -8218,7 +9879,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPZ 1800\"\n}",
-   "cassette": "696abedd746324e24ca8"
+   "cassette": "696abedd746324e24ca8",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52310": {
    "category": "bearing",
@@ -8240,7 +9906,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207ZZ\"\n}",
-   "cassette": "ed513a2f4da941876e71"
+   "cassette": "ed513a2f4da941876e71",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52344": {
    "category": "contactor",
@@ -8262,7 +9931,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2035-1AP00\"\n}",
-   "cassette": "2e6e84448c1c6b790129"
+   "cassette": "2e6e84448c1c6b790129",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52381": {
    "category": "contactor",
@@ -8284,7 +9958,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D40AM7\"\n}",
-   "cassette": "f44d1b5d6f4e7bbd14a8"
+   "cassette": "f44d1b5d6f4e7bbd14a8",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52407": {
    "category": "belt",
@@ -8306,7 +9985,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB1060\"\n}",
-   "cassette": "387831875f072336689a"
+   "cassette": "387831875f072336689a",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52421": {
    "category": "bearing",
@@ -8328,7 +10012,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"62022ZR\"\n}",
-   "cassette": "1b61565b88b928b6d8b4"
+   "cassette": "1b61565b88b928b6d8b4",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52454": {
    "category": "belt",
@@ -8350,7 +10039,12 @@
     }
    ],
    "raw": "{\"category\": \"belt\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7231-4HD32-0XB0\"}",
-   "cassette": "bc51840ba33355252650"
+   "cassette": "bc51840ba33355252650",
+   "kinds": [
+    "plc"
+   ],
+   "extras": [],
+   "cuts": "7,12"
   },
   "E-52489": {
    "category": "bearing",
@@ -8372,7 +10066,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6312-2Z\"\n}",
-   "cassette": "3298b8c1bb5ae1036c69"
+   "cassette": "3298b8c1bb5ae1036c69",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-52504": {
    "category": "contactor",
@@ -8394,7 +10093,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D32M7\"\n}",
-   "cassette": "b132f1ac26f7593dc82b"
+   "cassette": "b132f1ac26f7593dc82b",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52520": {
    "category": "bearing",
@@ -8416,7 +10120,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207-2RS-C3\"\n}",
-   "cassette": "b62c8287363a4ae015a4"
+   "cassette": "b62c8287363a4ae015a4",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-52553": {
    "category": "pneumatic_cylinder",
@@ -8438,7 +10147,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC63100PPVAN3\"\n}",
-   "cassette": "e6c1667e21ce6b1111d6"
+   "cassette": "e6c1667e21ce6b1111d6",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52573": {
    "category": "contactor",
@@ -8460,7 +10174,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D09M7\"\n}",
-   "cassette": "757bd930a7666f7452aa"
+   "cassette": "757bd930a7666f7452aa",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52608": {
    "category": "bearing",
@@ -8482,7 +10201,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6202-2RSR\"\n}",
-   "cassette": "25aca1d7a3b24d57b7e3"
+   "cassette": "25aca1d7a3b24d57b7e3",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-52626": {
    "category": "contactor",
@@ -8504,7 +10228,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"LC1D65ABD\"\n}",
-   "cassette": "18c2bf5f768e11db5b65"
+   "cassette": "18c2bf5f768e11db5b65",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52663": {
    "category": "mechanical_seal",
@@ -8526,7 +10253,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/25G60\"\n}",
-   "cassette": "fc4bdce2b6f82dbe6a2e"
+   "cassette": "fc4bdce2b6f82dbe6a2e",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "E-52700": {
    "category": "belt",
@@ -8548,7 +10280,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"unknown\",\n  \"part_number\": \"\"\n}",
-   "cassette": "f4ba3ea243c02d9cc021"
+   "cassette": "f4ba3ea243c02d9cc021",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52722": {
    "category": "contactor",
@@ -8570,7 +10305,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2037-1BB40\"\n}",
-   "cassette": "80efee173a122515d9a9"
+   "cassette": "80efee173a122515d9a9",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52731": {
    "category": "chain",
@@ -8592,7 +10332,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"chain\",\n  \"manufacturer\": \"Renold\",\n  \"part_number\": \"10B2\"\n}",
-   "cassette": "b4f3103a5a69e2334c94"
+   "cassette": "b4f3103a5a69e2334c94",
+   "kinds": [
+    "chain"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52765": {
    "category": "pneumatic_cylinder",
@@ -8614,7 +10359,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-32-160-PPVA-N3\"\n}",
-   "cassette": "2b8b861e85e5fc850597"
+   "cassette": "2b8b861e85e5fc850597",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "E-52789": {
    "category": "contactor",
@@ -8636,7 +10386,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"\"\n}",
-   "cassette": "96caa64de3a51c5a8f60"
+   "cassette": "96caa64de3a51c5a8f60",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52795": {
    "category": "contactor",
@@ -8658,7 +10411,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2018-1AP00\"\n}",
-   "cassette": "298156448a03c306fd5f"
+   "cassette": "298156448a03c306fd5f",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52822": {
    "category": "filter",
@@ -8680,7 +10438,12 @@
     }
    ],
    "raw": "{\"category\": \"filter\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-302P1K5T5E20H1\"}",
-   "cassette": "842fbd676d9b6851a412"
+   "cassette": "842fbd676d9b6851a412",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52839": {
    "category": "bearing",
@@ -8702,7 +10465,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"NSK\",\n  \"part_number\": \"6208ZZ\"\n}",
-   "cassette": "60397c453051b185a7bf"
+   "cassette": "60397c453051b185a7bf",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52866": {
    "category": "belt",
@@ -8724,7 +10492,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"XPA 1800\"\n}",
-   "cassette": "76b55740ee934209640e"
+   "cassette": "76b55740ee934209640e",
+   "kinds": [
+    "belt"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-52894": {
    "category": "mechanical_seal",
@@ -8746,7 +10519,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/28-G60\"\n}",
-   "cassette": "54dfa4b864a58eb18165"
+   "cassette": "54dfa4b864a58eb18165",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "E-52929": {
    "category": "pneumatic_cylinder",
@@ -8768,7 +10546,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-63-160-PPVA-N3\"\n}",
-   "cassette": "ffab039e28de3f4598c2"
+   "cassette": "ffab039e28de3f4598c2",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "E-52953": {
    "category": "contactor",
@@ -8790,7 +10573,12 @@
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"3RV20111GA10\"}",
-   "cassette": "6b1fe859386b525a0ebb"
+   "cassette": "6b1fe859386b525a0ebb",
+   "kinds": [
+    "breaker"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-52957": {
    "category": "bearing",
@@ -8812,7 +10600,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6202ZZ\"\n}",
-   "cassette": "a449ba69fe1f4c27f582"
+   "cassette": "a449ba69fe1f4c27f582",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-52977": {
    "category": "bearing",
@@ -8834,7 +10625,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6311-2Z\"}",
-   "cassette": "698d4451946d0fa845b2"
+   "cassette": "698d4451946d0fa845b2",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-53013": {
    "category": "contactor",
@@ -8856,7 +10652,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2028-1BB40\"\n}",
-   "cassette": "a61db417089763204218"
+   "cassette": "a61db417089763204218",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-53038": {
    "category": "bearing",
@@ -8878,7 +10679,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"63092RS\"}",
-   "cassette": "7a18ceccdcba5a9738e5"
+   "cassette": "7a18ceccdcba5a9738e5",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53045": {
    "category": "contactor",
@@ -8900,7 +10706,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2027-1AP00\"\n}",
-   "cassette": "cfec3565130d95c1271c"
+   "cassette": "cfec3565130d95c1271c",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": "7"
   },
   "E-53071": {
    "category": "bearing",
@@ -8922,7 +10733,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6207-2ZR\"\n}",
-   "cassette": "71ed2d046a6c6595f9ec"
+   "cassette": "71ed2d046a6c6595f9ec",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-53106": {
    "category": "contactor",
@@ -8944,7 +10760,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D50AM7\"\n}",
-   "cassette": "fcb515d520c116a19b37"
+   "cassette": "fcb515d520c116a19b37",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53138": {
    "category": "mechanical_seal",
@@ -8966,7 +10787,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/32 G60\"\n}",
-   "cassette": "1a96195c857b22faaefe"
+   "cassette": "1a96195c857b22faaefe",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "E-53170": {
    "category": "contactor",
@@ -8988,7 +10814,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D38M7\"\n}",
-   "cassette": "6dd7a8602a8221b0d689"
+   "cassette": "6dd7a8602a8221b0d689",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53175": {
    "category": "sensor",
@@ -9010,7 +10841,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E3Z T61\"}",
-   "cassette": "28e5d9c7250c009b88b3"
+   "cassette": "28e5d9c7250c009b88b3",
+   "kinds": [
+    "sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53205": {
    "category": "filter",
@@ -9032,7 +10868,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"filter\",\n  \"manufacturer\": \"Hydac\",\n  \"part_number\": \"0110D010BN4HC\"\n}",
-   "cassette": "3cc6178ef333be44fafa"
+   "cassette": "3cc6178ef333be44fafa",
+   "kinds": [
+    "filter"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53230": {
    "category": "contactor",
@@ -9054,7 +10895,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D12M7\"\n}",
-   "cassette": "cf48db96b33a416d52ce"
+   "cassette": "cf48db96b33a416d52ce",
+   "kinds": [
+    "contactor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53235": {
    "category": "bearing",
@@ -9076,7 +10922,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"62012RSR\"\n}",
-   "cassette": "660609eeb03ff50b18ba"
+   "cassette": "660609eeb03ff50b18ba",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53271": {
    "category": "bearing",
@@ -9098,7 +10949,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6304-2Z\"\n}",
-   "cassette": "affdccd78c6c38a3da44"
+   "cassette": "affdccd78c6c38a3da44",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-53303": {
    "category": "bearing",
@@ -9120,7 +10976,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"FAG\",\n  \"part_number\": \"6207-2RSR\"\n}",
-   "cassette": "8347e6bbd7289d9a4b77"
+   "cassette": "8347e6bbd7289d9a4b77",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-53318": {
    "category": "belt",
@@ -9142,7 +11003,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62012RS\"\n}",
-   "cassette": "c8dde49a31265fc67d11"
+   "cassette": "c8dde49a31265fc67d11",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53354": {
    "category": "sensor",
@@ -9164,7 +11030,10 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"unknown\", \"part_number\": \"E2E-X2ME1\"}",
-   "cassette": "89c20b9321bc6a0afa83"
+   "cassette": "89c20b9321bc6a0afa83",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53387": {
    "category": "bearing",
@@ -9186,7 +11055,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6202-2RS\"\n}",
-   "cassette": "b6ed4912e844358be051"
+   "cassette": "b6ed4912e844358be051",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-53397": {
    "category": "mechanical_seal",
@@ -9208,7 +11082,12 @@
     }
    ],
    "raw": "{\"category\": \"mechanical_seal\", \"manufacturer\": \"Burgmann\", \"part_number\": \"MG1/45-G60\"}",
-   "cassette": "ef3c40dbbb9c710ca9df"
+   "cassette": "ef3c40dbbb9c710ca9df",
+   "kinds": [
+    "seal"
+   ],
+   "extras": [],
+   "cuts": "3"
   },
   "E-53412": {
    "category": "pneumatic_cylinder",
@@ -9230,7 +11109,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-32-50-PPVA-N3\"\n}",
-   "cassette": "01c8b1b14ff0cd51c318"
+   "cassette": "01c8b1b14ff0cd51c318",
+   "kinds": [
+    "cylinder"
+   ],
+   "extras": [],
+   "cuts": "6"
   },
   "E-53442": {
    "category": "bearing",
@@ -9252,7 +11136,12 @@
     }
    ],
    "raw": "{\"category\": \"bearing\", \"manufacturer\": \"SKF\", \"part_number\": \"6207-2Z\"}",
-   "cassette": "4b5d0e9747382f598393"
+   "cassette": "4b5d0e9747382f598393",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   },
   "E-53451": {
    "category": "sensor",
@@ -9274,7 +11163,12 @@
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X10ME1\"}",
-   "cassette": "0b7c79d249424753862b"
+   "cassette": "0b7c79d249424753862b",
+   "kinds": [
+    "photo sensor"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53468": {
    "category": "pneumatic_cylinder",
@@ -9296,7 +11190,10 @@
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"ADN-25-40-A-P-A-2RS\"\n}",
-   "cassette": "51d79148159c6f2572b4"
+   "cassette": "51d79148159c6f2572b4",
+   "kinds": [],
+   "extras": [],
+   "cuts": ""
   },
   "E-53505": {
    "category": "belt",
@@ -9318,7 +11215,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Danfoss\",\n  \"part_number\": \"FC302P15KT5E20H1\"\n}",
-   "cassette": "1ceabaf28eabe4dcc9c9"
+   "cassette": "1ceabaf28eabe4dcc9c9",
+   "kinds": [
+    "drive"
+   ],
+   "extras": [],
+   "cuts": ""
   },
   "E-53512": {
    "category": "bearing",
@@ -9340,7 +11242,12 @@
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207-2RS\"\n}",
-   "cassette": "107826ac7f01c9073987"
+   "cassette": "107826ac7f01c9073987",
+   "kinds": [
+    "bearing"
+   ],
+   "extras": [],
+   "cuts": "4"
   }
  },
  "suggestions": [
@@ -10077,27 +11984,6 @@
     ]
    },
    {
-    "factory": "A",
-    "items": [
-     "A-10452"
-    ],
-    "qty": 2,
-    "value": 84000000,
-    "sources": [
-     {
-      "factory": "C",
-      "qty": 2,
-      "items": [
-       "PL/71048"
-      ]
-     }
-    ],
-    "group": [
-     "A-10452",
-     "PL/71048"
-    ]
-   },
-   {
     "factory": "D",
     "items": [
      "D01452"
@@ -10146,27 +12032,6 @@
     "group": [
      "A-10510",
      "PL/70876"
-    ]
-   },
-   {
-    "factory": "C",
-    "items": [
-     "PL/70898"
-    ],
-    "qty": 5,
-    "value": 49000000,
-    "sources": [
-     {
-      "factory": "A",
-      "qty": 5,
-      "items": [
-       "A-10519"
-      ]
-     }
-    ],
-    "group": [
-     "A-10519",
-     "PL/70898"
     ]
    },
    {
@@ -10370,27 +12235,6 @@
    {
     "factory": "A",
     "items": [
-     "A-11811"
-    ],
-    "qty": 2,
-    "value": 77000000,
-    "sources": [
-     {
-      "factory": "B",
-      "qty": 2,
-      "items": [
-       "MB5589"
-      ]
-     }
-    ],
-    "group": [
-     "A-11811",
-     "MB5589"
-    ]
-   },
-   {
-    "factory": "A",
-    "items": [
      "A-11829"
     ],
     "qty": 7,
@@ -10473,27 +12317,6 @@
      "D00722",
      "MB4724",
      "PL/70324"
-    ]
-   },
-   {
-    "factory": "C",
-    "items": [
-     "PL/71832"
-    ],
-    "qty": 1,
-    "value": 95000000,
-    "sources": [
-     {
-      "factory": "B",
-      "qty": 1,
-      "items": [
-       "MB5195"
-      ]
-     }
-    ],
-    "group": [
-     "MB5195",
-     "PL/71832"
     ]
    },
    {
@@ -10624,21 +12447,6 @@
     ]
    },
    {
-    "factory": "B",
-    "items": [
-     "MB5195"
-    ],
-    "qty": 3,
-    "value": 285000000,
-    "users": [
-     "C"
-    ],
-    "group": [
-     "MB5195",
-     "PL/71832"
-    ]
-   },
-   {
     "factory": "C",
     "items": [
      "PL/70211"
@@ -10689,8 +12497,8 @@
     ]
    }
   ],
-  "buy_value": 1643150000,
-  "idle_value": 462560000
+  "buy_value": 1338150000,
+  "idle_value": 177560000
  },
  "requests": [
   {
@@ -10718,6 +12526,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "E2E-X5ME2 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\"category\": \"sensor\", \"manufacturer\": \"Omron\", \"part_number\": \"E2E-X5ME2\"}",
@@ -10749,6 +12562,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "FC-302P5K5T5E20H1 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\"category\": \"inverter\", \"manufacturer\": \"Danfoss\", \"part_number\": \"FC-302P5K5T5E20H1\"}",
@@ -10780,6 +12598,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "6ES7214-1BG40-0XB0 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\"category\": \"plc\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7214-1BG40-0XB0\"}",
@@ -10811,6 +12634,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "62052Z · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"62052Z\"\n}",
@@ -10864,6 +12692,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "SPB 1250 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB 1250\"\n}",
@@ -10895,6 +12728,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "DSBC-50-125-PPVA-N3 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"pneumatic_cylinder\",\n  \"manufacturer\": \"Festo\",\n  \"part_number\": \"DSBC-50-125-PPVA-N3\"\n}",
@@ -10951,6 +12789,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "MG1/38-G60 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"mechanical_seal\",\n  \"manufacturer\": \"Burgmann\",\n  \"part_number\": \"MG1/38-G60\"\n}",
@@ -10983,6 +12826,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "3RT2028-1AP00 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2028-1AP00\"\n}",
@@ -11009,6 +12857,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "6309-2Z · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6309-2Z\"\n}",
@@ -11041,6 +12894,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "6ES7222-1BF32-0XB0 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\"category\": \"contactor\", \"manufacturer\": \"Siemens\", \"part_number\": \"6ES7222-1BF32-0XB0\"}",
@@ -11072,6 +12930,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "3RT2027-1BB40 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RT2027-1BB40\"\n}",
@@ -11098,6 +12961,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "3RV2011-1HA10 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"sensor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RV2011-1HA10\"\n}",
@@ -11131,6 +12999,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "SPB1400 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"belt\",\n  \"manufacturer\": \"Optibelt\",\n  \"part_number\": \"SPB1400\"\n}",
@@ -11191,6 +13064,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "6207-2Z · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"bearing\",\n  \"manufacturer\": \"SKF\",\n  \"part_number\": \"6207-2Z\"\n}",
@@ -11224,6 +13102,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "3RV2011-1CA10 · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Siemens\",\n  \"part_number\": \"3RV2011-1CA10\"\n}",
@@ -11249,6 +13132,11 @@
      "check": "شمارهٔ قطعهٔ کامل در درخواست آمده است",
      "ok": true,
      "detail": "LC1D65ABD · شماره کامل در شرح آمده است"
+    },
+    {
+     "check": "بقیهٔ درخواست با شرح انبار می‌خواند",
+     "ok": true,
+     "detail": ""
     }
    ],
    "raw": "{\n  \"category\": \"contactor\",\n  \"manufacturer\": \"Schneider\",\n  \"part_number\": \"LC1D65ABD\"\n}",
@@ -11305,15 +13193,15 @@
  "model_ms": 773756,
  "score": {
   "pairs_true_identifiable": 277,
-  "pairs_found": 224,
+  "pairs_found": 220,
   "pairs_wrong": 0,
   "pairs_unsupported": 0,
-  "pairs_missed": 53,
-  "recall_pct": 80.9,
+  "pairs_missed": 57,
+  "recall_pct": 79.4,
   "mixed_groups": [],
   "dangerous_suggestions": 0,
   "dangerous_value": 0,
-  "safe_buy_value": 1643150000,
+  "safe_buy_value": 1338150000,
   "wrong_pairs": [],
   "requests": {
    "right": 20,
